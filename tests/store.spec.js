@@ -3,7 +3,7 @@
 // (they document bugs 1.1, 1.2, 1.5, 1.7, 1.8, 1.9, 1.3, 1.4).
 const { test, expect } = require('@playwright/test');
 
-const TOTAL = 263;
+const TOTAL = 267;
 
 function watchErrors(page) {
   const errs = [];
@@ -16,19 +16,19 @@ async function cartCount(page) {
 }
 
 // ---------------------------------------------------------------- catalogue
-test('catalogue renders 263 cards + rows with accurate counts', async ({ page }, testInfo) => {
+test('catalogue renders 267 cards + rows with accurate counts', async ({ page }, testInfo) => {
   const errs = watchErrors(page);
   await page.goto('/');
   await expect(page).toHaveTitle(/IRAM Perfume/);
   await expect(page.locator('.frag-cell')).toHaveCount(TOTAL);
   await expect(page.locator('.frag-card')).toHaveCount(TOTAL);
-  await expect(page.locator('#filterCount')).toHaveText(/263 fragrances/);
-  await expect(page.locator('#filterCountMobile')).toHaveText(/263 fragrances/);
+  await expect(page.locator('#filterCount')).toHaveText(/267 fragrances/);
+  await expect(page.locator('#filterCountMobile')).toHaveText(/267 fragrances/);
   await expect(page.locator('#filterApply')).toHaveText(/Show all fragrances/);
   // raw (pre-JS) markup must carry the CURRENT count, not a long-obsolete one
   const raw = await (await page.request.get('/')).text();
   expect(raw).not.toMatch(/147 fragrances/);
-  expect(raw).toMatch(/Show 263 fragrances/);
+  expect(raw).toMatch(/Show 267 fragrances/);
   expect(errs).toEqual([]);
 });
 
@@ -284,7 +284,7 @@ test('stale cart price is re-priced from current data', async ({ page }, testInf
   await page.goto('/');
   await expect(page.locator('#cartDrawerBody .cart-item')).toHaveCount(1);
   const text = (await page.locator('#cartDrawerBody').textContent()) || '';
-  expect(text).toContain('919');   // current 30ml price
+  expect(text).toContain('1,079');  // current 30ml price (rendered with thousands separator)
   expect(text).not.toContain('111');
 });
 
@@ -571,7 +571,7 @@ test('bestsellers rail and 3ml price list render', async ({ page }) => {
   await expect(page.locator('#bestsellers .best-card[data-pid]')).toHaveCount(12);
   // 3ml list stays hidden until the hero banner CTA reveals it.
   await expect(page.locator('#threeMl')).toBeHidden();
-  await expect(page.locator('#threeMlList .three-ml-row')).toHaveCount(263);
+  await expect(page.locator('#threeMlList .three-ml-row')).toHaveCount(267);
   await page.evaluate(() => document.querySelector('.mobile-hero a[href="#threeMl"]').click());
   await expect(page.locator('#threeMl')).toBeVisible();
   await expect(page.locator('#threeMlList')).toHaveClass(/three-ml-open/);
