@@ -925,7 +925,7 @@
     "brandImg": "logos/afnan.png",
     "name": "Lynked Freedom",
     "gender": "Men",
-    "status": "instock",
+    "status": "soldout",
     "tags": [],
     "prices": {
       "3": 149,
@@ -936,12 +936,12 @@
       "7.5": 345
     },
     "statusPerSize": {
-      "3": "ok",
-      "5": "ok",
-      "10": "ok",
-      "20": "ok",
-      "30": "ok",
-      "7.5": "ok"
+      "3": "struck",
+      "5": "struck",
+      "10": "struck",
+      "20": "struck",
+      "30": "struck",
+      "7.5": "struck"
     },
     "inspired": "Y / MYSLF / Sauvage",
     "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Afnan/Lynked-Freedom-119003.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Afnan_Perfumes/freedom'>Parfumo</a>",
@@ -957,7 +957,7 @@
     "added": "",
     "slug": "afnan-lynked-freedom",
     "url": "https://iramperfume.in/fragrance/afnan-lynked-freedom.html",
-    "availability": "https://schema.org/InStock"
+    "availability": "https://schema.org/OutOfStock"
   },
   {
     "key": "Afnan|Modest Une Pour Homme",
@@ -3448,12 +3448,12 @@
     "status": "instock",
     "tags": [],
     "prices": {
-      "3": 125,
-      "5": 179,
-      "10": 339,
-      "20": 629,
-      "30": 899,
-      "7.5": 275
+      "3": 129,
+      "5": 189,
+      "10": 359,
+      "20": 665,
+      "30": 949,
+      "7.5": 289
     },
     "statusPerSize": {
       "3": "ok",
@@ -3768,12 +3768,12 @@
     "status": "instock",
     "tags": [],
     "prices": {
-      "3": 129,
-      "5": 189,
-      "10": 359,
-      "20": 665,
-      "30": 949,
-      "7.5": 289
+      "3": 125,
+      "5": 179,
+      "10": 339,
+      "20": 629,
+      "30": 899,
+      "7.5": 275
     },
     "statusPerSize": {
       "3": "ok",
@@ -4365,7 +4365,7 @@
     "brandImg": "logos/french-avenue.png",
     "name": "Spectre Ghost",
     "gender": "Men",
-    "status": "instock",
+    "status": "soldout",
     "tags": [],
     "prices": {
       "3": 149,
@@ -4376,12 +4376,12 @@
       "7.5": 339
     },
     "statusPerSize": {
-      "3": "ok",
-      "5": "ok",
-      "10": "ok",
-      "20": "ok",
-      "30": "ok",
-      "7.5": "ok"
+      "3": "struck",
+      "5": "struck",
+      "10": "struck",
+      "20": "struck",
+      "30": "struck",
+      "7.5": "struck"
     },
     "inspired": "Ani",
     "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/French-Avenue/Spectre-Ghost-94697.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/french-avenue/spectre-ghost'>Parfumo</a>",
@@ -4397,7 +4397,7 @@
     "added": "",
     "slug": "french-avenue-spectre-ghost",
     "url": "https://iramperfume.in/fragrance/french-avenue-spectre-ghost.html",
-    "availability": "https://schema.org/InStock"
+    "availability": "https://schema.org/OutOfStock"
   },
   {
     "key": "French Avenue|Vulcan Feu",
@@ -5565,7 +5565,7 @@
     "brandImg": "logos/khadlaj.png",
     "name": "Shiyaaka Sky",
     "gender": "Men",
-    "status": "instock",
+    "status": "soldout",
     "tags": [],
     "prices": {
       "3": 125,
@@ -5576,12 +5576,12 @@
       "7.5": 275
     },
     "statusPerSize": {
-      "3": "ok",
-      "5": "ok",
-      "10": "ok",
-      "20": "ok",
-      "30": "ok",
-      "7.5": "ok"
+      "3": "struck",
+      "5": "struck",
+      "10": "struck",
+      "20": "struck",
+      "30": "struck",
+      "7.5": "struck"
     },
     "inspired": "Guerlain Herbes Troublantes",
     "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Khadlaj-Perfumes/Shiyaaka-Sky-137096.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Khadlaj/shiyaaka-sky'>Parfumo</a>",
@@ -5597,7 +5597,7 @@
     "added": "2026-10-01",
     "slug": "khadlaj-shiyaaka-sky",
     "url": "https://iramperfume.in/fragrance/khadlaj-shiyaaka-sky.html",
-    "availability": "https://schema.org/InStock"
+    "availability": "https://schema.org/OutOfStock"
   },
   {
     "key": "Khadlaj|Karus Gold Absolu",
@@ -6285,7 +6285,7 @@
     "brandImg": "logos/lattafa.png",
     "name": "Raghba wood intense",
     "gender": "Unisex",
-    "status": "instock",
+    "status": "soldout",
     "tags": [],
     "prices": {
       "3": 95,
@@ -6296,8 +6296,8 @@
       "7.5": 195
     },
     "statusPerSize": {
-      "3": "ok",
-      "5": "ok",
+      "3": "struck",
+      "5": "struck",
       "10": "struck",
       "20": "struck",
       "30": "struck",
@@ -6317,7 +6317,7 @@
     "added": "",
     "slug": "lattafa-raghba-wood-intense",
     "url": "https://iramperfume.in/fragrance/lattafa-raghba-wood-intense.html",
-    "availability": "https://schema.org/InStock"
+    "availability": "https://schema.org/OutOfStock"
   },
   {
     "key": "Lattafa|Rave Now Rouge",
@@ -6485,7 +6485,7 @@
     "brandImg": "logos/lattafa.png",
     "name": "Jasoor",
     "gender": "Men",
-    "status": "instock",
+    "status": "soldout",
     "tags": [],
     "prices": {
       "3": 125,
@@ -6496,12 +6496,12 @@
       "7.5": 275
     },
     "statusPerSize": {
-      "3": "ok",
-      "5": "ok",
-      "10": "ok",
-      "20": "ok",
-      "30": "ok",
-      "7.5": "ok"
+      "3": "struck",
+      "5": "struck",
+      "10": "struck",
+      "20": "struck",
+      "30": "struck",
+      "7.5": "struck"
     },
     "inspired": "Born in Roma Coral Fantasy",
     "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Lattafa-Perfumes/Jasoor-85093.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Lattafa/jasoor'>Parfumo</a>",
@@ -6517,7 +6517,7 @@
     "added": "",
     "slug": "lattafa-jasoor",
     "url": "https://iramperfume.in/fragrance/lattafa-jasoor.html",
-    "availability": "https://schema.org/InStock"
+    "availability": "https://schema.org/OutOfStock"
   },
   {
     "key": "Lattafa|Raghba",
