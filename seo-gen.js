@@ -1019,10 +1019,12 @@ const BOTTLE_SHOP_HTML = `<div class="bottle-shop">
     </div>
   </div>
   <div class="bottle-card bottle-card-info" data-bottle="50">
-    <div class="bottle-media"><img src="bottles/50ml-bottle-on-demand.jpeg" alt="50ml perfume bottle on request" width="1400" height="1050" loading="lazy" decoding="async"></div>
+    <div class="bottle-media"><img src="bottles/50ml-bottle-on-demand.jpeg" alt="50ml bottle with pressurised atomizer and wooden cap" width="1400" height="1050" loading="lazy" decoding="async"></div>
     <div class="bottle-body">
       <div class="bottle-name">50ml</div>
-      <p class="bottle-note">On request &mdash; message us on WhatsApp for availability and price.</p>
+      <p class="bottle-note">Pressurised atomizer with a wooden cap.</p>
+      <div class="bottle-price">&#8377;70</div>
+      <p class="bottle-note">Available on request.</p>
       <a class="bottle-add bottle-add-wa" href="https://chat.whatsapp.com/JSWEIoCsFd96wzlRAeaewe" target="_blank" rel="noopener">Ask on WhatsApp</a>
     </div>
   </div>
