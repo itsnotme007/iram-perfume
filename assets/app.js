@@ -1167,6 +1167,13 @@ try{(function(){
   }
 })();}catch(e){console.warn('Bottle registry init failed:',e)}
 try{(function(){
+  var vials=window.__VIALS||[];
+  for(var i=0;i<vials.length;i++){
+    var v=vials[i],available=v.status!=='soldout',prices=[available?v.price:0,0,0,0,0,0],slots=[available,false,false,false,false,false];
+    window._products['Vials|'+v.id]={id:'Vials|'+v.id,brand:'Vials',frag:v.brand+' '+v.name,gender:'',badges:'',prices:prices,available:slots,inspired:'',links:'',attrs:{},isSoldOut:!available,isComingSoon:v.status==='coming'};
+  }
+})();}catch(e){console.warn('Vial registry init failed:',e)}
+try{(function(){
   var cart=[];
   try{var _raw=localStorage.getItem('iram_cart');cart=_raw?JSON.parse(_raw):[]}catch(e){cart=[]}
   if(!Array.isArray(cart))cart=[];
@@ -1185,10 +1192,11 @@ try{(function(){
       // shop-only sizes such as 4ml that are not in the fragrance size list).
       // Resolve availability from the registry entry rather than a slot index,
       // otherwise a valid bottle reads as unavailable once it reaches the cart.
-      var isBottle=it.brand==='Bottles';
+      var isBottle=it.brand==='Bottles',isVial=it.brand==='Vials';
       var idx=sizes.indexOf(it.size);
       var available=isBottle
         ? !!(d&&d.available&&d.available.some(function(a){return a}))
+        : isVial ? !!(d&&d.available&&d.available[0])
         : !!(d&&idx>=0&&d.available&&d.available[idx]);
       if(!available){
         if(!it.unavailable){it.unavailable=true;changed=true}
@@ -1199,7 +1207,7 @@ try{(function(){
       if(it.unavailable){delete it.unavailable;changed=true}
       var q=Math.max(1,Math.min(99,parseInt(it.qty,10)||1));
       if(q!==it.qty){it.qty=q;changed=true}
-      var cur=d.prices[idx];
+      var cur=isVial?d.prices[0]:d.prices[idx];
       if(cur&&Number(it.price)!==cur){it.price=cur;changed=true;repriced++}
       it.key=(it.pid||(it.brand+'|'+it.frag))+'|'+it.size;
       kept.push(it);
@@ -1265,6 +1273,7 @@ try{(function(){
     var d=productLookup(it.brand,it.frag,it.pid),idx=sizes.indexOf(it.size);
     // bottles are single-price; their size label may not be a fragrance slot
     if(it.brand==='Bottles')return !!(d&&d.available&&d.available.some(function(a){return a}));
+    if(it.brand==='Vials')return !!(d&&d.available&&d.available[0]);
     return !!(d&&idx>=0&&d.available&&d.available[idx]);
   }
   function totalItems(){var n=0;for(var i=0;i<cart.length;i++)if(itemAvailable(cart[i]))n+=cart[i].qty;return n}
@@ -1290,7 +1299,7 @@ try{(function(){
   function fmtRs(n){return '\u20B9'+Number(n).toLocaleString('en-IN')}
 
   function duplicateReason(brand,frag,size,pid){
-    if(brand==='Bottles')return null;
+    if(brand==='Bottles'||brand==='Vials')return null;
     var key=pid||(brand+'|'+frag);
     var sameSize=null,otherSizes=[];
     for(var i=0;i<cart.length;i++){
@@ -1386,7 +1395,7 @@ try{(function(){
     var decantEst=0;
     for(var i=0;i<cart.length;i++){
       var it=cart[i];
-      if(it.brand==='Bottles')continue;
+      if(it.brand==='Bottles'||it.brand==='Vials')continue;
       var fk=it.pid||(it.brand+'|'+it.frag);
       if(!fragSet[fk]){fragSet[fk]=1;uniqueFrags++}
       decantEst+=it.qty;

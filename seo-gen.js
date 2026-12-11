@@ -1216,6 +1216,7 @@ function vialCardHtml(v) {
     + '<h3 class="vial-name">' + esc(v.displayName) + '</h3>'
     + '<div class="vial-meta"><span class="vial-size">' + esc(v.size) + '</span><span class="vial-gender ' + genderClass + '">' + esc(v.gender) + '</span></div>'
     + '<div class="vial-price' + (soldOut ? ' vial-price-sold' : '') + '">' + rupees(v.price) + '</div>'
+    + (soldOut ? '' : '<button type="button" class="vial-add" data-vial-add data-vial-id="' + esc(v.id) + '" data-vial-brand="' + esc(v.brand) + '" data-vial-name="' + esc(v.displayName) + '" data-vial-size="' + esc(v.size) + '" data-vial-price="' + Number(v.price) + '">Add to Cart</button>')
     + '<div class="vial-attrs">'
     + chips('Scent', v.scent) + chips('Season', v.season) + chips('When', v.time)
     + chips('Occasion', v.occasion) + chips('Mood', v.mood)
@@ -1275,7 +1276,7 @@ function buildVials(mod) {
     + '\n</section>\n'
     + '</main>\n'
     + '<footer class="site-footer"><div><h2>IRAM Perfume</h2><p>Authentic designer and Middle Eastern decants, filled with care in India.</p><p>Free shipping on orders over \u20b9999 (min 2 decants).</p></div><div><h2>Shop</h2><a href="index.html#catalogue">All fragrances</a><a href="bottles.html">Bottle options</a><a href="vials.html" aria-current="page">Sample vials</a></div><div><h2>Contact</h2><a href="contact.html">Contact &amp; FAQs</a><a href="tel:' + PHONE_TEL + '">' + PHONE_DISPLAY + '</a><a href="mailto:' + EMAIL + '">' + EMAIL + '</a></div><div><h2>Follow</h2><a href="' + IG + '" target="_blank" rel="noopener">Instagram</a><a href="' + WA + '" target="_blank" rel="noopener">WhatsApp community</a><p>Secure packing \u00b7 India-wide delivery</p></div></footer>\n'
-    + '<script>(function(){var root=document.documentElement,s=null;try{s=localStorage.getItem(\'theme\')}catch(e){}if(s===\'dark\'||(!s&&window.matchMedia&&window.matchMedia(\'(prefers-color-scheme:dark)\').matches))root.setAttribute(\'data-theme\',\'dark\');document.querySelectorAll(\'[data-theme-toggle]\').forEach(function(t){t.addEventListener(\'click\',function(){var dark=root.getAttribute(\'data-theme\')===\'dark\';if(dark){root.removeAttribute(\'data-theme\');try{localStorage.setItem(\'theme\',\'light\')}catch(e){}}else{root.setAttribute(\'data-theme\',\'dark\');try{localStorage.setItem(\'theme\',\'dark\')}catch(e){}}})})})();</' + 'script>\n';
+    + '<script>(function(){var root=document.documentElement,s=null;try{s=localStorage.getItem(\'theme\')}catch(e){}if(s===\'dark\'||(!s&&window.matchMedia&&window.matchMedia(\'(prefers-color-scheme:dark)\').matches))root.setAttribute(\'data-theme\',\'dark\');document.querySelectorAll(\'[data-theme-toggle]\').forEach(function(t){t.addEventListener(\'click\',function(){var dark=root.getAttribute(\'data-theme\')===\'dark\';if(dark){root.removeAttribute(\'data-theme\');try{localStorage.setItem(\'theme\',\'light\')}catch(e){}}else{root.setAttribute(\'data-theme\',\'dark\');try{localStorage.setItem(\'theme\',\'dark\')}catch(e){}}})});document.querySelectorAll(\'[data-vial-add]\').forEach(function(b){b.addEventListener(\'click\',function(){var id=b.dataset.vialId,brand=b.dataset.vialBrand,frag=b.dataset.vialName,size=b.dataset.vialSize,price=Number(b.dataset.vialPrice),pid=\'Vials|\'+id,key=pid+\'|\'+size,cart=[];try{cart=JSON.parse(localStorage.getItem(\'iram_cart\')||\'[]\')}catch(e){}var item=cart.find(function(x){return x.key===key});if(item)item.qty=(Number(item.qty)||1)+1;else cart.push({key:key,brand:\'Vials\',frag:brand+\' \'+frag,size:size,price:price,qty:1,pid:pid});try{localStorage.setItem(\'iram_cart\',JSON.stringify(cart));b.textContent=\'Added to Cart ✓\';b.classList.add(\'vial-added\');setTimeout(function(){b.textContent=\'Add to Cart\';b.classList.remove(\'vial-added\')},1800)}catch(e){b.textContent=\'Cart unavailable\'}})})})();</' + 'script>\n';
 
   // Self-contained document, mirroring buildBottles: bottles.html and this page
   // are standalone and must not go through pageShell (that is the article shell,
@@ -1317,6 +1318,7 @@ function buildVials(mod) {
     + '.vial-gender{font-size:11px;font-weight:600;border-radius:999px;padding:2px 9px;color:#fff}'
     + '.vial-g-m{background:#1a1a2e}.vial-g-u{background:#5b3a8e}.vial-g-w{background:#a8326a}'
     + '.vial-price{font-size:20px;font-weight:700;color:var(--text-heading)}'
+    + '.vial-add{min-height:42px;border:0;border-radius:9px;padding:0 16px;background:var(--accent-primary);color:var(--text-on-dark);font:700 13px var(--font-ui);cursor:pointer;transition:filter .15s,transform .15s}.vial-add:hover{filter:brightness(1.12);transform:translateY(-1px)}.vial-add.vial-added{background:#2e7d32}'
     + '.vial-price-sold{color:#e94560;text-decoration:line-through}'
     + '.vial-card-sold .vial-media img{opacity:.55}'
     + '.vial-sold-badge{position:absolute;top:10px;left:10px;background:#e94560;color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;padding:4px 9px;border-radius:999px}'
@@ -1759,7 +1761,9 @@ function editHomepage(products, faqHtml, articlesHtml) {
     weather: p.weather, mood: p.mood, family: p.family, added: p.added
   }));
   const pjson = JSON.stringify(slim).split('</').join('<\\/');
-  const pblock = '<!--PRODUCTS_JSON-->\n<script>window.__PRODUCTS=' + pjson + ';</script>\n<!--/PRODUCTS_JSON-->\n';
+  const vialSlim = loadVials().map(v => ({ id: v.id, brand: v.brand, name: v.displayName, size: v.size, price: Number(v.price), status: v.status || 'instock' }));
+  const vjson = JSON.stringify(vialSlim).split('</').join('<\\/');
+  const pblock = '<!--PRODUCTS_JSON-->\n<script>window.__PRODUCTS=' + pjson + ';window.__VIALS=' + vjson + ';</script>\n<!--/PRODUCTS_JSON-->\n';
   out = out.slice(0, appIdx) + pblock + out.slice(appIdx);
 
   // 10) external asset cache-busters: ?v= = first 12 hex of the file's sha256,
