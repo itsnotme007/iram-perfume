@@ -1512,6 +1512,11 @@ try{(function(){
   function openDrawer(){drawer.classList.add('open');drawerOverlay.classList.add('open')}
   floatBtn.addEventListener('click',openDrawer);
   document.querySelectorAll('[data-open-cart]').forEach(function(btn){btn.addEventListener('click',openDrawer)});
+  if(new URLSearchParams(window.location.search).get('cart')==='open'){
+    openDrawer();
+    var cleanUrl=new URL(window.location.href);cleanUrl.searchParams.delete('cart');
+    window.history.replaceState(null,'',cleanUrl.pathname+cleanUrl.search+cleanUrl.hash);
+  }
   closeDrawerBtn.addEventListener('click',function(){drawer.classList.remove('open');drawerOverlay.classList.remove('open')});
   drawerOverlay.addEventListener('click',function(){drawer.classList.remove('open');drawerOverlay.classList.remove('open')});
 

@@ -820,6 +820,8 @@ body.pc-lock{overflow:hidden}
   .banner{display:none}
   .mobile-store-header{position:fixed;inset:0 0 auto;z-index:900;display:grid;grid-template-columns:44px 1fr 44px 44px 44px;align-items:center;height:58px;padding:0 8px;background:rgba(9,12,13,.96);border-bottom:1px solid rgba(212,175,55,.26);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
   .mobile-store-header button{width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:#f6f0e5;display:grid;place-items:center;cursor:pointer}
+  .subpage-mobile-header>a{height:44px;min-width:44px;display:grid;place-items:center;color:#f8f1e6;text-decoration:none}
+  .subpage-mobile-header .subpage-home{font-size:22px}
   .mobile-store-brand{justify-self:center;font:700 18px/1 Georgia,serif;letter-spacing:1.4px;color:#f8f1e6;text-decoration:none;white-space:nowrap}
   .mobile-store-header .mobile-cart-head{position:relative;text-decoration:none}
   .mobile-cart-head-count{position:absolute;top:3px;right:1px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:#d4af37;color:#211b13;font-size:10px;font-weight:800;display:none;place-items:center}
