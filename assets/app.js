@@ -1231,6 +1231,7 @@ try{(function(){
   var subtotalEl=document.getElementById('cartSubtotal');
   var shippingEl=document.getElementById('cartShipping');
   var totalEl=document.getElementById('cartTotal');
+  var cartMinimumNotice=document.getElementById('cartMinimumNotice');
   var copyBtn=document.getElementById('cartCopyOrder');
   var whatsappBtn=document.getElementById('cartWhatsApp');
   var ssPopup=document.getElementById('sizeSelector');
@@ -1283,6 +1284,7 @@ try{(function(){
     return d&&d.isComingSoon?'Coming soon':d&&d.isSoldOut?'Sold out':'Unavailable';
   }
   var CFG=window.IRAM_CONFIG||{};
+  var MIN_CART_VALUE=CFG.minCartValue||499;
   var FREE_SHIP_MIN=CFG.freeShipMin||999,FREE_SHIP_MIN_QTY=CFG.freeShipMinQty||2,FLAT_SHIP=CFG.shippingFlat||100;
   function baseShipping(s){return(s>=FREE_SHIP_MIN&&totalItems()>=FREE_SHIP_MIN_QTY)?0:FLAT_SHIP}
   function shipping(s){return s>0?baseShipping(s)+surcharge():0}
@@ -1478,6 +1480,13 @@ try{(function(){
     cartShipLabel.textContent=extraFee?'Shipping \u00B7 '+partner().name+' (+'+fmt(extraFee)+')':'Shipping \u00B7 '+partner().name;
     shippingEl.textContent=ship===0?'FREE':fmt(ship);
     totalEl.textContent=fmt(tot);
+    var minimumOrderMet=sub>=MIN_CART_VALUE;
+    copyBtn.disabled=!minimumOrderMet;
+    whatsappBtn.disabled=!minimumOrderMet;
+    if(cartMinimumNotice){
+      cartMinimumNotice.hidden=!cart.length||minimumOrderMet;
+      cartMinimumNotice.textContent='Minimum order value is '+fmt(MIN_CART_VALUE)+'. Add '+fmt(Math.max(0,MIN_CART_VALUE-sub))+' more to place your order.';
+    }
     clearBtn.style.display=cart.length?'':'none';
   }
 
@@ -1573,12 +1582,13 @@ try{(function(){
   }
 
   copyBtn.addEventListener('click',function(){
+    if(subtotal()<MIN_CART_VALUE){renderCart();return}
     var text=genOrderText();
     if(navigator.clipboard){navigator.clipboard.writeText(text).then(function(){copyBtn.textContent='\u2713 Copied!';setTimeout(function(){copyBtn.textContent='Copy Order'},2000)})}
     else{var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);copyBtn.textContent='\u2713 Copied!';setTimeout(function(){copyBtn.textContent='Copy Order'},2000)}
   });
 
-  whatsappBtn.addEventListener('click',function(){window.open('https://wa.me/919355533509?text='+encodeURIComponent(genOrderText()),'_blank')});
+  whatsappBtn.addEventListener('click',function(){if(subtotal()<MIN_CART_VALUE){renderCart();return}window.open('https://wa.me/919355533509?text='+encodeURIComponent(genOrderText()),'_blank')});
 
   clearBtn.addEventListener('click',function(){
     if(!cart.length)return;
@@ -2130,6 +2140,12 @@ try{(function(){
 
   setupDesktop();
   setupMobile();
+  if(new URLSearchParams(window.location.search).get('search')==='open'){
+    var searchTrigger=document.querySelector('[data-mobile-search]');
+    var searchField=document.getElementById('searchInput');
+    if(searchTrigger)searchTrigger.click();
+    else if(searchField){searchField.focus();searchField.dispatchEvent(new Event('input',{bubbles:true}))}
+  }
 })();}catch(e){console.warn('Search init failed:',e)}
 
 try{(function(){

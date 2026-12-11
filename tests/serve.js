@@ -70,7 +70,10 @@ function start(port) {
 }
 
 if (require.main === module) {
-  const port = Number(process.env.PORT) || 4176;
+  // Must match playwright.config.js webServer.url (4173). This file was moved to
+  // 4175 then 4176 on a feature branch, which left Playwright polling 4173 and
+  // every `npm test` run failing to start the server.
+  const port = Number(process.env.PORT) || 4173;
   start(port).then(() => console.log('Serving ' + ROOT + ' at http://127.0.0.1:' + port + '/'));
 }
 

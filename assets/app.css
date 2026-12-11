@@ -453,7 +453,10 @@ mark.highlight{background:var(--highlight-bg);color:inherit;padding:0 1px;border
 .cart-total-row{display:flex;justify-content:space-between;padding:2px 0;font-size:13px;color:#2d2a24}
 .cart-grand-total{font-weight:700;font-size:14px;color:#1a1a2e;border-top:1px solid #e8e2d9;padding-top:4px;margin-top:2px}
 .cart-actions{display:flex;gap:8px}
+.cart-minimum-notice{margin:0 0 10px;padding:10px 12px;border:1px solid var(--border-accent);border-radius:8px;background:var(--bg-elevated);color:var(--text-body);font-size:12px;line-height:1.45;font-weight:650}
+.cart-minimum-notice[hidden]{display:none}
 .cart-action-btn{flex:1;padding:8px;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;transition:all .15s;font-family:inherit}
+.cart-action-btn:disabled{opacity:.45;cursor:not-allowed;filter:saturate(.45)}
 .cart-copy-btn{background:#1a1a2e;color:#fff}
 .cart-copy-btn:hover{background:#0f3460}
 .cart-whatsapp-btn{background:#25D366;color:#fff}

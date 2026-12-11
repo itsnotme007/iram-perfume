@@ -6,6 +6,7 @@
     phoneTel: '+919355533509',
     email: 'perfumeiram@gmail.com',
     whatsappCommunity: 'https://chat.whatsapp.com/JSWEIoCsFd96wzlRAeaewe',
+    minCartValue: 499,
     freeShipMin: 999,
     freeShipMinQty: 2,
     shippingFlat: 100

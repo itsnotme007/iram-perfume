@@ -42,6 +42,7 @@ Rows are `6 × <td class="size-cell">`; index-based lookups use `cells[5]`/`pric
 - Cart uses `window._products` registry keyed by `brand|frag`
 - Sort: `#filterSort` (desktop toolbar) and `#pcSort` (inside the panel/sheet) are two selects over one `applySort()`; it reorders `.frag-cards` (mobile grids) and, above 1023px, the product rows of each `.frag-table` **globally across brand blocks** (`sortTable(table, mode)` — pristine order snapshotted per table; non-default sorts hide `.brand-cell` labels + drop `.brand-sep` borders, restoring them for `featured`)
 - Shipping: `FREE_SHIP_MIN=999` + `FREE_SHIP_MIN_QTY=2` constants live in **both** `index.html` (`baseShipping`) and `seo-gen.js` (copy) — free only when `sub>=999 && totalItems()>=2`, else flat ₹100; keep every FAQ/meta mention in sync via those constants
+- Minimum order: `config.js` `minCartValue` (currently ₹499) gates Copy Order and WhatsApp checkout; the cart explains how much remains. This is independent of the ₹999 free-shipping threshold.
 - NEW badge validity: `window.IRAM_NEW_DAYS_MS = 7d` set in the head script; the NEW-tag init and `expireNew` both read it (no more divergent 10d/7d)
 - v2.0 design: #FAF9F7 light bg, #D4AF37 gold accent
 
