@@ -2045,7 +2045,7 @@
     "brandImg": "logos/ahmed-al-maghribi.png",
     "name": "Bin Shaikh",
     "gender": "Unisex",
-    "status": "instock",
+    "status": "soldout",
     "tags": [],
     "prices": {
       "3": 279,
@@ -2056,12 +2056,12 @@
       "7.5": 599
     },
     "statusPerSize": {
-      "3": "ok",
-      "5": "ok",
-      "10": "ok",
-      "20": "ok",
-      "30": "ok",
-      "7.5": "ok"
+      "3": "struck",
+      "5": "struck",
+      "10": "struck",
+      "20": "struck",
+      "30": "struck",
+      "7.5": "struck"
     },
     "inspired": "Original",
     "links": "<a target=\"_blank\" href=\"https://www.fragrantica.com/perfume/Ahmed-Al-Maghribi/Bin-Shaikh-66619.html\">Fragrantica</a> <a target=\"_blank\" href=\"https://www.parfumo.com/Perfumes/Ahmed_Al_Maghribi/bin-shaikh\">Parfumo</a>",
@@ -2077,7 +2077,7 @@
     "added": "2026-11-09",
     "slug": "ahmed-al-maghribi-bin-shaikh",
     "url": "https://iramperfume.in/fragrance/ahmed-al-maghribi-bin-shaikh.html",
-    "availability": "https://schema.org/InStock"
+    "availability": "https://schema.org/OutOfStock"
   },
   {
     "key": "Ahmed Al Maghribi|Bombay Oud",
@@ -3920,6 +3920,124 @@
     "availability": "https://schema.org/InStock"
   },
   {
+    "key": "Armaf|Club de Nuit Sillage",
+    "brand": "Armaf",
+    "brandImg": "logos/armaf.png",
+    "name": "Club de Nuit Sillage",
+    "gender": "Unisex",
+    "status": "instock",
+    "tags": [],
+    "prices": {
+      "3": 129,
+      "5": 189,
+      "10": 359,
+      "20": 665,
+      "30": 949,
+      "7.5": 289
+    },
+    "statusPerSize": {
+      "3": "ok",
+      "5": "ok",
+      "10": "ok",
+      "20": "ok",
+      "30": "ok",
+      "7.5": "ok"
+    },
+    "inspired": "Original",
+    "links": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Armaf/Armaf-Club-de-Nuit-Sillage-64105.html\">Fragrantica</a>",
+    "linksRaw": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Armaf/Armaf-Club-de-Nuit-Sillage-64105.html\">Fragrantica</a>",
+    "cat": "Middle Eastern",
+    "scent": "citrus,musky,woody,fresh-spicy,powdery,aromatic,amber,fruity,floral,rose",
+    "season": "spring,summer,fall",
+    "occasion": "daily,office,travel",
+    "time": "day,night",
+    "weather": "hot,mild,cold",
+    "mood": "fresh,clean,elegant",
+    "family": "woody,floral,musky",
+    "added": "2026-12-12",
+    "slug": "armaf-club-de-nuit-sillage",
+    "url": "https://iramperfume.in/fragrance/armaf-club-de-nuit-sillage.html",
+    "availability": "https://schema.org/InStock",
+    "notes": {
+      "top": [
+        "Bergamot",
+        "Lemon",
+        "Lime",
+        "Black Currant",
+        "Violet Leaf",
+        "Ginger"
+      ],
+      "heart": [
+        "Rose",
+        "Iris",
+        "Jasmine"
+      ],
+      "base": [
+        "Ambroxan",
+        "Musk",
+        "Sandalwood",
+        "Cedar"
+      ]
+    }
+  },
+  {
+    "key": "Armaf|Club de Nuit Milestone",
+    "brand": "Armaf",
+    "brandImg": "logos/armaf.png",
+    "name": "Club de Nuit Milestone",
+    "gender": "Unisex",
+    "status": "instock",
+    "tags": [],
+    "prices": {
+      "3": 135,
+      "5": 199,
+      "10": 379,
+      "20": 709,
+      "30": 1019,
+      "7.5": 305
+    },
+    "statusPerSize": {
+      "3": "ok",
+      "5": "ok",
+      "10": "ok",
+      "20": "ok",
+      "30": "ok",
+      "7.5": "ok"
+    },
+    "inspired": "Original",
+    "links": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Armaf/Club-de-Nuit-Milestone-64104.html\">Fragrantica</a>",
+    "linksRaw": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Armaf/Club-de-Nuit-Milestone-64104.html\">Fragrantica</a>",
+    "cat": "Middle Eastern",
+    "scent": "aquatic,aromatic,woody,powdery,musky,fruity,violet,citrus,amber,sea-salt",
+    "season": "spring,summer,fall",
+    "occasion": "daily,office,travel",
+    "time": "day,night",
+    "weather": "hot,mild,cold",
+    "mood": "fresh,clean,relaxing",
+    "family": "woody,musky,floral",
+    "added": "2026-12-12",
+    "slug": "armaf-club-de-nuit-milestone",
+    "url": "https://iramperfume.in/fragrance/armaf-club-de-nuit-milestone.html",
+    "availability": "https://schema.org/InStock",
+    "notes": {
+      "top": [
+        "Sea Notes",
+        "Red Fruits",
+        "Bergamot"
+      ],
+      "heart": [
+        "Violet",
+        "White Woods",
+        "Sandalwood"
+      ],
+      "base": [
+        "Musk",
+        "Ambroxan",
+        "Vetiver"
+      ]
+    }
+  },
+  {
     "key": "Assaf|Tobacco Jam 50",
     "brand": "Assaf",
     "brandImg": "logos/assaf.png",
@@ -5400,6 +5518,61 @@
     "availability": "https://schema.org/InStock"
   },
   {
+    "key": "Ibraq|Raspberry Musk",
+    "brand": "Ibraq",
+    "brandImg": "logos/ibraq.png",
+    "name": "Raspberry Musk",
+    "gender": "Unisex",
+    "status": "instock",
+    "tags": [],
+    "prices": {
+      "3": 125,
+      "5": 179,
+      "10": 339,
+      "20": 629,
+      "30": 899,
+      "7.5": 275
+    },
+    "statusPerSize": {
+      "3": "ok",
+      "5": "ok",
+      "10": "ok",
+      "20": "ok",
+      "30": "ok",
+      "7.5": "ok"
+    },
+    "inspired": "Original",
+    "links": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Ibraheem-AlQurashi/Raspberry-Musk-100508.html\">Fragrantica</a>",
+    "linksRaw": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Ibraheem-AlQurashi/Raspberry-Musk-100508.html\">Fragrantica</a>",
+    "cat": "Middle Eastern",
+    "scent": "fruity,sweet,iris,vanilla,powdery,violet,earthy,rose,musky",
+    "season": "spring,summer,fall,winter",
+    "occasion": "daily,date-night,travel",
+    "time": "day,night",
+    "weather": "hot,mild,cold",
+    "mood": "romantic,cozy,elegant",
+    "family": "floral,fruity",
+    "added": "2026-12-12",
+    "slug": "ibraq-raspberry-musk",
+    "url": "https://iramperfume.in/fragrance/ibraq-raspberry-musk.html",
+    "availability": "https://schema.org/InStock",
+    "notes": {
+      "top": [
+        "Raspberry",
+        "Iris"
+      ],
+      "heart": [
+        "Vanilla",
+        "Red Berries"
+      ],
+      "base": [
+        "Musk",
+        "Fruity Notes",
+        "Raspberry"
+      ]
+    }
+  },
+  {
     "key": "Khadlaj|Mocha Latte",
     "brand": "Khadlaj",
     "brandImg": "logos/khadlaj.png",
@@ -5565,7 +5738,7 @@
     "brandImg": "logos/khadlaj.png",
     "name": "Shiyaaka Sky",
     "gender": "Men",
-    "status": "soldout",
+    "status": "instock",
     "tags": [],
     "prices": {
       "3": 125,
@@ -5576,12 +5749,12 @@
       "7.5": 275
     },
     "statusPerSize": {
-      "3": "struck",
-      "5": "struck",
-      "10": "struck",
-      "20": "struck",
-      "30": "struck",
-      "7.5": "struck"
+      "3": "ok",
+      "5": "ok",
+      "10": "ok",
+      "20": "ok",
+      "30": "ok",
+      "7.5": "ok"
     },
     "inspired": "Guerlain Herbes Troublantes",
     "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Khadlaj-Perfumes/Shiyaaka-Sky-137096.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Khadlaj/shiyaaka-sky'>Parfumo</a>",
@@ -5597,7 +5770,7 @@
     "added": "2026-10-01",
     "slug": "khadlaj-shiyaaka-sky",
     "url": "https://iramperfume.in/fragrance/khadlaj-shiyaaka-sky.html",
-    "availability": "https://schema.org/OutOfStock"
+    "availability": "https://schema.org/InStock"
   },
   {
     "key": "Khadlaj|Karus Gold Absolu",
@@ -8520,6 +8693,120 @@
     "availability": "https://schema.org/InStock"
   },
   {
+    "key": "Rasasi|Hawas Tropical",
+    "brand": "Rasasi",
+    "brandImg": "logos/rasasi.png",
+    "name": "Hawas Tropical",
+    "gender": "Men",
+    "status": "instock",
+    "tags": [],
+    "prices": {
+      "3": 129,
+      "5": 189,
+      "10": 359,
+      "20": 665,
+      "30": 949,
+      "7.5": 289
+    },
+    "statusPerSize": {
+      "3": "ok",
+      "5": "ok",
+      "10": "ok",
+      "20": "ok",
+      "30": "ok",
+      "7.5": "ok"
+    },
+    "inspired": "Original",
+    "links": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rasasi/Hawas-for-Him-Tropical-108054.html\">Fragrantica</a>",
+    "linksRaw": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rasasi/Hawas-for-Him-Tropical-108054.html\">Fragrantica</a>",
+    "cat": "Middle Eastern",
+    "scent": "sweet,green,woody,tropical,vanilla,fresh,aromatic,powdery,creamy,fruity,coconut,mint,ginger",
+    "season": "spring,summer,fall",
+    "occasion": "daily,travel,gym",
+    "time": "day,evening",
+    "weather": "hot,mild",
+    "mood": "fresh,energetic,relaxing",
+    "family": "aromatic,tropical",
+    "added": "2026-12-12",
+    "slug": "rasasi-hawas-tropical",
+    "url": "https://iramperfume.in/fragrance/rasasi-hawas-tropical.html",
+    "availability": "https://schema.org/InStock",
+    "notes": {
+      "top": [
+        "Coconut Water",
+        "Fig Leaf",
+        "Ginger"
+      ],
+      "heart": [
+        "Coconut",
+        "Fig",
+        "Mint"
+      ],
+      "base": [
+        "Sandalwood",
+        "Tonka Bean",
+        "Musk"
+      ]
+    }
+  },
+  {
+    "key": "Rasasi|Hawas Elixir",
+    "brand": "Rasasi",
+    "brandImg": "logos/rasasi.png",
+    "name": "Hawas Elixir",
+    "gender": "Unisex",
+    "status": "instock",
+    "tags": [],
+    "prices": {
+      "3": 125,
+      "5": 179,
+      "10": 339,
+      "20": 629,
+      "30": 899,
+      "7.5": 275
+    },
+    "statusPerSize": {
+      "3": "ok",
+      "5": "ok",
+      "10": "ok",
+      "20": "ok",
+      "30": "ok",
+      "7.5": "ok"
+    },
+    "inspired": "Original",
+    "links": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rasasi/Hawas-Elixir-110808.html\">Fragrantica</a>",
+    "linksRaw": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rasasi/Hawas-Elixir-110808.html\">Fragrantica</a>",
+    "cat": "Middle Eastern",
+    "scent": "vanilla,aromatic,green,sweet,fresh-spicy,warm-spicy,amber,gourmand,lavender,powdery,mint",
+    "season": "winter,fall,spring",
+    "occasion": "date-night,party,evening",
+    "time": "evening,night,day",
+    "weather": "cold,mild",
+    "mood": "bold,sexy,cozy",
+    "family": "oriental,vanilla,gourmand",
+    "added": "2026-12-12",
+    "slug": "rasasi-hawas-elixir",
+    "url": "https://iramperfume.in/fragrance/rasasi-hawas-elixir.html",
+    "availability": "https://schema.org/InStock",
+    "notes": {
+      "top": [
+        "Mint",
+        "Bergamot",
+        "Artemisia"
+      ],
+      "heart": [
+        "Dark Chocolate",
+        "Lavender",
+        "Benzoin"
+      ],
+      "base": [
+        "Vanilla",
+        "Tonka Bean",
+        "White Musk"
+      ]
+    }
+  },
+  {
     "key": "Rayhaan|Aquatica",
     "brand": "Rayhaan",
     "brandImg": "logos/rayhaan.png",
@@ -9158,6 +9445,115 @@
     "slug": "rayhaan-tiger",
     "url": "https://iramperfume.in/fragrance/rayhaan-tiger.html",
     "availability": "https://schema.org/InStock"
+  },
+  {
+    "key": "Rayhaan|Nava Sol",
+    "brand": "Rayhaan",
+    "brandImg": "logos/rayhaan.png",
+    "name": "Nava Sol",
+    "gender": "Unisex",
+    "status": "instock",
+    "tags": [],
+    "prices": {
+      "3": 125,
+      "5": 179,
+      "10": 339,
+      "20": 629,
+      "30": 899,
+      "7.5": 275
+    },
+    "statusPerSize": {
+      "3": "ok",
+      "5": "ok",
+      "10": "ok",
+      "20": "ok",
+      "30": "ok",
+      "7.5": "ok"
+    },
+    "inspired": "Original",
+    "links": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rayhaan/Nava-Sol-138578.html\">Fragrantica</a>",
+    "linksRaw": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rayhaan/Nava-Sol-138578.html\">Fragrantica</a>",
+    "cat": "Middle Eastern",
+    "scent": "floral,powdery,musky,violet,woody,fruity,amber,citrus,animalic,sweet",
+    "season": "spring,summer,fall,winter",
+    "occasion": "daily,office,date",
+    "time": "day,night",
+    "weather": "hot,mild,cold",
+    "mood": "clean,relaxing,elegant",
+    "family": "floral,woody,musk",
+    "added": "2026-12-12",
+    "slug": "rayhaan-nava-sol",
+    "url": "https://iramperfume.in/fragrance/rayhaan-nava-sol.html",
+    "availability": "https://schema.org/InStock",
+    "notes": {
+      "top": [
+        "Sapodilla",
+        "Ambrette"
+      ],
+      "heart": [
+        "Magnolia",
+        "Violet",
+        "Sandalwood"
+      ],
+      "base": [
+        "Musk",
+        "Ambergris",
+        "Cedar"
+      ]
+    }
+  },
+  {
+    "key": "Rayhaan|Cedrus Blanc",
+    "brand": "Rayhaan",
+    "brandImg": "logos/rayhaan.png",
+    "name": "Cedrus Blanc",
+    "gender": "Unisex",
+    "status": "instock",
+    "tags": [],
+    "prices": {
+      "3": 125,
+      "5": 179,
+      "10": 339,
+      "20": 629,
+      "30": 899,
+      "7.5": 275
+    },
+    "statusPerSize": {
+      "3": "ok",
+      "5": "ok",
+      "10": "ok",
+      "20": "ok",
+      "30": "ok",
+      "7.5": "ok"
+    },
+    "inspired": "Original",
+    "links": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rayhaan/Cedrus-Blanc-138575.html\">Fragrantica</a>",
+    "linksRaw": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rayhaan/Cedrus-Blanc-138575.html\">Fragrantica</a>",
+    "cat": "Middle Eastern",
+    "scent": "woody,fresh,citrus,fresh-spicy,powdery,musky",
+    "season": "spring,summer,fall",
+    "occasion": "daily,office,travel",
+    "time": "day",
+    "weather": "hot,mild",
+    "mood": "clean,fresh,elegant",
+    "family": "floral,woody,musk",
+    "added": "2026-12-12",
+    "slug": "rayhaan-cedrus-blanc",
+    "url": "https://iramperfume.in/fragrance/rayhaan-cedrus-blanc.html",
+    "availability": "https://schema.org/InStock",
+    "notes": {
+      "top": [
+        "Aldehydes",
+        "Bergamot"
+      ],
+      "heart": [
+        "Orange Blossom"
+      ],
+      "base": [
+        "Cedarwood",
+        "White Musk"
+      ]
+    }
   },
   {
     "key": "Reef|Reef 33",

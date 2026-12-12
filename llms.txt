@@ -144,7 +144,7 @@
 - [Rose Noir](https://iramperfume.in/fragrance/ahmed-al-maghribi-rose-noir.html) (Women): 3ml ₹169 | 5ml ₹255 | 7.5ml ₹375 | 10ml ₹469 | 20ml ₹885 | 30ml ₹1279
 - [Ignite Oud](https://iramperfume.in/fragrance/ahmed-al-maghribi-ignite-oud.html) (Unisex): 3ml ₹275 | 5ml ₹409 | 7.5ml ₹589 | 10ml ₹735 | 20ml ₹1419 | 30ml ₹2079
 - [Ghaf](https://iramperfume.in/fragrance/ahmed-al-maghribi-ghaf.html) (Unisex): 3ml ₹145 | 5ml ₹215 | 7.5ml ₹319 | 10ml ₹399 | 20ml ₹749 | 30ml ₹1079
-- [Bin Shaikh](https://iramperfume.in/fragrance/ahmed-al-maghribi-bin-shaikh.html) (Unisex): 3ml ₹279 | 5ml ₹419 | 7.5ml ₹599 | 10ml ₹749 | 20ml ₹1445 | 30ml ₹2119
+- [Bin Shaikh](https://iramperfume.in/fragrance/ahmed-al-maghribi-bin-shaikh.html) (Unisex, soldout): 3ml ₹279 | 5ml ₹419 | 7.5ml ₹599 | 10ml ₹749 | 20ml ₹1445 | 30ml ₹2119
 - [Bombay Oud](https://iramperfume.in/fragrance/ahmed-al-maghribi-bombay-oud.html) (Unisex): 3ml ₹265 | 5ml ₹399 | 7.5ml ₹575 | 10ml ₹715 | 20ml ₹1379 | 30ml ₹2019
 - [Azure Royal](https://iramperfume.in/fragrance/ahmed-al-maghribi-azure-royal.html) (Unisex): 3ml ₹129 | 5ml ₹185 | 7.5ml ₹279 | 10ml ₹349 | 20ml ₹649 | 30ml ₹929
 - [Musk & Roses](https://iramperfume.in/fragrance/ahmed-al-maghribi-musk-roses.html) (Women): 3ml ₹159 | 5ml ₹239 | 7.5ml ₹355 | 10ml ₹439 | 20ml ₹829 | 30ml ₹1199
@@ -203,6 +203,8 @@
 - [Tres Nuit](https://iramperfume.in/fragrance/armaf-tres-nuit.html) (Men): 3ml ₹95 | 5ml ₹129 | 7.5ml ₹189 | 10ml ₹239 | 20ml ₹425 | 30ml ₹589
 - [Club de Nuit Elite](https://iramperfume.in/fragrance/armaf-club-de-nuit-elite.html) (Men): 3ml ₹209 | 5ml ₹315 | 7.5ml ₹459 | 10ml ₹575 | 20ml ₹1099 | 30ml ₹1599
 - [Odyssey Homme](https://iramperfume.in/fragrance/armaf-odyssey-homme.html) (Men): 3ml ₹105 | 5ml ₹149 | 7.5ml ₹219 | 10ml ₹275 | 20ml ₹499 | 30ml ₹699
+- [Club de Nuit Sillage](https://iramperfume.in/fragrance/armaf-club-de-nuit-sillage.html) (Unisex): 3ml ₹129 | 5ml ₹189 | 7.5ml ₹289 | 10ml ₹359 | 20ml ₹665 | 30ml ₹949
+- [Club de Nuit Milestone](https://iramperfume.in/fragrance/armaf-club-de-nuit-milestone.html) (Unisex): 3ml ₹135 | 5ml ₹199 | 7.5ml ₹305 | 10ml ₹379 | 20ml ₹709 | 30ml ₹1019
 
 ### Assaf
 - [Tobacco Jam 50](https://iramperfume.in/fragrance/assaf-tobacco-jam-50.html) (Unisex): 3ml ₹195 | 5ml ₹295 | 7.5ml ₹429 | 10ml ₹535 | 20ml ₹1015 | 30ml ₹1475
@@ -250,13 +252,14 @@
 - [Spanish Tobacco](https://iramperfume.in/fragrance/ibraq-spanish-tobacco.html) (Unisex): 3ml ₹139 | 5ml ₹215 | 7.5ml ₹319 | 10ml ₹399 | 20ml ₹745 | 30ml ₹1069
 - [Dominican Tobacco](https://iramperfume.in/fragrance/ibraq-dominican-tobacco.html) (Unisex): 3ml ₹139 | 5ml ₹215 | 7.5ml ₹319 | 10ml ₹399 | 20ml ₹745 | 30ml ₹1069
 - [French Tobacco](https://iramperfume.in/fragrance/ibraq-french-tobacco.html) (Unisex): 3ml ₹139 | 5ml ₹215 | 7.5ml ₹319 | 10ml ₹399 | 20ml ₹745 | 30ml ₹1069
+- [Raspberry Musk](https://iramperfume.in/fragrance/ibraq-raspberry-musk.html) (Unisex): 3ml ₹125 | 5ml ₹179 | 7.5ml ₹275 | 10ml ₹339 | 20ml ₹629 | 30ml ₹899
 
 ### Khadlaj
 - [Mocha Latte](https://iramperfume.in/fragrance/khadlaj-mocha-latte.html) (Unisex): 3ml ₹109 | 5ml ₹155 | 7.5ml ₹229 | 10ml ₹289 | 20ml ₹525 | 30ml ₹739
 - [Shiyaaka Snow](https://iramperfume.in/fragrance/khadlaj-shiyaaka-snow.html) (Men): 3ml ₹119 | 5ml ₹175 | 7.5ml ₹259 | 10ml ₹325 | 20ml ₹599 | 30ml ₹849
 - [Shiyaaka Shadow](https://iramperfume.in/fragrance/khadlaj-shiyaaka-shadow.html) (Men): 3ml ₹119 | 5ml ₹175 | 7.5ml ₹259 | 10ml ₹325 | 20ml ₹599 | 30ml ₹849
 - [Island](https://iramperfume.in/fragrance/khadlaj-island.html) (Unisex): 3ml ₹109 | 5ml ₹155 | 7.5ml ₹235 | 10ml ₹289 | 20ml ₹529 | 30ml ₹749
-- [Shiyaaka Sky](https://iramperfume.in/fragrance/khadlaj-shiyaaka-sky.html) (Men, soldout): 3ml ₹125 | 5ml ₹179 | 7.5ml ₹275 | 10ml ₹339 | 20ml ₹629 | 30ml ₹899
+- [Shiyaaka Sky](https://iramperfume.in/fragrance/khadlaj-shiyaaka-sky.html) (Men): 3ml ₹125 | 5ml ₹179 | 7.5ml ₹275 | 10ml ₹339 | 20ml ₹629 | 30ml ₹899
 - [Karus Gold Absolu](https://iramperfume.in/fragrance/khadlaj-karus-gold-absolu.html) (Unisex): 3ml ₹115 | 5ml ₹165 | 7.5ml ₹249 | 10ml ₹309 | 20ml ₹565 | 30ml ₹799
 - [Onyx Gold](https://iramperfume.in/fragrance/khadlaj-onyx-gold.html) (Unisex): 3ml ₹115 | 5ml ₹165 | 7.5ml ₹249 | 10ml ₹309 | 20ml ₹565 | 30ml ₹799
 - [Island Dreams](https://iramperfume.in/fragrance/khadlaj-island-dreams.html) (Unisex): 3ml ₹109 | 5ml ₹155 | 7.5ml ₹235 | 10ml ₹289 | 20ml ₹529 | 30ml ₹749
@@ -346,6 +349,8 @@
 - [Hawas Nautilus](https://iramperfume.in/fragrance/rasasi-hawas-nautilus.html) (Men): 3ml ₹145 | 5ml ₹219 | 7.5ml ₹329 | 10ml ₹409 | 20ml ₹765 | 30ml ₹1099
 - [Hawas Lava Gold](https://iramperfume.in/fragrance/rasasi-hawas-lava-gold.html) (Men): 3ml ₹159 | 5ml ₹239 | 7.5ml ₹355 | 10ml ₹439 | 20ml ₹829 | 30ml ₹1199
 - [Hawas Thunder](https://iramperfume.in/fragrance/rasasi-hawas-thunder.html) (Men): 3ml ₹159 | 5ml ₹239 | 7.5ml ₹355 | 10ml ₹439 | 20ml ₹829 | 30ml ₹1199
+- [Hawas Tropical](https://iramperfume.in/fragrance/rasasi-hawas-tropical.html) (Men): 3ml ₹129 | 5ml ₹189 | 7.5ml ₹289 | 10ml ₹359 | 20ml ₹665 | 30ml ₹949
+- [Hawas Elixir](https://iramperfume.in/fragrance/rasasi-hawas-elixir.html) (Unisex): 3ml ₹125 | 5ml ₹179 | 7.5ml ₹275 | 10ml ₹339 | 20ml ₹629 | 30ml ₹899
 
 ### Rayhaan
 - [Aquatica](https://iramperfume.in/fragrance/rayhaan-aquatica.html) (Men): 3ml ₹119 | 5ml ₹175 | 7.5ml ₹259 | 10ml ₹325 | 20ml ₹599 | 30ml ₹849
@@ -364,6 +369,8 @@
 - [Italia](https://iramperfume.in/fragrance/rayhaan-italia.html) (Men): 3ml ₹119 | 5ml ₹175 | 7.5ml ₹259 | 10ml ₹325 | 20ml ₹599 | 30ml ₹849
 - [Vantage](https://iramperfume.in/fragrance/rayhaan-vantage.html) (Unisex): 3ml ₹129 | 5ml ₹189 | 7.5ml ₹285 | 10ml ₹355 | 20ml ₹659 | 30ml ₹939
 - [Tiger](https://iramperfume.in/fragrance/rayhaan-tiger.html) (Men): 3ml ₹119 | 5ml ₹175 | 7.5ml ₹259 | 10ml ₹325 | 20ml ₹599 | 30ml ₹849
+- [Nava Sol](https://iramperfume.in/fragrance/rayhaan-nava-sol.html) (Unisex): 3ml ₹125 | 5ml ₹179 | 7.5ml ₹275 | 10ml ₹339 | 20ml ₹629 | 30ml ₹899
+- [Cedrus Blanc](https://iramperfume.in/fragrance/rayhaan-cedrus-blanc.html) (Unisex): 3ml ₹125 | 5ml ₹179 | 7.5ml ₹275 | 10ml ₹339 | 20ml ₹629 | 30ml ₹899
 
 ### Reef
 - [Reef 33](https://iramperfume.in/fragrance/reef-reef-33.html) (Unisex): 3ml ₹135 | 5ml ₹199 | 7.5ml ₹299 | 10ml ₹375 | 20ml ₹699 | 30ml ₹999
