@@ -3944,8 +3944,8 @@
       "7.5": "ok"
     },
     "inspired": "Original",
-    "links": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Armaf/Armaf-Club-de-Nuit-Sillage-64105.html\">Fragrantica</a>",
-    "linksRaw": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Armaf/Armaf-Club-de-Nuit-Sillage-64105.html\">Fragrantica</a>",
+    "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Armaf/Armaf-Club-de-Nuit-Sillage-64105.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-sillage-eau-de-parfum'>Parfumo</a>",
+    "linksRaw": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Armaf/Armaf-Club-de-Nuit-Sillage-64105.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-sillage-eau-de-parfum'>Parfumo</a>",
     "cat": "Middle Eastern",
     "scent": "citrus,musky,woody,fresh-spicy,powdery,aromatic,amber,fruity,floral,rose",
     "season": "spring,summer,fall",
@@ -4005,8 +4005,8 @@
       "7.5": "ok"
     },
     "inspired": "Original",
-    "links": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Armaf/Club-de-Nuit-Milestone-64104.html\">Fragrantica</a>",
-    "linksRaw": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Armaf/Club-de-Nuit-Milestone-64104.html\">Fragrantica</a>",
+    "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Armaf/Club-de-Nuit-Milestone-64104.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-milestone-eau-de-parfum'>Parfumo</a>",
+    "linksRaw": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Armaf/Club-de-Nuit-Milestone-64104.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-milestone-eau-de-parfum'>Parfumo</a>",
     "cat": "Middle Eastern",
     "scent": "aquatic,aromatic,woody,powdery,musky,fruity,violet,citrus,amber,sea-salt",
     "season": "spring,summer,fall",
@@ -7818,7 +7818,7 @@
     "brandImg": "logos/paris-corner.png",
     "name": "Rifaaqat",
     "gender": "Unisex",
-    "status": "instock",
+    "status": "soldout",
     "tags": [],
     "prices": {
       "3": 125,
@@ -7829,12 +7829,12 @@
       "7.5": 275
     },
     "statusPerSize": {
-      "3": "ok",
-      "5": "ok",
-      "10": "ok",
-      "20": "ok",
-      "30": "ok",
-      "7.5": "ok"
+      "3": "struck",
+      "5": "struck",
+      "10": "struck",
+      "20": "struck",
+      "30": "struck",
+      "7.5": "struck"
     },
     "inspired": "Babycat YSL",
     "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/PARIS-CORNER/Rifaaqat-99060.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/paris-corner/rifaaqat'>Parfumo</a>",
@@ -7850,7 +7850,7 @@
     "added": "",
     "slug": "paris-corner-rifaqaat",
     "url": "https://iramperfume.in/fragrance/paris-corner-rifaqaat.html",
-    "availability": "https://schema.org/InStock"
+    "availability": "https://schema.org/OutOfStock"
   },
   {
     "key": "Paris Corner|Rifaqaat Adorn",
@@ -8717,8 +8717,8 @@
       "7.5": "ok"
     },
     "inspired": "Original",
-    "links": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rasasi/Hawas-for-Him-Tropical-108054.html\">Fragrantica</a>",
-    "linksRaw": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rasasi/Hawas-for-Him-Tropical-108054.html\">Fragrantica</a>",
+    "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Rasasi/Hawas-for-Him-Tropical-108054.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Rasasi/hawas-tropical-tropical'>Parfumo</a>",
+    "linksRaw": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Rasasi/Hawas-for-Him-Tropical-108054.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Rasasi/hawas-tropical-tropical'>Parfumo</a>",
     "cat": "Middle Eastern",
     "scent": "sweet,green,woody,tropical,vanilla,fresh,aromatic,powdery,creamy,fruity,coconut,mint,ginger",
     "season": "spring,summer,fall",
@@ -8774,8 +8774,8 @@
       "7.5": "ok"
     },
     "inspired": "Original",
-    "links": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rasasi/Hawas-Elixir-110808.html\">Fragrantica</a>",
-    "linksRaw": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rasasi/Hawas-Elixir-110808.html\">Fragrantica</a>",
+    "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Rasasi/Hawas-Elixir-110808.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Rasasi/hawas-elixir-elixir'>Parfumo</a>",
+    "linksRaw": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Rasasi/Hawas-Elixir-110808.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Rasasi/hawas-elixir-elixir'>Parfumo</a>",
     "cat": "Middle Eastern",
     "scent": "vanilla,aromatic,green,sweet,fresh-spicy,warm-spicy,amber,gourmand,lavender,powdery,mint",
     "season": "winter,fall,spring",
@@ -9471,8 +9471,8 @@
       "7.5": "ok"
     },
     "inspired": "Original",
-    "links": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rayhaan/Nava-Sol-138578.html\">Fragrantica</a>",
-    "linksRaw": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rayhaan/Nava-Sol-138578.html\">Fragrantica</a>",
+    "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Rayhaan/Nava-Sol-138578.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/rayhaan/nava-sol'>Parfumo</a>",
+    "linksRaw": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Rayhaan/Nava-Sol-138578.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/rayhaan/nava-sol'>Parfumo</a>",
     "cat": "Middle Eastern",
     "scent": "floral,powdery,musky,violet,woody,fruity,amber,citrus,animalic,sweet",
     "season": "spring,summer,fall,winter",
@@ -9527,8 +9527,8 @@
       "7.5": "ok"
     },
     "inspired": "Original",
-    "links": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rayhaan/Cedrus-Blanc-138575.html\">Fragrantica</a>",
-    "linksRaw": "<a target=\"_blank\" rel=\"noopener\" href=\"https://www.fragrantica.com/perfume/Rayhaan/Cedrus-Blanc-138575.html\">Fragrantica</a>",
+    "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Rayhaan/Cedrus-Blanc-138575.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/rayhaan/cedrus-blanc'>Parfumo</a>",
+    "linksRaw": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Rayhaan/Cedrus-Blanc-138575.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/rayhaan/cedrus-blanc'>Parfumo</a>",
     "cat": "Middle Eastern",
     "scent": "woody,fresh,citrus,fresh-spicy,powdery,musky",
     "season": "spring,summer,fall",
