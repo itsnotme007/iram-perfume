@@ -2205,7 +2205,7 @@
     "brandImg": "logos/ahmed-al-maghribi.png",
     "name": "Aqua Oud",
     "gender": "Unisex",
-    "status": "instock",
+    "status": "soldout",
     "tags": [],
     "prices": {
       "3": 129,
@@ -2216,12 +2216,12 @@
       "7.5": 289
     },
     "statusPerSize": {
-      "3": "ok",
-      "5": "ok",
-      "10": "ok",
-      "20": "ok",
-      "30": "ok",
-      "7.5": "ok"
+      "3": "struck",
+      "5": "struck",
+      "10": "struck",
+      "20": "struck",
+      "30": "struck",
+      "7.5": "struck"
     },
     "inspired": "Acqua di Gio Profumo Giorgio Armani",
     "links": "<a target=\"_blank\" rel=\"noopener\" href='https://www.fragrantica.com/perfume/Ahmed%20Al%20Maghribi/Ahmed-Al-Maghribi-Aqua-Oud-111001.html'>Fragrantica</a> <a target=\"_blank\" rel=\"noopener\" href='https://www.parfumo.com/Perfumes/Ahmed_Al_Maghribi/aqua-oud'>Parfumo</a> <a target=\"_blank\" rel=\"noopener\" href='https://ahmedalmaghribi.co.in/collections/perfumes/products/aqua-oud-90ml'>Brand Website</a>",
@@ -2237,7 +2237,7 @@
     "added": "2026-11-21",
     "slug": "ahmed-al-maghribi-aqua-oud",
     "url": "https://iramperfume.in/fragrance/ahmed-al-maghribi-aqua-oud.html",
-    "availability": "https://schema.org/InStock"
+    "availability": "https://schema.org/OutOfStock"
   },
   {
     "key": "Ahmed Al Maghribi|Oud & Roses",
