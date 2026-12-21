@@ -7506,7 +7506,7 @@
     "brandImg": "logos/paris-corner.png",
     "name": "Rifaaqat Adorn",
     "gender": "Unisex",
-    "status": "instock",
+    "status": "soldout",
     "tags": [],
     "prices": {
       "4": 155,
@@ -7516,11 +7516,11 @@
       "7.5": 249
     },
     "statusPerSize": {
-      "4": "ok",
-      "10": "ok",
-      "20": "ok",
-      "30": "ok",
-      "7.5": "ok"
+      "4": "struck",
+      "10": "struck",
+      "20": "struck",
+      "30": "struck",
+      "7.5": "struck"
     },
     "inspired": "YSL Tuxedo",
     "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/PARIS-CORNER/Rifaaqat-Adorn-98136.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/paris-corner/rifaaqat-adorn'>Parfumo</a>",
@@ -7536,7 +7536,7 @@
     "added": "",
     "slug": "paris-corner-rifaqaat-adorn",
     "url": "https://iramperfume.in/fragrance/paris-corner-rifaqaat-adorn.html",
-    "availability": "https://schema.org/InStock"
+    "availability": "https://schema.org/OutOfStock"
   },
   {
     "key": "Paris Corner|Mawj Moscow Mule",
