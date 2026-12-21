@@ -2166,6 +2166,44 @@
     "availability": "https://schema.org/InStock"
   },
   {
+    "key": "Ahmed Al Maghribi|Ahl",
+    "brand": "Ahmed Al Maghribi",
+    "brandImg": "logos/ahmed-al-maghribi.png",
+    "name": "Ahl",
+    "gender": "Unisex",
+    "status": "instock",
+    "tags": [],
+    "prices": {
+      "4": 389,
+      "10": 899,
+      "20": 1745,
+      "30": 2569,
+      "7.5": 719
+    },
+    "statusPerSize": {
+      "4": "ok",
+      "10": "ok",
+      "20": "ok",
+      "30": "ok",
+      "7.5": "ok"
+    },
+    "inspired": "Original",
+    "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Ahmed-Al-Maghribi/Ahl-115744.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Ahmed_Al_Maghribi/ahl-1'>Parfumo</a>",
+    "linksRaw": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Ahmed-Al-Maghribi/Ahl-115744.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Ahmed_Al_Maghribi/ahl-1'>Parfumo</a>",
+    "cat": "Middle Eastern",
+    "scent": "woody,amber,earthy,fruity,floral,caramel,spicy,tropical,sweet",
+    "season": "fall,winter,spring",
+    "occasion": "party,date-night,daily",
+    "time": "night,day,evening",
+    "weather": "cold,mild",
+    "mood": "cozy,sexy,bold,elegant",
+    "family": "oriental,woody,floral,fruity",
+    "added": "2026-12-21",
+    "slug": "ahmed-al-maghribi-ahl",
+    "url": "https://iramperfume.in/fragrance/ahmed-al-maghribi-ahl.html",
+    "availability": "https://schema.org/InStock"
+  },
+  {
     "key": "Al Majed|Oud Boisee",
     "brand": "Al Majed",
     "brandImg": "logos/al-majed.png",
