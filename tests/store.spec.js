@@ -249,8 +249,8 @@ test('shipping cost follows subtotal + qty constants', async ({ browser }, testI
     // Cedrat Boise was used here until it was marked sold out; reconcileCart drops
     // items whose size is unavailable, so these cases use in-stock products.
     { name: 'qty 1 over 999 is NOT free', items: [{ brand: 'Mancera', frag: 'Gold Intensive Aoud', size: '30ml', price: 1899, qty: 1, key: 'Mancera|Gold Intensive Aoud|30ml' }], free: false },
-    { name: 'qty 2 under 999 is NOT free', items: [{ brand: 'Davidoff', frag: 'Cool Water EDT', size: '3ml', price: 99, qty: 1, key: 'Davidoff|Cool Water EDT|3ml' }, { brand: 'Jaguar', frag: 'Classic Black', size: '3ml', price: 95, qty: 1, key: 'Jaguar|Classic Black|3ml' }], free: false },
-    { name: 'qty 2 over 999 IS free', items: [{ brand: 'Mancera', frag: 'Gold Intensive Aoud', size: '30ml', price: 1899, qty: 1, key: 'Mancera|Gold Intensive Aoud|30ml' }, { brand: 'Davidoff', frag: 'Cool Water EDT', size: '3ml', price: 99, qty: 1, key: 'Davidoff|Cool Water EDT|3ml' }], free: true }
+    { name: 'qty 2 under 999 is NOT free', items: [{ brand: 'Davidoff', frag: 'Cool Water EDT', size: '4ml', price: 139, qty: 1, key: 'Davidoff|Cool Water EDT|4ml' }, { brand: 'Jaguar', frag: 'Classic Black', size: '4ml', price: 145, qty: 1, key: 'Jaguar|Classic Black|4ml' }], free: false },
+    { name: 'qty 2 over 999 IS free', items: [{ brand: 'Mancera', frag: 'Gold Intensive Aoud', size: '30ml', price: 2199, qty: 1, key: 'Mancera|Gold Intensive Aoud|30ml' }, { brand: 'Davidoff', frag: 'Cool Water EDT', size: '4ml', price: 139, qty: 1, key: 'Davidoff|Cool Water EDT|4ml' }], free: true }
   ];
   for (const c of cases) {
     await test.step(c.name, async () => {
@@ -300,19 +300,19 @@ test('duplicate decant asks for confirmation before adding', async ({ page }) =>
   });
 
   // first add: goes straight in, no prompt
-  await page.evaluate(() => window.__iramAddToCart('Afnan', 'Turathi Blue', '5ml', 185, 1));
+  await page.evaluate(() => window.__iramAddToCart('Afnan', 'Turathi Blue', '4ml', 189, 1));
   expect(await asking()).toBe(false);
   expect((await cart()).length).toBe(1);
 
   // same size again: prompt, and nothing is written until confirmed
-  await page.evaluate(() => window.__iramAddToCart('Afnan', 'Turathi Blue', '5ml', 185, 1));
+  await page.evaluate(() => window.__iramAddToCart('Afnan', 'Turathi Blue', '4ml', 189, 1));
   expect(await asking()).toBe(true);
   expect((await cart())[0].qty).toBe(1);
   await page.click('#pcDupCancel');
   expect(await asking()).toBe(false);
   expect((await cart())[0].qty).toBe(1);          // declined -> unchanged
 
-  await page.evaluate(() => window.__iramAddToCart('Afnan', 'Turathi Blue', '5ml', 185, 1));
+  await page.evaluate(() => window.__iramAddToCart('Afnan', 'Turathi Blue', '4ml', 189, 1));
   await page.click('#pcDupConfirm');
   expect((await cart())[0].qty).toBe(2);          // confirmed -> qty 2
 
@@ -323,10 +323,10 @@ test('duplicate decant asks for confirmation before adding', async ({ page }) =>
   await page.click('#pcDupConfirm');
   const after = await cart();
   expect(after.length).toBe(2);
-  expect(after.map((x) => x.size).sort()).toEqual(['10ml', '5ml']);
+  expect(after.map((x) => x.size).sort()).toEqual(['10ml', '4ml']);
 
   // a different perfume is not a duplicate
-  await page.evaluate(() => window.__iramAddToCart('Afnan', 'Turathi Brown', '5ml', 185, 1));
+  await page.evaluate(() => window.__iramAddToCart('Afnan', 'Turathi Brown', '4ml', 189, 1));
   expect(await asking()).toBe(false);
   expect((await cart()).length).toBe(3);
 });
@@ -371,7 +371,7 @@ test('cart survives corrupted localStorage', async ({ page }) => {
   await page.goto('/');
   const result = await page.evaluate(() => {
     if (typeof window.__iramAddToCart !== 'function') return 'missing';
-    try { window.__iramAddToCart('Lattafa', 'Corrupt Test', '3ml', 115, 1); } catch (e) { return 'threw:' + e.message; }
+    try { window.__iramAddToCart('Lattafa', 'Corrupt Test', '4ml', 115, 1); } catch (e) { return 'threw:' + e.message; }
     let c;
     try { c = JSON.parse(localStorage.getItem('iram_cart') || '[]'); } catch (e) { return 'still-corrupt'; }
     return Array.isArray(c) && c.length === 1 ? 'ok' : 'bad-length';
@@ -383,7 +383,7 @@ test('cart works with cleared storage', async ({ page }) => {
   await page.goto('/');
   const result = await page.evaluate(() => {
     if (typeof window.__iramAddToCart !== 'function') return 'missing';
-    window.__iramAddToCart('Lattafa', 'Fresh Test', '3ml', 115, 1);
+    window.__iramAddToCart('Lattafa', 'Fresh Test', '4ml', 115, 1);
     const c = JSON.parse(localStorage.getItem('iram_cart') || '[]');
     return Array.isArray(c) && c.length === 1 ? 'ok' : 'bad';
   });
@@ -565,11 +565,11 @@ test('search navigation lands on the card despite content-visibility estimates',
 });
 
 // ---------------------------------------------------------------- mobile UX
-test('bestsellers rail and 3ml price list render', async ({ page }) => {
+test('bestsellers rail and 4ml price list render', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('#bestsellers .best-card')).toHaveCount(12);
   await expect(page.locator('#bestsellers .best-card[data-pid]')).toHaveCount(12);
-  // 3ml list stays hidden until the hero banner CTA reveals it.
+  // 4ml list stays hidden until the hero banner CTA reveals it.
   await expect(page.locator('#threeMl')).toBeHidden();
   await expect(page.locator('#threeMlList .three-ml-row')).toHaveCount(274);
   await page.evaluate(() => document.querySelector('.mobile-hero a[href="#threeMl"]').click());

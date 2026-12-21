@@ -9,15 +9,16 @@
 
 ## Pricing Formula
 ```
-3ml  = CEILING(3 × (30ml/30 + 11),  5); if result ends in 0 → -1
-5ml  = CEILING(5 × (30ml/30 + 6),  5); if result ends in 0 → -1
-8ml  = CEILING(8 × (30ml/30 + 4),  5); if result ends in 0 → -1
+4ml  = CEILING(4 × (30ml/30 + 11),  5); if result ends in 0 → -1
+7.5ml= CEILING(8 × (30ml/30 + 4),  5); if result ends in 0 → -1
 10ml = CEILING(10 × (30ml/30 + 4), 5); if result ends in 0 → -1
 20ml = CEILING(20 × (30ml/30 + 1.5),5); if result ends in 0 → -1
 30ml = base price
 ```
-Column order in the table: `3ml, 5ml, 7.5ml, 10ml, 20ml, 30ml` (the 7.5ml column is priced with the 8× rule above).
-Rows are `6 × <td class="size-cell">`; index-based lookups use `cells[5]`/`prices[5]` for 30ml.
+NO multipliers — pure additive formula for every product (the old >1000 multiplier rule is gone).
+The 3ml and 5ml sizes were removed; 4ml replaces them (same +11 additive as 3ml).
+Column order in the table: `4ml, 7.5ml, 10ml, 20ml, 30ml` (the 7.5ml column is priced with the 8× rule above).
+Rows are `5 × <td class="size-cell">`; index-based lookups use `cells[4]`/`prices[4]` for 30ml.
 
 ## Brands (37)
 **Designer (9):** Azzaro, Bvlgari, Calvin Klein, Davidoff, Jaguar, Mancera, Montblanc, Versace, YSL

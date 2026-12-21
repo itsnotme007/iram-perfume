@@ -19,7 +19,7 @@ try{(function(){
   var resultsDiv=document.createElement('div');
   resultsDiv.id='filterResults';
   resultsDiv.style.display='none';
-  resultsDiv.innerHTML='<table><thead><tr><th>Fragrance</th><th>3ml</th><th>5ml</th><th>7.5ml</th><th>10ml</th><th>20ml</th><th>30ml</th><th>Reminds Me Of</th><th>Links</th></tr></thead><tbody></tbody></table>';
+  resultsDiv.innerHTML='<table><thead><tr><th>Fragrance</th><th>4ml</th><th>7.5ml</th><th>10ml</th><th>20ml</th><th>30ml</th><th>Reminds Me Of</th><th>Links</th></tr></thead><tbody></tbody></table>';
   var container=document.querySelector('.container');
   var resultsAnchor=document.getElementById('catalogue');
   if(!resultsAnchor||resultsAnchor.parentNode!==container)resultsAnchor=null;
@@ -331,7 +331,7 @@ try{(function(){
   function slugify(brand,name){return(brand+'-'+name).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
   function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
   function fmt(n){return n?('\u20B9'+Number(n).toLocaleString('en-IN')):''}
-  var szLabels=['3ml','5ml','7.5ml','10ml','20ml','30ml'];
+  var szLabels=['4ml','7.5ml','10ml','20ml','30ml'];
   document.querySelectorAll('.table-wrap').forEach(function(wrap){
     var table=wrap.querySelector('.frag-table');
     if(!table)return;
@@ -491,7 +491,7 @@ try{(function(){
   var cmpSheet=document.getElementById('pcCmpSheet'),cmpBody=document.getElementById('pcCmpBody');
   if(!listOverlay||!wishSheet||!cmpSheet)return;
   var WISH='iram_wishlist',CMP='iram_compare',MAXCMP=4;
-  var SIZES=['3ml','5ml','7.5ml','10ml','20ml','30ml'];
+  var SIZES=['4ml','7.5ml','10ml','20ml','30ml'];
   function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
   function fmt(n){return n?('\u20B9'+Number(n).toLocaleString('en-IN')):''}
   function read(k){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return[]}}
@@ -509,7 +509,7 @@ try{(function(){
     var best=null;
     (d.prices||[]).forEach(function(p,i){if(d.available[i]&&p>0&&(best===null||p<best.price))best={price:p,i:i}});
     if(best===null)return null;
-    best.size=SIZES[best.i]||'3ml';
+    best.size=SIZES[best.i]||'4ml';
     return best;
   }
   function thumbOf(id){
@@ -1082,7 +1082,7 @@ try{(function(){
 })();}catch(e){console.warn('URL sync init failed:',e)}
 
 try{(function(){
-  var sizes=['3ml','5ml','7.5ml','10ml','20ml','30ml'];
+  var sizes=['4ml','7.5ml','10ml','20ml','30ml'];
   var attrs=['scent','season','occasion','time','weather','mood','family'];
   var _products={};
   // registry is built from the inline products payload (products.json via
@@ -1177,7 +1177,7 @@ try{(function(){
   var cart=[];
   try{var _raw=localStorage.getItem('iram_cart');cart=_raw?JSON.parse(_raw):[]}catch(e){cart=[]}
   if(!Array.isArray(cart))cart=[];
-  var sizes=['3ml','5ml','7.5ml','10ml','20ml','30ml'];
+  var sizes=['4ml','7.5ml','10ml','20ml','30ml'];
   (function reconcileCart(){
     var data=window._products||{};
     if(!data||!Object.keys(data).length)return;
@@ -1604,7 +1604,7 @@ try{(function(){
   var sheet=document.getElementById('pcProductSheet');
   var body=document.getElementById('pcBody');
   var closeBtn=document.getElementById('pcClose');
-  var sizes=['3ml','5ml','7.5ml','10ml','20ml','30ml'];
+  var sizes=['4ml','7.5ml','10ml','20ml','30ml'];
   var _card=null,selSize=0,selQty=1;
   function setQty(n){
     selQty=Math.max(1,Math.min(99,n||1));
@@ -1740,7 +1740,7 @@ try{(function(){
 })();}catch(e){console.warn('Product sheet init failed:',e)}
 
 try{(function(){
-  var sizes=['3ml','5ml','7.5ml','10ml','20ml','30ml'];
+  var sizes=['4ml','7.5ml','10ml','20ml','30ml'];
   var prods=window._products||{};
   var keys=Object.keys(prods);
   var fcCount=0,cardCount=0,issues=0;
@@ -2160,7 +2160,7 @@ try{(function(){
 /* Desktop catalogue controls and card-size chooser. This consumes the cart
    registry so size, price and availability stay tied to products.json. */
 try{(function(){
-  var sizes=['3ml','5ml','7.5ml','10ml','20ml','30ml'];
+  var sizes=['4ml','7.5ml','10ml','20ml','30ml'];
   function money(n){return '\u20b9'+Number(n||0).toLocaleString('en-IN')}
   function setupCard(card){
     if(card.querySelector('.pc-size-pills'))return;
@@ -2777,7 +2777,7 @@ try{(function(){
   if(!bar)return;
   var KEY='iram_announce_dismissed';
   var MSGS=['Free shipping over \u20B9999 on 2+ decants',
-            'Authentic decants \u00B7 3ml to 30ml \u00B7 ships across India',
+            'Authentic decants \u00B7 4ml to 30ml \u00B7 ships across India',
             'New arrivals every week \u2014 tap a fragrance for details'];
   function syncH(){
     if(window.innerWidth>768){document.documentElement.style.removeProperty('--announce-h');return}

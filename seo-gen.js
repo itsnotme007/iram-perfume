@@ -63,7 +63,7 @@ const slugify = s => String(s).toLowerCase()
 // ---------------------------------------------------------------- FAQ data
 const HOME_FAQS = [
   ['What sizes do you offer for perfume decants?',
-   'Available sizes vary by fragrance and are shown in each product price table. Most fragrances offer 3ml, 5ml, 7.5ml, 10ml, 20ml and 30ml glass bottles; some special releases are available only in 3ml.'],
+   'Available sizes vary by fragrance and are shown in each product price table. Most fragrances offer 4ml, 7.5ml, 10ml, 20ml and 30ml glass bottles; some special releases are available only in 4ml.'],
   ['How is a decant different from buying a full perfume bottle?',
    'A decant is perfume poured from an original, genuine bottle into a smaller filled-at-cost glass vial. It lets you try an expensive designer or Middle Eastern perfume without paying for a 100ml bottle. You can test longevity, projection and how it sits on your skin before committing to a full bottle.'],
   ['Do you sell full perfume bottles too?',
@@ -166,7 +166,7 @@ for (const reg of REGIONS) {
     if (sizeCells.length !== 6) throw new Error('expected 6 sizes for ' + name + ', got ' + sizeCells.length);
     const prices = {};
     const statusPerSize = {};
-    const sizes = ['3', '5', '7.5', '10', '20', '30'];
+    const sizes = ['4', '7.5', '10', '20', '30'];
     sizes.forEach((k, i) => {
       const inner = sizeCells[i];
       prices[k] = num(inner);
@@ -306,11 +306,11 @@ function imgWebp(rel) {
 const rupees = n => '\u20b9' + (n == null ? 'N/A' : n.toLocaleString('en-IN'));
 
 function minMax(pr) {
-  const vals = ['3', '5', '7.5', '10', '20', '30'].map(k => pr.prices[k]).filter(x => x != null);
+  const vals = ['4', '7.5', '10', '20', '30'].map(k => pr.prices[k]).filter(x => x != null);
   return { min: Math.min(...vals), max: Math.max(...vals) };
 }
 function priceString(pr) {
-  return ['3ml \u20b9' + (pr.prices['3'] ?? '—'), '5ml \u20b9' + (pr.prices['5'] ?? '—'), '7.5ml \u20b9' + (pr.prices['7.5'] ?? '—'), '10ml \u20b9' + (pr.prices['10'] ?? '—'), '20ml \u20b9' + (pr.prices['20'] ?? '—'), '30ml \u20b9' + (pr.prices['30'] ?? '—')].join(' | ');
+  return ['4ml \u20b9' + (pr.prices['4'] ?? '—'), '7.5ml \u20b9' + (pr.prices['7.5'] ?? '—'), '10ml \u20b9' + (pr.prices['10'] ?? '—'), '20ml \u20b9' + (pr.prices['20'] ?? '—'), '30ml \u20b9' + (pr.prices['30'] ?? '—')].join(' | ');
 }
 function productTitle(pr) {
   const core = pr.brand + ' ' + pr.name + ' Decant India - from Rs' + minMax(pr).min;
@@ -322,14 +322,13 @@ function productTitle(pr) {
 
 // The 6 canonical decant sizes, in catalogue order (see AGENTS.md).
 const SIZE_LIST = [
-  { key: '3', label: '3ml' },
-  { key: '5', label: '5ml' },
+  { key: '4', label: '4ml' },
   { key: '7.5', label: '7.5ml' },
   { key: '10', label: '10ml' },
   { key: '20', label: '20ml' },
   { key: '30', label: '30ml' }
 ];
-const SIZE_LABEL = { '3': '3ml', '5': '5ml', '7.5': '7.5ml', '10': '10ml', '20': '20ml', '30': '30ml' };
+const SIZE_LABEL = { '4': '4ml', '7.5': '7.5ml', '10': '10ml', '20': '20ml', '30': '30ml' };
 
 // Schema availability per size; struck=OutOfStock, coming=PreOrder, ok=InStock.
 function sizeAvailability(status) {
@@ -556,8 +555,8 @@ function fragPage(pr) {
       mainEntity: fragFAQ(pr).map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } }))
     }
   ];
-  const priceRows = ['3ml', '5ml', '7.5ml', '10ml', '20ml', '30ml'].map((k, i) => {
-    const sz = ['3', '5', '7.5', '10', '20', '30'][i];
+  const priceRows = ['4ml', '7.5ml', '10ml', '20ml', '30ml'].map((k, i) => {
+    const sz = ['4', '7.5', '10', '20', '30'][i];
     const v = pr.prices[sz];
     const cls = pr.statusPerSize[sz] === 'struck' || pr.statusPerSize[sz] === 'coming' ? 'strike' : 'n';
     const perMl = v == null ? '\u2014' : rupees(Math.round(v / Number(sz)));
@@ -612,7 +611,7 @@ function fragPage(pr) {
     + (pr.links ? '<p style="margin-top:8px"><strong>References:</strong> ' + pr.links + '</p>' : '') + '</div>'
     + details
     + '<h2>How to wear ' + esc(pr.name) + '</h2><div class="card">' + wearRows
-    + '<p style="margin-top:8px">A 3ml decant is the smallest way to try this scent before committing to a larger size. New to decants? Read the <a href="/articles/decant-vs-full-bottle.html">decant vs full bottle guide</a>, or see <a href="/articles/make-perfume-last-longer.html">how to make perfume last longer</a>.</p></div>'
+    + '<p style="margin-top:8px">A 4ml decant is the smallest way to try this scent before committing to a larger size. New to decants? Read the <a href="/articles/decant-vs-full-bottle.html">decant vs full bottle guide</a>, or see <a href="/articles/make-perfume-last-longer.html">how to make perfume last longer</a>.</p></div>'
     + '<h2>Frequently Asked Questions</h2>'
     + fragFAQ(pr).map(([q, a]) => '<details class="qa"><summary>' + esc(q) + '</summary><p>' + esc(a) + '</p></details>').join('')
     + '<h2>Similar Fragrances You May Like</h2><div class="grid">' + relLinks + '</div>'
@@ -800,9 +799,9 @@ const articlesMeta = [
 
 function buildArticles() {
   const summer = products.filter(p => p.status === 'instock' && (p.season || '').split(',').includes('summer'))
-    .sort((a, b) => (a.prices['3'] || 0) - (b.prices['3'] || 0)).slice(0, 10);
+    .sort((a, b) => (a.prices['4'] || 0) - (b.prices['4'] || 0)).slice(0, 10);
   const winter = products.filter(p => p.status === 'instock' && ((p.season || '').split(',').some(x => x === 'fall' || x === 'winter')))
-    .sort((a, b) => (a.prices['3'] || 0) - (b.prices['3'] || 0)).slice(0, 10);
+    .sort((a, b) => (a.prices['4'] || 0) - (b.prices['4'] || 0)).slice(0, 10);
   const hero1 = products.find(p => p.name.includes('Cedrat Boise') && p.brand === 'Mancera');
   const hero2 = products.find(p => p.name.includes('CDNIM'));
   const hero3 = products.find(p => p.name.includes('Khamrah') || p.name.includes('Qahwa'));
@@ -835,7 +834,7 @@ function buildArticles() {
       + '<h2>Tips for cold-weather wear</h2>'
       + '<div class="card"><ul style="margin-left:18px">'
       + '<li>Spray on your sweater or scarf \u2014 fabric can hold a winter gourmand longer than skin</li>'
-      + '<li>Layer a 3ml sample before buying a 30ml decant of the same fragrance</li>'
+      + '<li>Layer a 4ml sample before buying a 30ml decant of the same fragrance</li>'
       + '<li>Store decants away from sunlight and heat to keep them stable across winters</li>'
       + '</ul></div>'
       + '<h2>Quick answers</h2>' + faqBox([
@@ -852,13 +851,13 @@ function buildArticles() {
   {
     const a = articlesMeta[2];
     const rows = [];
-    if (hero1) rows.push('<tr><td>Mancera Cedrat Boise (3ml decant)</td><td class="n">' + rupees(hero1.prices['3']) + '</td><td class="n">' + rupees(hero1.prices['30']) + '</td></tr>');
-    if (hero2) rows.push('<tr><td>Armaf CDNIM Intense Man PP (5ml decant)</td><td class="n">' + rupees(hero2.prices['5']) + '</td><td class="n">' + rupees(hero2.prices['30']) + '</td></tr>');
-    if (hero3) rows.push('<tr><td>Lattafa Khamrah Qahwa (5ml decant)</td><td class="n">' + rupees(hero3.prices['5'] || hero3.prices['3']) + '</td><td class="n">' + rupees(hero3.prices['30']) + '</td></tr>');
+    if (hero1) rows.push('<tr><td>Mancera Cedrat Boise (4ml decant)</td><td class="n">' + rupees(hero1.prices['4']) + '</td><td class="n">' + rupees(hero1.prices['30']) + '</td></tr>');
+    if (hero2) rows.push('<tr><td>Armaf CDNIM Intense Man PP (4ml decant)</td><td class="n">' + rupees(hero2.prices['4']) + '</td><td class="n">' + rupees(hero2.prices['30']) + '</td></tr>');
+    if (hero3) rows.push('<tr><td>Lattafa Khamrah Qahwa (4ml decant)</td><td class="n">' + rupees(hero3.prices['4']) + '</td><td class="n">' + rupees(hero3.prices['30']) + '</td></tr>');
     const best = []; const seenB = {};
     [hero1, hero2, hero3].filter(Boolean).forEach(h => { if (!seenB[h.slug]) { seenB[h.slug] = 1; best.push(h); } });
-    products.filter(p => p.status === 'instock' && p.prices['3'] && !seenB[p.slug])
-      .sort((a, b) => (a.prices['3'] || 0) - (b.prices['3'] || 0))
+    products.filter(p => p.status === 'instock' && p.prices['4'] && !seenB[p.slug])
+      .sort((a, b) => (a.prices['4'] || 0) - (b.prices['4'] || 0))
       .forEach(p => { if (best.length < 6 && !seenB[p.slug]) { seenB[p.slug] = 1; best.push(p); } });
     guides.push(articleShell(a,
       '<h2>The honest per-ml math</h2>'
@@ -913,11 +912,11 @@ function buildArticles() {
 // soon, ₹299 Ajmal Wave, ₹2,599 Swiss Arabian Incense 01, avgs 126/193/294/
 // 365/690/972, fresh 87 / woody 116 / sweet 77).
 function collectionStats() {
-  const SIZES = ['3', '5', '7.5', '10', '20', '30'];
+  const SIZES = ['4', '7.5', '10', '20', '30'];
   const brands = new Set();
   let designer = 0, me = 0, men = 0, women = 0, unisex = 0;
   let fresh = 0, woody = 0, sweet = 0, coming = 0;
-  const prices = { '3': [], '5': [], '7.5': [], '10': [], '20': [], '30': [] };
+  const prices = { '4': [], '7.5': [], '10': [], '20': [], '30': [] };
   let cheap = { price: Infinity, name: '', brand: '' }, exp = { price: 0, name: '', brand: '' };
   for (const pr of products) {
     brands.add(pr.brand);
@@ -943,7 +942,7 @@ function collectionStats() {
     total: products.length, brands: brands.size, designer, me, indian: products.filter(p => p.cat === 'Indian').length, men, women, unisex, coming,
     cheapest: cheap.price === Infinity ? '\u2014' : rup(cheap.price) + ' (' + cheap.brand + ' ' + cheap.name + ')',
     expensive: exp.price === 0 ? '\u2014' : rup(exp.price) + ' (' + exp.brand + ' ' + exp.name + ')',
-    avg3: rup(avg(prices['3'])), avg5: rup(avg(prices['5'])), avg75: rup(avg(prices['7.5'])),
+    avg4: rup(avg(prices['4'])), avg75: rup(avg(prices['7.5'])),
     avg10: rup(avg(prices['10'])), avg20: rup(avg(prices['20'])), avg30: rup(avg(prices['30'])),
     fresh, woody, sweet
   };
@@ -1063,8 +1062,7 @@ function statsDashHtml(st) {
     + '  ' + sc('wide', 'statExpensive', st.expensive, 'Most Expensive (30ml)') + '\n'
     + '</div>\n'
     + '<div class="stats-subgrid" id="statsSubGrid">\n'
-    + '  ' + sb('statAvg3ml', st.avg3, 'Avg 3ml') + '\n'
-    + '  ' + sb('statAvg5ml', st.avg5, 'Avg 5ml') + '\n'
+    + '  ' + sb('statAvg4ml', st.avg4, 'Avg 4ml') + '\n'
     + '  ' + sb('statAvg7ml', st.avg75, 'Avg 7.5ml') + '\n'
     + '  ' + sb('statAvg10ml', st.avg10, 'Avg 10ml') + '\n'
     + '  ' + sb('statAvg20ml', st.avg20, 'Avg 20ml') + '\n'
@@ -1081,7 +1079,7 @@ function buildBottles(mod) {
   const cssV = crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'assets/app.css'))).digest('hex').slice(0, 12);
   const canonical = siteUrl('bottles.html');
   const title = 'Bottle Options & Collection Statistics | IRAM Perfume';
-  const desc = 'Empty 3ml to 30ml spray bottles with plastic and metal atomisers from \u20b915, plus collection statistics for IRAM Perfume\u2019s ' + products.length + ' fragrance decants in India.';
+  const desc = 'Empty 4ml to 30ml spray bottles with plastic and metal atomisers from \u20b915, plus collection statistics for IRAM Perfume\u2019s ' + products.length + ' fragrance decants in India.';
   const schema = [
     { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description: desc, url: canonical, dateModified: mod, isPartOf: { '@type': 'WebSite', name: 'IRAM Perfume', url: siteUrl() } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -1387,7 +1385,7 @@ function vialsPage() {
 // mobile .frag-cards grids are re-rendered from it on every run, so the DOM
 // cannot drift from products.json. Keep row/card markup byte-parity with the
 // historical hand-authored table — verify with `node tests/render-fidelity.js`.
-const SIZES6 = ['3', '5', '7.5', '10', '20', '30'];
+const SIZES6 = ['4', '7.5', '10', '20', '30'];
 function rupeePlain(n) { return Number(n).toLocaleString('en-IN'); }
 function cardEsc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
 // mirrors reading the cell with textContent (which decodes entities)
@@ -1551,14 +1549,14 @@ function renderBestSellers() {
   }).join('');
 }
 
-// All 185 fragrances priced for 3ml only, in catalogue order (grouped by brand).
+// All 267 fragrances priced for 4ml only, in catalogue order (grouped by brand).
 // Static markup — crawlable and shift-free. No data-brand/data-price/.frag-cell
 // classes: brand counts and price-slider bounds read those from the table.
 function renderThreeMl() {
   const rows = products.map((pr) => {
-    const price = pr.prices ? pr.prices['3'] : null;
+    const price = pr.prices ? pr.prices['4'] : null;
     if (!price) return '';
-    const st = (pr.statusPerSize && pr.statusPerSize['3']) || 'ok';
+    const st = (pr.statusPerSize && pr.statusPerSize['4']) || 'ok';
     const fmt = '\u20B9' + rupeePlain(price);
     let priceHtml = fmt;
     if (st === 'struck') priceHtml = '<s>' + fmt + '</s>';
@@ -1570,7 +1568,7 @@ function renderThreeMl() {
       + '</div>';
   }).join('');
   return '<div class="three-ml-section" id="threeMl" hidden>\n'
-    + '<div class="section-heading three-ml-title">3ml decant prices</div>\n'
+    + '<div class="section-heading three-ml-title">4ml decant prices</div>\n'
     + '<div class="three-ml" id="threeMlList">\n'
     + '<div class="three-ml-grid" id="threeMlGrid">\n' + rows + '\n</div>\n'
     + '<button type="button" class="three-ml-more" id="threeMlMore" aria-expanded="false" aria-controls="threeMlGrid">Show all '
@@ -1592,7 +1590,7 @@ function editHomepage(products, faqHtml, articlesHtml) {
   out = out.replace(/<title>[\s\S]*?<\/title>/, '<title>Perfume Decants India | IRAM Perfume</title>');
   out = out.replace(
     /<meta name="description" content="[^"]*"/,
-    '<meta name="description" content="Perfume decants in India from 3ml to 30ml, across designer, Middle Eastern and Indian brands. Prices from \u20b979; free shipping over \u20b9' + FREE_SHIP_MIN + ' on ' + FREE_SHIP_MIN_QTY + '+ decants."'
+    '<meta name="description" content="Perfume decants in India from 4ml to 30ml, across designer, Middle Eastern and Indian brands. Prices from \u20b979; free shipping over \u20b9' + FREE_SHIP_MIN + ' on ' + FREE_SHIP_MIN_QTY + '+ decants."'
   );
 
   // 1b) catalogue count strings. These three are static markup that nothing else
@@ -1610,7 +1608,7 @@ function editHomepage(products, faqHtml, articlesHtml) {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: 'IRAM Perfume Fragrance Collection',
-    description: 'Premium designer, Middle Eastern and Indian fragrance decants in available sizes from 3ml to 30ml, plus full bottles on request.',
+    description: 'Premium designer, Middle Eastern and Indian fragrance decants in available sizes from 4ml to 30ml, plus full bottles on request.',
     url: siteUrl(),
     numberOfItems: products.length,
     itemListElement: products.map((pr, i) => ({
@@ -1635,7 +1633,7 @@ function editHomepage(products, faqHtml, articlesHtml) {
     url: siteUrl(),
     logo: { '@type': 'ImageObject', url: siteUrl('logo.png'), width: 512, height: 512 },
     image: siteUrl('og-image.jpg'),
-    description: 'Authentic designer, Middle Eastern and Indian perfume decants in 3ml to 30ml, shipped across India.',
+    description: 'Authentic designer, Middle Eastern and Indian perfume decants in 4ml to 30ml, shipped across India.',
     email: EMAIL,
     telephone: PHONE_TEL,
     areaServed: { '@type': 'Country', name: 'India' },
@@ -1669,7 +1667,7 @@ function editHomepage(products, faqHtml, articlesHtml) {
   out = replaceJsonType(out, 'WebSite', websiteSchema);
 
   // 2c) homepage H1: keep the brand but add the primary keyword (one H1 per page)
-  const h1Rich = '<h1>Perfume Decants in India <span class="h1-sub">Designer, Middle Eastern &amp; Indian, 3ml to 30ml</span></h1>';
+  const h1Rich = '<h1>Perfume Decants in India <span class="h1-sub">Designer, Middle Eastern &amp; Indian, 4ml to 30ml</span></h1>';
   out = out.replace(/<h1>[^<]*(?:<span class="h1-sub">[\s\S]*?<\/span>)?<\/h1>/, h1Rich);
 
   // 4) FAQPage schema + visible FAQ + articles strip (idempotent markers)
@@ -1772,10 +1770,10 @@ function editHomepage(products, faqHtml, articlesHtml) {
     + '</section>\n<!--/BESTSELLERS-->\n';
   out = out.slice(0, frEnd + '</section>'.length) + bsBlock + out.slice(frEnd + '</section>'.length);
 
-  // 8c) 3ml-only price list for every fragrance, above the Designer table
+  // 8c) 4ml-only price list for every fragrance, above the Designer table
   out = stripMarks(out, '<!--THREE_ML-->', '<!--/THREE_ML-->');
   const dIdx = out.indexOf('<div id="catalogue"><div class="section-heading">Designer</div></div>');
-  if (dIdx < 0) throw new Error('Designer section heading not found (3ml anchor)');
+  if (dIdx < 0) throw new Error('Designer section heading not found (4ml anchor)');
   const mlBlock = '<!--THREE_ML-->\n' + renderThreeMl() + '\n<!--/THREE_ML-->\n';
   out = out.slice(0, dIdx) + mlBlock + out.slice(dIdx);
 
@@ -1835,7 +1833,7 @@ function stripMarks(str, open, close) {
 // --------------------------------------------------------------------- sitemap
 const COLLECTIONS = [
   { slug: 'decants-under-200', title: 'Perfume Decants Under ₹200 in India', pick: p => minMax(p).min < 200 },
-  { slug: '3ml-decants', title: '3ml Perfume Decants in India', pick: p => p.prices['3'] != null },
+  { slug: '4ml-decants', title: '4ml Perfume Decants in India', pick: p => p.prices['4'] != null },
   { slug: 'men', title: 'Men’s Perfume Decants in India', pick: p => p.gender === 'Men' },
   { slug: 'unisex', title: 'Unisex Perfume Decants in India', pick: p => p.gender === 'Unisex' },
   { slug: 'women', title: 'Women’s Perfume Decants in India', pick: p => p.gender === 'Women' },
@@ -1846,7 +1844,7 @@ function collectionPage(col, items) {
   const list = items.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.brand + ' ' + p.name, url: p.url }));
   const body = '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Collections</span></nav>'
     + '<div class="top"><div><div class="brand-chip">COLLECTION</div><h1>' + esc(col.title) + '</h1></div><a href="/">← Full collection</a></div>'
-    + '<p class="lead">Browse ' + items.length + ' currently listed fragrances with live decant prices in 3ml, 5ml, 7.5ml, 10ml, 20ml and 30ml sizes.</p>'
+    + '<p class="lead">Browse ' + items.length + ' currently listed fragrances with live decant prices in 4ml, 7.5ml, 10ml, 20ml and 30ml sizes.</p>'
     + productGrid(items) + '<div class="foot"><a href="/">All fragrances</a> · <a href="/contact.html">Contact</a></div>';
   return pageShell({ title: col.title + ' | IRAM Perfume', desc: 'Browse ' + col.title.toLowerCase() + ' with live sizes and prices from IRAM Perfume.', canonical: url, body,
     schema: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: col.title, url, mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list } }, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'IRAM Perfume', item: siteUrl() }, { '@type': 'ListItem', position: 2, name: col.title, item: url }] }], og: { image: siteUrl('og-image.jpg') } });
@@ -1876,9 +1874,9 @@ function buildLlmstxt(articles) {
   const brandExists = b => fs.existsSync(path.join(ROOT, 'brands', slugify(b) + '.html'));
   const brands = [...new Set(products.map(p => p.brand))];
   let t = '# IRAM Perfume\n\n'
-    + '> IRAM Perfume sells designer, Middle Eastern and Indian fragrance decants in India in available sizes from 3ml to 30ml, plus full bottles on request. Decants are filled from original bottles and shipped across India.\n\n'
+    + '> IRAM Perfume sells designer, Middle Eastern and Indian fragrance decants in India in available sizes from 4ml to 30ml, plus full bottles on request. Decants are filled from original bottles and shipped across India.\n\n'
     + '## Key facts\n'
-    + '- Sizes: 3ml / 5ml / 7.5ml / 10ml / 20ml / 30ml; full bottles on request\n'
+    + '- Sizes: 4ml / 7.5ml / 10ml / 20ml / 30ml; full bottles on request\n'
     + '- Price range: cheapest decant from ' + rupees(Math.min(...products.map(p => minMax(p).min))) + '; each product page lists its available sizes and prices\n'
     + '- Free shipping on orders above \u20b9' + FREE_SHIP_MIN + ' with ' + FREE_SHIP_MIN_QTY + '+ decants; otherwise flat \u20b9100\n'
     + '- Delivery: 3\u20137 working days across India\n'
