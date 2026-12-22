@@ -265,7 +265,8 @@
     "url": "https://iramperfume.in/fragrance/davidoff-cool-water-edt.html",
     "availability": "https://schema.org/InStock",
     "retailPrice": 2599,
-    "retailSize": "120ml"
+    "retailSize": "120ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "Dolce & Gabbana|The One Pour Homme Parfum",
@@ -1067,7 +1068,9 @@
     "slug": "afnan-supremacy-collector-s-edition",
     "url": "https://iramperfume.in/fragrance/afnan-supremacy-collector-s-edition.html",
     "availability": "https://schema.org/InStock",
-    "retailPrice": 3799
+    "retailPrice": 3799,
+    "retailSize": "100ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "Afnan|Supremacy Incense",
@@ -1524,7 +1527,9 @@
     "slug": "ahmed-al-maghribi-blu-oud",
     "url": "https://iramperfume.in/fragrance/ahmed-al-maghribi-blu-oud.html",
     "availability": "https://schema.org/InStock",
-    "retailPrice": 3399
+    "retailPrice": 3399,
+    "retailSize": "100ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "Ahmed Al Maghribi|Blue by Ahmed",
@@ -2779,7 +2784,9 @@
     "slug": "arabiyat-prestige-marwa",
     "url": "https://iramperfume.in/fragrance/arabiyat-prestige-marwa.html",
     "availability": "https://schema.org/InStock",
-    "retailPrice": 2999
+    "retailPrice": 2999,
+    "retailSize": "100ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "Arabiyat Prestige|Marwa Extrait",
@@ -3388,7 +3395,9 @@
     "slug": "armaf-cdnim-pp-club-de-nuit-intense-man-pure-parfum",
     "url": "https://iramperfume.in/fragrance/armaf-cdnim-pp-club-de-nuit-intense-man-pure-parfum.html",
     "availability": "https://schema.org/InStock",
-    "retailPrice": 4299
+    "retailPrice": 4299,
+    "retailSize": "150ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "Armaf|Dunescape",
@@ -3959,7 +3968,9 @@
     "slug": "assaf-tobacco-jam-50",
     "url": "https://iramperfume.in/fragrance/assaf-tobacco-jam-50.html",
     "availability": "https://schema.org/InStock",
-    "retailPrice": 4199
+    "retailPrice": 4199,
+    "retailSize": "100ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "Assaf|Tobacco Jam 60",
@@ -4302,7 +4313,9 @@
     "slug": "french-avenue-liquid-brun",
     "url": "https://iramperfume.in/fragrance/french-avenue-liquid-brun.html",
     "availability": "https://schema.org/InStock",
-    "retailPrice": 3199
+    "retailPrice": 3199,
+    "retailSize": "100ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "French Avenue|Liquid Brun Limited Edition",
@@ -5062,8 +5075,7 @@
     "added": "",
     "slug": "ibraq-blueberry-musk",
     "url": "https://iramperfume.in/fragrance/ibraq-blueberry-musk.html",
-    "availability": "https://schema.org/InStock",
-    "retailPrice": 2299
+    "availability": "https://schema.org/InStock"
   },
   {
     "key": "Ibraq|Brazilian Tobacco",
@@ -5382,7 +5394,10 @@
         "Fruity Notes",
         "Raspberry"
       ]
-    }
+    },
+    "retailPrice": 2299,
+    "retailSize": "75ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "Khadlaj|Mocha Latte",
@@ -8495,7 +8510,9 @@
     "slug": "rayhaan-aquatica",
     "url": "https://iramperfume.in/fragrance/rayhaan-aquatica.html",
     "availability": "https://schema.org/InStock",
-    "retailPrice": 2399
+    "retailPrice": 2399,
+    "retailSize": "100ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "Rayhaan|Crimson",
@@ -8952,7 +8969,9 @@
     "slug": "rayhaan-pacific-aura",
     "url": "https://iramperfume.in/fragrance/rayhaan-pacific-aura.html",
     "availability": "https://schema.org/InStock",
-    "retailPrice": 2349
+    "retailPrice": 2349,
+    "retailSize": "100ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "Rayhaan|Italia",
@@ -9211,7 +9230,8 @@
     "url": "https://iramperfume.in/fragrance/reef-reef-33.html",
     "availability": "https://schema.org/InStock",
     "retailPrice": 3799,
-    "retailSize": "100ml"
+    "retailSize": "100ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "Riiffs|Season Rise",
@@ -9744,7 +9764,9 @@
     "slug": "rue-broca-theoreme",
     "url": "https://iramperfume.in/fragrance/rue-broca-theoreme.html",
     "availability": "https://schema.org/InStock",
-    "retailPrice": 1849
+    "retailPrice": 1849,
+    "retailSize": "90ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "Swiss Arabian|Enigma of Taif",
@@ -10087,7 +10109,9 @@
     "slug": "zimaya-mazaaj-rhythm",
     "url": "https://iramperfume.in/fragrance/zimaya-mazaaj-rhythm.html",
     "availability": "https://schema.org/InStock",
-    "retailPrice": 2399
+    "retailPrice": 2399,
+    "retailSize": "100ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "Zimaya|Sharaf Divine",
@@ -10278,7 +10302,9 @@
     "slug": "zimaya-inekas-luna",
     "url": "https://iramperfume.in/fragrance/zimaya-inekas-luna.html",
     "availability": "https://schema.org/InStock",
-    "retailPrice": 2199
+    "retailPrice": 2199,
+    "retailSize": "100ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "Anfar London|Midnight Frost Intense",
