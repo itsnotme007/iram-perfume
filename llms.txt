@@ -226,7 +226,7 @@
 - [Liquid Brun Limited Edition](https://iramperfume.in/fragrance/french-avenue-liquid-brun-limited-edition.html) (Unisex): 4ml ₹179 | 7.5ml ₹299 | 10ml ₹375 | 20ml ₹699 | 30ml ₹999
 - [Spectre Ghost](https://iramperfume.in/fragrance/french-avenue-spectre-ghost.html) (Unisex, soldout): 4ml ₹199 | 7.5ml ₹339 | 10ml ₹425 | 20ml ₹799 | 30ml ₹1149
 - [Vulcan Feu](https://iramperfume.in/fragrance/french-avenue-vulcan-feu.html) (Unisex): 4ml ₹195 | 7.5ml ₹329 | 10ml ₹409 | 20ml ₹765 | 30ml ₹1099
-- [Vulcan Sable](https://iramperfume.in/fragrance/french-avenue-vulcan-sable.html) (Men): 4ml ₹195 | 7.5ml ₹329 | 10ml ₹409 | 20ml ₹765 | 30ml ₹1099
+- [Vulcan Sable](https://iramperfume.in/fragrance/french-avenue-vulcan-sable.html) (Unisex): 4ml ₹195 | 7.5ml ₹329 | 10ml ₹409 | 20ml ₹765 | 30ml ₹1099
 - [Aromatix Teas Me (Teas Me)](https://iramperfume.in/fragrance/french-avenue-aromatix-teas-me.html) (Unisex): 4ml ₹215 | 7.5ml ₹369 | 10ml ₹459 | 20ml ₹865 | 30ml ₹1249
 - [Zenith Santal](https://iramperfume.in/fragrance/french-avenue-zenith-santal.html) (Unisex): 4ml ₹195 | 7.5ml ₹329 | 10ml ₹409 | 20ml ₹765 | 30ml ₹1099
 - [Ravine Ice](https://iramperfume.in/fragrance/french-avenue-ravine-ice.html) (Men): 4ml ₹195 | 7.5ml ₹335 | 10ml ₹415 | 20ml ₹779 | 30ml ₹1119
@@ -262,11 +262,11 @@
 - [Shiyaaka Shadow](https://iramperfume.in/fragrance/khadlaj-shiyaaka-shadow.html) (Unisex): 4ml ₹159 | 7.5ml ₹259 | 10ml ₹325 | 20ml ₹599 | 30ml ₹849
 - [Island](https://iramperfume.in/fragrance/khadlaj-island.html) (Unisex): 4ml ₹159 | 7.5ml ₹259 | 10ml ₹325 | 20ml ₹599 | 30ml ₹849
 - [Shiyaaka Sky](https://iramperfume.in/fragrance/khadlaj-shiyaaka-sky.html) (Men): 4ml ₹165 | 7.5ml ₹275 | 10ml ₹339 | 20ml ₹629 | 30ml ₹899
-- [Karus Gold Absolu](https://iramperfume.in/fragrance/khadlaj-karus-gold-absolu.html) (Men): 4ml ₹165 | 7.5ml ₹269 | 10ml ₹335 | 20ml ₹619 | 30ml ₹879
-- [Onyx Gold](https://iramperfume.in/fragrance/khadlaj-onyx-gold.html) (Men): 4ml ₹165 | 7.5ml ₹269 | 10ml ₹335 | 20ml ₹619 | 30ml ₹879
+- [Karus Gold Absolu](https://iramperfume.in/fragrance/khadlaj-karus-gold-absolu.html) (Unisex): 4ml ₹165 | 7.5ml ₹269 | 10ml ₹335 | 20ml ₹619 | 30ml ₹879
+- [Onyx Gold](https://iramperfume.in/fragrance/khadlaj-onyx-gold.html) (Unisex): 4ml ₹165 | 7.5ml ₹269 | 10ml ₹335 | 20ml ₹619 | 30ml ₹879
 - [Island Dreams](https://iramperfume.in/fragrance/khadlaj-island-dreams.html) (Unisex): 4ml ₹159 | 7.5ml ₹259 | 10ml ₹325 | 20ml ₹599 | 30ml ₹849
 - [Island Sun](https://iramperfume.in/fragrance/khadlaj-island-sun.html) (Unisex): 4ml ₹165 | 7.5ml ₹275 | 10ml ₹339 | 20ml ₹629 | 30ml ₹899
-- [Island Vanilla Dunes](https://iramperfume.in/fragrance/khadlaj-island-vanilla-dunes.html) (Men): 4ml ₹159 | 7.5ml ₹259 | 10ml ₹325 | 20ml ₹599 | 30ml ₹849
+- [Island Vanilla Dunes](https://iramperfume.in/fragrance/khadlaj-island-vanilla-dunes.html) (Unisex): 4ml ₹159 | 7.5ml ₹259 | 10ml ₹325 | 20ml ₹599 | 30ml ₹849
 - [Panache Angel Dust](https://iramperfume.in/fragrance/khadlaj-panache-angel-dust.html) (Women): 4ml ₹175 | 7.5ml ₹289 | 10ml ₹359 | 20ml ₹665 | 30ml ₹949
 
 ### Lattafa
@@ -301,9 +301,9 @@
 - [Blue Laverne Sport](https://iramperfume.in/fragrance/laverne-blue-laverne-sport.html) (Men): 4ml ₹179 | 7.5ml ₹299 | 10ml ₹375 | 20ml ₹699 | 30ml ₹999
 - [Fearless](https://iramperfume.in/fragrance/laverne-fearless.html) (Unisex): 4ml ₹175 | 7.5ml ₹289 | 10ml ₹359 | 20ml ₹665 | 30ml ₹949
 - [King Tobacco](https://iramperfume.in/fragrance/laverne-king-tobacco.html) (Unisex): 4ml ₹175 | 7.5ml ₹289 | 10ml ₹359 | 20ml ₹665 | 30ml ₹949
-- [La'dor Bakhur Classic](https://iramperfume.in/fragrance/laverne-la-dor-bakhur.html) (Men): 4ml ₹175 | 7.5ml ₹289 | 10ml ₹359 | 20ml ₹665 | 30ml ₹949
+- [La'dor Bakhur Classic](https://iramperfume.in/fragrance/laverne-la-dor-bakhur.html) (Unisex): 4ml ₹175 | 7.5ml ₹289 | 10ml ₹359 | 20ml ₹665 | 30ml ₹949
 - [Player](https://iramperfume.in/fragrance/laverne-player.html) (Men): 4ml ₹175 | 7.5ml ₹289 | 10ml ₹359 | 20ml ₹665 | 30ml ₹949
-- [Champion](https://iramperfume.in/fragrance/laverne-champion.html) (Men): 4ml ₹175 | 7.5ml ₹289 | 10ml ₹359 | 20ml ₹665 | 30ml ₹949
+- [Champion](https://iramperfume.in/fragrance/laverne-champion.html) (Unisex): 4ml ₹175 | 7.5ml ₹289 | 10ml ₹359 | 20ml ₹665 | 30ml ₹949
 - [Tyrant](https://iramperfume.in/fragrance/laverne-tyrant.html) (Unisex): 4ml ₹175 | 7.5ml ₹289 | 10ml ₹359 | 20ml ₹665 | 30ml ₹949
 
 ### Maison Alhambra
@@ -346,7 +346,7 @@
 - [Hawas Kobra](https://iramperfume.in/fragrance/rasasi-hawas-kobra.html) (Men): 4ml ₹175 | 7.5ml ₹289 | 10ml ₹359 | 20ml ₹665 | 30ml ₹949
 - [Hawas OG (Hawas for Him)](https://iramperfume.in/fragrance/rasasi-hawas-og.html) (Men): 4ml ₹165 | 7.5ml ₹275 | 10ml ₹339 | 20ml ₹629 | 30ml ₹899
 - [Hawas Venom](https://iramperfume.in/fragrance/rasasi-hawas-venom.html) (Men): 4ml ₹205 | 7.5ml ₹355 | 10ml ₹439 | 20ml ₹829 | 30ml ₹1199
-- [Hawas Sapphire](https://iramperfume.in/fragrance/rasasi-hawas-sapphire.html) (Men): 4ml ₹205 | 7.5ml ₹349 | 10ml ₹435 | 20ml ₹819 | 30ml ₹1179
+- [Hawas Sapphire](https://iramperfume.in/fragrance/rasasi-hawas-sapphire.html) (Unisex): 4ml ₹205 | 7.5ml ₹349 | 10ml ₹435 | 20ml ₹819 | 30ml ₹1179
 - [Hawas Boa](https://iramperfume.in/fragrance/rasasi-hawas-boa.html) (Men): 4ml ₹235 | 7.5ml ₹415 | 10ml ₹515 | 20ml ₹979 | 30ml ₹1419
 - [Hawas Nautilus](https://iramperfume.in/fragrance/rasasi-hawas-nautilus.html) (Unisex): 4ml ₹195 | 7.5ml ₹329 | 10ml ₹409 | 20ml ₹765 | 30ml ₹1099
 - [Hawas Lava Gold](https://iramperfume.in/fragrance/rasasi-hawas-lava-gold.html) (Men): 4ml ₹205 | 7.5ml ₹355 | 10ml ₹439 | 20ml ₹829 | 30ml ₹1199
@@ -384,7 +384,7 @@
 - [Freeze](https://iramperfume.in/fragrance/riiffs-freeze.html) (Unisex): 4ml ₹175 | 7.5ml ₹289 | 10ml ₹359 | 20ml ₹669 | 30ml ₹959
 - [Momento](https://iramperfume.in/fragrance/riiffs-momento.html) (Unisex): 4ml ₹165 | 7.5ml ₹275 | 10ml ₹339 | 20ml ₹629 | 30ml ₹899
 - [Momento Liquid Gold](https://iramperfume.in/fragrance/riiffs-momento-liquid-gold.html) (Unisex): 4ml ₹169 | 7.5ml ₹285 | 10ml ₹355 | 20ml ₹659 | 30ml ₹939
-- [Season Drift (Seasons Drift)](https://iramperfume.in/fragrance/riiffs-season-drift.html) (Men): 4ml ₹155 | 7.5ml ₹249 | 10ml ₹309 | 20ml ₹565 | 30ml ₹799
+- [Season Drift (Seasons Drift)](https://iramperfume.in/fragrance/riiffs-season-drift.html) (Unisex): 4ml ₹155 | 7.5ml ₹249 | 10ml ₹309 | 20ml ₹565 | 30ml ₹799
 - [Freeze in Flames](https://iramperfume.in/fragrance/riiffs-freeze-in-flames.html) (Unisex): 4ml ₹175 | 7.5ml ₹289 | 10ml ₹359 | 20ml ₹669 | 30ml ₹959
 - [Prive Platinum Silver](https://iramperfume.in/fragrance/riiffs-priv-platinum-silver.html) (Men): 4ml ₹135 | 7.5ml ₹209 | 10ml ₹259 | 20ml ₹465 | 30ml ₹649
 - [Portofino Noir](https://iramperfume.in/fragrance/riiffs-portofino-noir.html) (Unisex): 4ml ₹119 | 7.5ml ₹179 | 10ml ₹225 | 20ml ₹399 | 30ml ₹549

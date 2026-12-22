@@ -4422,7 +4422,7 @@
     "brand": "French Avenue",
     "brandImg": "logos/french-avenue.png",
     "name": "Vulcan Sable",
-    "gender": "Men",
+    "gender": "Unisex",
     "status": "instock",
     "tags": [],
     "prices": {
@@ -5578,7 +5578,7 @@
     "brand": "Khadlaj",
     "brandImg": "logos/khadlaj.png",
     "name": "Karus Gold Absolu",
-    "gender": "Men",
+    "gender": "Unisex",
     "status": "instock",
     "tags": [],
     "prices": {
@@ -5616,7 +5616,7 @@
     "brand": "Khadlaj",
     "brandImg": "logos/khadlaj.png",
     "name": "Onyx Gold",
-    "gender": "Men",
+    "gender": "Unisex",
     "status": "instock",
     "tags": [],
     "prices": {
@@ -5730,7 +5730,7 @@
     "brand": "Khadlaj",
     "brandImg": "logos/khadlaj.png",
     "name": "Island Vanilla Dunes",
-    "gender": "Men",
+    "gender": "Unisex",
     "status": "instock",
     "tags": [],
     "prices": {
@@ -6908,7 +6908,7 @@
     "brand": "Laverne",
     "brandImg": "logos/laverne.png",
     "name": "La'dor Bakhur Classic",
-    "gender": "Men",
+    "gender": "Unisex",
     "status": "instock",
     "tags": [],
     "prices": {
@@ -6984,7 +6984,7 @@
     "brand": "Laverne",
     "brandImg": "logos/laverne.png",
     "name": "Champion",
-    "gender": "Men",
+    "gender": "Unisex",
     "status": "instock",
     "tags": [],
     "prices": {
@@ -8162,7 +8162,7 @@
     "brand": "Rasasi",
     "brandImg": "logos/rasasi.png",
     "name": "Hawas Sapphire",
-    "gender": "Men",
+    "gender": "Unisex",
     "status": "instock",
     "tags": [],
     "prices": {
@@ -9445,7 +9445,7 @@
     "brand": "Riiffs",
     "brandImg": "logos/riiffs.png",
     "name": "Season Drift (Seasons Drift)",
-    "gender": "Men",
+    "gender": "Unisex",
     "status": "instock",
     "tags": [],
     "prices": {
