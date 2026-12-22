@@ -2824,7 +2824,10 @@
     "added": "2026-09-20",
     "slug": "arabiyat-prestige-marwa-extrait",
     "url": "https://iramperfume.in/fragrance/arabiyat-prestige-marwa-extrait.html",
-    "availability": "https://schema.org/InStock"
+    "availability": "https://schema.org/InStock",
+    "retailPrice": 3799,
+    "retailSize": "60ml",
+    "retailLabel": "Retail"
   },
   {
     "key": "Arabiyat Prestige|Aariz L'Absolu",
