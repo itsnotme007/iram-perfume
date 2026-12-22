@@ -1497,7 +1497,6 @@ function renderCards(cat) {
       + (available[5] ? '<span class="pc-30">30ml ' + fmt(prices[5]) + '</span>' : '')
       + (nAvail > 1 ? '<span class="pc-rmax">' + SIZES6[maxIdx] + 'ml <b>' + fmt(prices[maxIdx]) + '</b></span>' : '')
       + '</div>'
-      + (pr.retailPrice ? '<div class="pc-retail"><span class="pc-retail-lbl">' + esc((pr.retailLabel || 'Retail bottle') + (pr.retailSize ? ' (' + pr.retailSize + ')' : '')) + ' \u2014 ' + fmt(pr.retailPrice) + '</span><button type="button" class="pc-retail-add" data-retail-add data-pid="' + esc(pr.key) + '" data-brand="' + esc(pr.brand) + '" data-name="' + esc(pr.name) + '" data-size="' + esc(pr.retailSize ? ('Retail ' + pr.retailSize) : 'Retail bottle') + '" data-price="' + Number(pr.retailPrice) + '">Add retail bottle</button></div>' : '')
       + ((pr.linksRaw || pr.links) ? '<div class="card-links">' + (pr.linksRaw || pr.links) + '</div>' : '')
       + '<button type="button" class="pc-add' + (isSO ? ' pc-add-so' : isCS ? ' pc-add-cs' : '') + '" data-open ' + (isSO || isCS ? 'disabled' : '') + '>'
       + (isSO ? 'SOLD OUT' : isCS ? 'COMING SOON' : 'Add') + '</button>'

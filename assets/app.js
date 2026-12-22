@@ -2180,18 +2180,19 @@ try{(function(){
     var d=card._cartData||((window._products||{})[card.getAttribute('data-pid')]);
     if(!d||!d.prices)return;
     var wrap=document.createElement('div');wrap.className='pc-size-pills';wrap.setAttribute('aria-label','Choose decant size');
-    var chosen=-1;
+    var chosen=-1,chosenRetail=false;
     d.prices.forEach(function(price,i){
       var ok=!!(d.available&&d.available[i]);if(chosen<0&&ok)chosen=i;
       var b=document.createElement('button');b.type='button';b.className='pc-size-pill';b.textContent=sizes[i];b.disabled=!ok;b.setAttribute('aria-pressed','false');b.setAttribute('data-i',i);wrap.appendChild(b);
     });
     function select(i){if(i<0||!d.available[i])return;chosen=i;wrap.querySelectorAll('.pc-size-pill').forEach(function(b){b.setAttribute('aria-pressed',Number(b.getAttribute('data-i'))===i?'true':'false')});var from=card.querySelector('.pc-from b');if(from)from.textContent=money(d.prices[i]);var fsz=card.querySelector('.pc-fsz');if(fsz)fsz.textContent=sizes[i];}
-    wrap.addEventListener('click',function(e){var b=e.target.closest('.pc-size-pill');if(!b)return;select(Number(b.getAttribute('data-i')))});
+    wrap.addEventListener('click',function(e){var b=e.target.closest('.pc-size-pill');if(!b)return;if(b.getAttribute('data-i')==='r'){chosenRetail=true;wrap.querySelectorAll('.pc-size-pill').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});var from=card.querySelector('.pc-from b');if(from)from.textContent=money(d.retailPrice);var fsz=card.querySelector('.pc-fsz');if(fsz)fsz.textContent=(d.retailLabel||'Retail');return}chosenRetail=false;select(Number(b.getAttribute('data-i')))});
+    if(d.retailPrice){var rb=document.createElement('button');rb.type='button';rb.className='pc-size-pill pc-size-pill-retail';var rlbl=(d.retailLabel||'Retail bottle');rlbl=rlbl.replace(/\s*(price|bottle)\s*$/i,'').trim()||'Retail';rb.textContent=rlbl+(d.retailSize?' '+d.retailSize:'');rb.setAttribute('aria-pressed','false');rb.setAttribute('data-i','r');wrap.appendChild(rb);}
     var priceLine=card.querySelector('.pc-price-line');if(priceLine)priceLine.before(wrap);select(chosen);
     var add=card.querySelector('.pc-add');
     if(add&&!add.disabled){
       add.removeAttribute('data-open');
-      add.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();if(chosen>=0&&window.__iramAddToCart)window.__iramAddToCart(d.brand,d.frag,sizes[chosen],d.prices[chosen],1,d.id)});
+      add.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();if(chosenRetail&&window.__iramAddToCart){window.__iramAddToCart(d.brand,d.frag,'Retail bottle',d.retailPrice,1,d.id)}else if(chosen>=0&&window.__iramAddToCart){window.__iramAddToCart(d.brand,d.frag,sizes[chosen],d.prices[chosen],1,d.id)}});
     }
   }
   document.querySelectorAll('.frag-card').forEach(setupCard);
