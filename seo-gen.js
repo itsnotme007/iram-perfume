@@ -564,7 +564,11 @@ function fragPage(pr) {
       ? '<button type="button" class="frag-page-add" data-frag-add data-pid="' + esc(pr.key) + '" data-brand="' + esc(pr.brand) + '" data-name="' + esc(pr.name) + '" data-size="' + k + '" data-price="' + Number(v) + '">Add to Cart</button>'
       : '<span class="muted">Unavailable</span>';
     return '<tr><td>' + k + '</td><td class="' + cls + '">' + (v == null ? '\u2014' : rupees(v)) + '</td><td class="muted">' + perMl + '</td><td>' + buy + '</td></tr>';
-  }).join('');
+  }).join('')
+  + (pr.retailPrice ? '<tr class="retail-table-row"><td>' + esc((pr.retailLabel || 'Retail bottle').replace(/\s*price$/i, '')) + (pr.retailSize ? ' ' + esc(pr.retailSize) : '') + '</td>'
+    + '<td class="n">' + rupees(pr.retailPrice) + '</td>'
+    + '<td class="muted">' + (pr.retailSize ? rupees(Math.round(pr.retailPrice / (parseInt(pr.retailSize, 10) || 100))) : '') + '</td>'
+    + '<td><button type="button" class="frag-page-add" data-retail-add data-pid="' + esc(pr.key) + '" data-brand="' + esc(pr.brand) + '" data-name="' + esc(pr.name) + '" data-size="' + esc(pr.retailSize ? ('Retail ' + pr.retailSize) : 'Retail bottle') + '" data-price="' + Number(pr.retailPrice) + '">Add to Cart</button></td></tr>' : '');
   const wearBits = [];
   if (pr.season) wearBits.push(['Season', pr.season]);
   if (pr.occasion) wearBits.push(['Occasion', pr.occasion]);
@@ -601,7 +605,7 @@ function fragPage(pr) {
     + (bottleImg ? '<img class="product-bottle" src="' + bottleImg + '" alt="' + esc(pr.brand) + ' ' + esc(pr.name) + ' perfume bottle"' + (ogPng ? imgDims('images/bottles/' + ogPng) : '') + ' fetchpriority="high" decoding="async"' + (pr.status === 'soldout' ? ' style="filter:grayscale(1);opacity:.55"' : '') + '>' : '')
     + '<p class="lead">' + esc(pr.name) + ' by ' + esc(pr.brand) + ' as an authentic decant \u2014 ' + art(scentLine(pr)) + ' ' + esc(scentLine(pr)) + '. ' + esc(inspiredLine(pr)) + '. Ships across India with ' + FREE_SHIP_ABOVE + '.</p>'
     + '<div class="pills">' + pills.join('') + '</div>'
-    + '<div class="card"><h2 style="margin-top:0">Prices (per ml gets cheaper as size grows)</h2><table><thead><tr><th>Size</th><th>Price</th><th>Per ml</th><th>Cart</th></tr></thead><tbody>' + priceRows + '</tbody></table>' + (pr.retailPrice ? '<p class="retail-price">' + esc((pr.retailLabel || 'Retail bottle price') + (pr.retailSize ? ' (' + pr.retailSize + ')' : '')) + ': ' + rupees(pr.retailPrice) + '</p><p class="retail-buy"><button type="button" class="frag-page-add" data-retail-add data-pid="' + esc(pr.key) + '" data-brand="' + esc(pr.brand) + '" data-name="' + esc(pr.name) + '" data-size="' + esc(pr.retailSize ? ('Retail ' + pr.retailSize) : 'Retail bottle') + '" data-price="' + Number(pr.retailPrice) + '">Add retail bottle</button></p>' : '') + '<p class="muted" style="margin-top:10px">' + esc(probeAvailability) + '</p></div>'
+    + '<div class="card"><h2 style="margin-top:0">Prices (per ml gets cheaper as size grows)</h2><table><thead><tr><th>Size</th><th>Price</th><th>Per ml</th><th>Cart</th></tr></thead><tbody>' + priceRows + '</tbody></table>' + '<p class="muted" style="margin-top:10px">' + esc(probeAvailability) + '</p></div>'
     + '<div class="cta"><h3>Order ' + esc(pr.name) + ' Today</h3><p>Copy your choice and message us on WhatsApp \u2014 we confirm stock and payment instantly.</p><a class="btn" href="' + waLink('Hi! I want to order a decant of ' + pr.name + ' by ' + pr.brand + ': ' + SIZE_LIST.filter(s => pr.prices[s.key] != null).map(s => s.label + ' ₹' + pr.prices[s.key]).join(', ')) + '">Order on WhatsApp</a><a class="btn ghost" href="tel:' + PHONE_TEL + '">Call ' + PHONE_DISPLAY + '</a></div>'
     + '<h2>About ' + esc(pr.name) + '</h2>'
     + '<div class="card"><p><strong>Notes / profile:</strong> ' + esc(scentLine(pr)) + '.</p>'
