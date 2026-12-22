@@ -1,0 +1,19 @@
+PLAN
+
+1. Gender tags — fix only where 2+ independent sources agree the new value is wrong:
+   - Ahmed Al Maghribi Zeleny        Women -> Unisex  (4 sources)
+   - Lattafa Rave Now Rouge          Women -> Unisex  (3 sources)
+   - Riiffs Freeze                   Women -> Unisex  (3 sources)
+   - Arabiyat Prestige Hypnotic Vanilla Women -> Unisex (2 sources)
+   (verify each before changing)
+
+2. Retail price -> separate BUYABLE button:
+   - seo-gen: render an "Add to Cart" button next to the retail price
+     (product page + homepage card), with data-frag-add + data-pid + data-size="retail"
+   - app.js registry: add a "Retail" pseudo product per retailPrice product,
+     keyed <brand>|<frag>|Retail? — actually reuse sizes: the cart validator uses
+     sizes[] index; need a slot for "Retail 100ml".
+   - The cart item should read "Retail bottle (100ml)" and price = retailPrice.
+   - home cart: reconcileCart must keep the retail item.
+
+3. Store test baseline 276, regenerate, run tests.
