@@ -989,3 +989,5 @@ body.pc-lock{overflow:hidden}
 [data-theme="dark"] .site-footer{background:#14161c;border-top:1px solid #2a2f36}
 [data-theme="dark"] .mobile-view-toggle button[aria-pressed=true]{color:#0b1220}
 .card-links a,.frag-card .card-links a{display:inline-block;padding:6px 0}
+
+.pc-size-opt.pc-size-opt-retail{border-style:dashed;background:rgba(233,69,96,.12);color:#f0c9c9}.pc-size-opt.pc-size-opt-retail.sel{border-color:#d4af37;background:rgba(212,175,55,.16);color:#f0dfae}

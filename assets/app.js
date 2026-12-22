@@ -1631,7 +1631,7 @@ try{(function(){
   function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
   function fmt(n){return n?('\u20B9'+Number(n).toLocaleString('en-IN')):''}
   var chipDefs=[['scent','Scent'],['season','Season'],['occasion','Occasion'],['time','Time'],['weather','Weather'],['mood','Mood'],['family','Family']];
-  function current(){var ok=false,pr=0;if(_card&&_card._cartData){for(var i=0;i<sizes.length;i++){if(i===selSize&&_card._cartData.available[i]){ok=true;pr=_card._cartData.prices[i]||0}}}return{ok:ok,price:pr}}
+  function current(){var ok=false,pr=0,ret=false;if(_card&&_card._cartData){if(selSize==='r'){if(_card._cartData.retailPrice){ok=true;pr=_card._cartData.retailPrice||0;ret=true}}else{for(var i=0;i<sizes.length;i++){if(i===selSize&&_card._cartData.available[i]){ok=true;pr=_card._cartData.prices[i]||0}}}}return{ok:ok,price:pr,retail:ret}}
   function sync(){
     var c=current();var addBtn=document.getElementById('pcAddBtn');
     if(addBtn){addBtn.disabled=!c.ok;addBtn.classList.toggle('disabled',!c.ok);addBtn.textContent=c.ok?'Add to Cart':'Unavailable'}
@@ -1673,6 +1673,7 @@ try{(function(){
         +'<b>'+sizes[i]+'</b><span>'+(d.prices[i]?fmt(d.prices[i]):'')+'</span>'+(ok?'':'<small class="pc-unavail-t">unavailable</small>')
         +'</button>';
     }
+    if(d.retailPrice){      var rlbl=(d.retailLabel||'Retail bottle').replace(/\s*(price|bottle)\s*$/i,'').trim()||'Retail';      sizeWrap+='<button type="button" role="radio" aria-checked="false" class="pc-size-opt pc-size-opt-retail'+(selSize==='r'?' sel':'')+'" data-i="r">'+'<b>'+esc(rlbl)+(d.retailSize?' '+esc(d.retailSize):'')+'</b><span>'+(d.retailPrice?fmt(d.retailPrice):'')+'</span></button>';    }
     sizeWrap+='</div>';
     var inspTxt=(d.inspired||'').replace(/\s+/g,' ').trim();
     if(inspTxt==='-')inspTxt='';
@@ -1730,7 +1731,7 @@ try{(function(){
   body.addEventListener('click',function(e){
     var sizeEl=e.target.closest('.pc-size-opt');
     if(sizeEl&&!sizeEl.disabled){
-      selSize=Number(sizeEl.getAttribute('data-i'))||0;
+      var _si=sizeEl.getAttribute('data-i');selSize=_si==='r'?'r':(Number(_si)||0);
       body.querySelectorAll('.pc-size-opt').forEach(function(b){b.classList.toggle('sel',b===sizeEl);b.setAttribute('aria-checked',b===sizeEl?'true':'false')});
       sync();
       return;
@@ -1738,7 +1739,7 @@ try{(function(){
     var addBtn=e.target.closest('#pcAddBtn');
     if(addBtn&&!addBtn.disabled){
       var c=current();
-      if(c.ok&&window.__iramAddToCart)window.__iramAddToCart(_card._cartData.brand,_card._cartData.frag,sizes[selSize],c.price,selQty,_card._cartData.id);
+      if(c.ok&&window.__iramAddToCart){var _sz=c.retail?(_card._cartData.retailSize?('Retail '+_card._cartData.retailSize):'Retail bottle'):sizes[selSize];window.__iramAddToCart(_card._cartData.brand,_card._cartData.frag,_sz,c.price,selQty,_card._cartData.id)}
       close();
       return;
     }
