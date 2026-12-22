@@ -994,9 +994,11 @@ body.pc-lock{overflow:hidden}
 
 /* vial promo block in the cart drawer */
 .vial-promo{margin:10px 0;padding:10px 12px;border:1px dashed #d4af37;border-radius:10px;background:rgba(212,175,55,.08)}
-.vial-promo-title{font-size:13px;font-weight:700;color:#2d2a24;margin-bottom:2px}
-.vial-promo-sub{font-size:11px;color:#7a7168;margin-bottom:8px}
-.vial-promo-select{width:100%;padding:7px 8px;border:1px solid #d9d2c7;border-radius:8px;background:#fff;font-size:12px;color:#3d3832;margin-bottom:6px}
+.vial-promo-title{font-size:13px;font-weight:700;color:var(--text-heading);margin-bottom:2px}
+.vial-promo-sub{font-size:11px;color:var(--text-muted);margin-bottom:8px}
+.vial-promo-select{width:100%;padding:7px 8px;border:1px solid var(--border-strong);border-radius:8px;background:var(--bg-surface);font-size:12px;color:var(--text-body);margin-bottom:6px}
 .vial-promo-add{width:100%;padding:8px 10px;border:none;border-radius:8px;background:#2e7d32;color:#fff;font-size:12px;font-weight:700;cursor:pointer}
 .vial-promo-add:hover{background:#1b5e20}
-.vial-promo-done{font-size:12px;color:#2e7d32;font-weight:600}
+.vial-promo-done{font-size:12px;color:var(--accent-success);font-weight:600}
+
+.vial-promo-select option{background:var(--bg-surface);color:var(--text-body)}

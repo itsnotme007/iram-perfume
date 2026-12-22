@@ -1197,7 +1197,7 @@ try{(function(){
       var available=isBottle
         ? !!(d&&d.available&&d.available.some(function(a){return a}))
         : isVial ? !!(d&&d.available&&d.available[0])
-        : isRetail ? !!(d&&d.retailPrice)
+        : isRetail ? !!(d&&d.retailPrice&&!d.isSoldOut&&!d.isComingSoon)
         : !!(d&&idx>=0&&d.available&&d.available[idx]);
       if(!available){
         if(!it.unavailable){it.unavailable=true;changed=true}
@@ -1273,7 +1273,7 @@ try{(function(){
   function itemAvailable(it){
     if(it.unavailable)return false;
     var d=productLookup(it.brand,it.frag,it.pid),idx=sizes.indexOf(it.size);
-    if(/^Retail/.test(it.size))return !!(d&&d.retailPrice);
+    if(/^Retail/.test(it.size))return !!(d&&d.retailPrice&&!d.isSoldOut&&!d.isComingSoon);
     // bottles are single-price; their size label may not be a fragrance slot
     if(it.brand==='Bottles')return !!(d&&d.available&&d.available.some(function(a){return a}));
     if(it.brand==='Vials')return !!(d&&d.available&&d.available[0]);
