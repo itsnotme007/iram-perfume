@@ -1393,22 +1393,32 @@ try{(function(){
 var VIAL_FREE_MIN=3000, VIAL_DISCOUNT_MIN=2500, VIAL_DISCOUNT_PRICE=100;
 function vialPromoList(){return (window.__VIALS||[]).filter(function(v){return v.status!=='soldout'})}
 function vialPromoVial(){var sel=document.getElementById('vialPromoSelect');if(!sel)return null;var id=sel.value;return vialPromoList().find(function(v){return v.id===id})||null}
+var vialPromoSel='';
 function vialPromoRender(){
   var el=document.getElementById('vialPromo');if(!el)return;
   var s=subtotal();
-  if(s<VIAL_DISCOUNT_MIN){el.style.display='none';el.innerHTML='';return}
+  if(s<VIAL_DISCOUNT_MIN){el.style.display='none';if(el.innerHTML)el.innerHTML='';return}
   var free=s>=VIAL_FREE_MIN;
   var hasVial=cart.some(function(x){return x.brand==='Vials'});
+  var state=hasVial?'done':(free?'free':'disc');
+  if(el.getAttribute('data-state')===state&&el.innerHTML)return;
+  el.setAttribute('data-state',state);
+  var oldSel=document.getElementById('vialPromoSelect');
+  if(oldSel&&oldSel.value)vialPromoSel=oldSel.value;
   el.style.display='';
   var h='<div class="vial-promo-title">'+(free?'Free vial \u2014 your choice':'Pick any vial for \u20b9100')+'</div>';
   h+='<div class="vial-promo-sub">'+(free?'You have spent \u20b93,000+ \u2014 choose a vial free.':'Spend \u20b92,500+ and add a vial for just \u20b9100.')+'</div>';
   if(hasVial){h+='<div class="vial-promo-done">\u2713 Vial already in your cart</div>'}
   else{
+    var list=vialPromoList();
+    if(!vialPromoSel||!list.some(function(v){return v.id===vialPromoSel}))vialPromoSel=list.length?list[0].id:'';
     h+='<select class="vial-promo-select" id="vialPromoSelect" aria-label="Choose your vial">';
-    vialPromoList().forEach(function(v){h+='<option value="'+esc(v.id)+'">'+esc(v.brand+' '+v.name+' \u00b7 '+v.size)+' \u2014 '+(free?'FREE':'\u20b9100')+'</option>'});
+    list.forEach(function(v){h+='<option value="'+esc(v.id)+'"'+(v.id===vialPromoSel?' selected':'')+'>'+esc(v.brand+' '+v.name+' \u00b7 '+v.size)+' \u2014 '+(free?'FREE':'\u20b9100')+'</option>'});
     h+='</select><button type="button" class="vial-promo-add" id="vialPromoAdd">'+(free?'Add free vial':'Add vial for \u20b9100')+'</button>';
   }
   el.innerHTML=h;
+  var sel=document.getElementById('vialPromoSelect');
+  if(sel)sel.addEventListener('change',function(){vialPromoSel=sel.value});
   var btn=document.getElementById('vialPromoAdd');
   if(btn)btn.addEventListener('click',function(){
     var v=vialPromoVial();if(!v)return;
