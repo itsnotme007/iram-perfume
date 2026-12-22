@@ -1499,10 +1499,11 @@ try{(function(){
     for(var i=0;i<cartData.prices.length;i++){
       if(cartData.available[i])avail.push({size:sizes[i],price:cartData.prices[i]});
     }
+    if(cartData.retailPrice){      var rlbl=(cartData.retailLabel||'Retail bottle').replace(/\s*(price|bottle)\s*$/i,'').trim()||'Retail';      avail.push({size:'Retail'+(cartData.retailSize?(' '+cartData.retailSize):' bottle'),label:rlbl+(cartData.retailSize?(' '+cartData.retailSize):''),price:cartData.retailPrice,retail:true});    }
     if(!avail.length)return;
     var h='<div class="ss-title">Select Size</div><div class="ss-subtitle">'+esc(cartData.brand)+' \u2014 '+esc(cartData.frag)+'</div>';
     for(var i=0;i<avail.length;i++){
-      h+='<label class="ss-option"><input type="radio" name="ssSize" value="'+avail[i].size+'" data-price="'+avail[i].price+'"><span>'+avail[i].size+'</span><span class="ss-price">'+fmt(avail[i].price)+'</span></label>';
+      h+='<label class="ss-option'+(avail[i].retail?' ss-option-retail':'')+'"><input type="radio" name="ssSize" value="'+avail[i].size+'" data-price="'+avail[i].price+'"><span>'+(avail[i].label||avail[i].size)+'</span><span class="ss-price">'+fmt(avail[i].price)+'</span></label>';
     }
     ssPopup.innerHTML=h;
     ssPopup.setAttribute('data-brand',cartData.brand);
