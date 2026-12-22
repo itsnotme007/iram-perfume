@@ -1389,7 +1389,36 @@ try{(function(){
   }
   function removeItem(key){cart=cart.filter(function(x){return x.key!==key});save();renderCart()}
 
-  function renderCart(){
+  // ---- vial promo: free vial at >=3000, any vial for Rs100 at >=2500 ----
+var VIAL_FREE_MIN=3000, VIAL_DISCOUNT_MIN=2500, VIAL_DISCOUNT_PRICE=100;
+function vialPromoList(){return (window.__VIALS||[]).filter(function(v){return v.status!=='soldout'})}
+function vialPromoVial(){var sel=document.getElementById('vialPromoSelect');if(!sel)return null;var id=sel.value;return vialPromoList().find(function(v){return v.id===id})||null}
+function vialPromoRender(){
+  var el=document.getElementById('vialPromo');if(!el)return;
+  var s=subtotal();
+  if(s<VIAL_DISCOUNT_MIN){el.style.display='none';el.innerHTML='';return}
+  var free=s>=VIAL_FREE_MIN;
+  var hasVial=cart.some(function(x){return x.brand==='Vials'});
+  el.style.display='';
+  var h='<div class="vial-promo-title">'+(free?'Free vial \u2014 your choice':'Pick any vial for \u20b9100')+'</div>';
+  h+='<div class="vial-promo-sub">'+(free?'You have spent \u20b93,000+ \u2014 choose a vial free.':'Spend \u20b92,500+ and add a vial for just \u20b9100.')+'</div>';
+  if(hasVial){h+='<div class="vial-promo-done">\u2713 Vial already in your cart</div>'}
+  else{
+    h+='<select class="vial-promo-select" id="vialPromoSelect" aria-label="Choose your vial">';
+    vialPromoList().forEach(function(v){h+='<option value="'+esc(v.id)+'">'+esc(v.brand+' '+v.name+' \u00b7 '+v.size)+' \u2014 '+(free?'FREE':'\u20b9100')+'</option>'});
+    h+='</select><button type="button" class="vial-promo-add" id="vialPromoAdd">'+(free?'Add free vial':'Add vial for \u20b9100')+'</button>';
+  }
+  el.innerHTML=h;
+  var btn=document.getElementById('vialPromoAdd');
+  if(btn)btn.addEventListener('click',function(){
+    var v=vialPromoVial();if(!v)return;
+    var vf=subtotal()>=VIAL_FREE_MIN;
+    commitToCart('Vials',v.brand+' '+v.name,v.size,vf?0:VIAL_DISCOUNT_PRICE,1,'Vials|'+v.id);
+  });
+}
+(function(){var totals=document.querySelector('.cart-drawer-footer .cart-totals');if(!totals)return;if(document.getElementById('vialPromo'))return;var el=document.createElement('div');el.id='vialPromo';el.className='vial-promo';el.style.display='none';totals.parentNode.insertBefore(el,totals)})();
+
+function renderCart(){
     var n=totalItems();
     var sub=subtotal();
     var ship=shipping(sub);
@@ -1489,7 +1518,7 @@ try{(function(){
       cartMinimumNotice.hidden=!cart.length||minimumOrderMet;
       cartMinimumNotice.textContent='Minimum order value is '+fmt(MIN_CART_VALUE)+'. Add '+fmt(Math.max(0,MIN_CART_VALUE-sub))+' more to place your order.';
     }
-    clearBtn.style.display=cart.length?'':'none';
+    clearBtn.style.display=cart.length?'':'none'; vialPromoRender();
   }
 
   function bounceFloat(){floatBtn.classList.add('cart-bounce');setTimeout(function(){floatBtn.classList.remove('cart-bounce')},400)}
