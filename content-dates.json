@@ -1,615 +1,615 @@
 {
   "frag:bvlgari-man-in-black-parfum": {
-    "sig": "da8c9e0b5786405f36ed2461",
-    "mod": "2026-12-23"
+    "sig": "1589ca88610b3ed160d4fffe",
+    "mod": "2026-12-25"
   },
   "frag:davidoff-cool-water-edt": {
-    "sig": "cfe071dc752af1952a37115f",
-    "mod": "2026-12-23"
+    "sig": "f4dfb86acaeea7bfa9a8595e",
+    "mod": "2026-12-25"
   },
   "frag:jaguar-classic-black": {
-    "sig": "5b7cb9c0b5859923ddddb0d6",
-    "mod": "2026-12-23"
+    "sig": "8e4f6f47410d2664dc2f7287",
+    "mod": "2026-12-25"
   },
   "frag:mancera-cedrat-boise": {
-    "sig": "2143531fa42bda889eca2117",
-    "mod": "2026-12-23"
+    "sig": "f111657a91daa3e081c026c5",
+    "mod": "2026-12-25"
   },
   "frag:mancera-cosmic-pepper": {
-    "sig": "1778e163e442437aceb61797",
-    "mod": "2026-12-23"
+    "sig": "e7898b4d9f38c46afa6f21be",
+    "mod": "2026-12-25"
   },
   "frag:mancera-french-riviera": {
-    "sig": "082c7814f1a73f03b4e5ac6a",
-    "mod": "2026-12-23"
+    "sig": "051139d30a90fc4b878e0d28",
+    "mod": "2026-12-25"
   },
   "frag:mancera-instant-crush": {
-    "sig": "db012d8d38e0f3a8955f999c",
-    "mod": "2026-12-23"
+    "sig": "f2f79b9106c76431767d1c60",
+    "mod": "2026-12-25"
   },
   "frag:mancera-gold-intensive-aoud": {
-    "sig": "4e6f1bea00a287a2c2154415",
-    "mod": "2026-12-23"
+    "sig": "5345e2c3b1a003dc7e66f251",
+    "mod": "2026-12-25"
   },
   "frag:versace-the-dreamer": {
-    "sig": "d5dfff09514cc8cdd3e855cb",
-    "mod": "2026-12-23"
+    "sig": "7ec18b98c2d3bea47e4583a1",
+    "mod": "2026-12-25"
   },
   "frag:afnan-9-pm-night-out": {
-    "sig": "6fadd1c2f37bef8b01ad503a",
-    "mod": "2026-12-23"
+    "sig": "1644450cee074ac7f6c5764d",
+    "mod": "2026-12-25"
   },
   "frag:afnan-lynked-forever": {
-    "sig": "842fc47e8b6e3d2e6595a516",
-    "mod": "2026-12-23"
+    "sig": "26d87cf7b87f1975d6c0cf74",
+    "mod": "2026-12-25"
   },
   "frag:afnan-lynked-freedom": {
-    "sig": "4b447700bfd77f2cf3d66b69",
-    "mod": "2026-12-23"
+    "sig": "86a3b09cc441e7f6a32a57b2",
+    "mod": "2026-12-25"
   },
   "frag:afnan-modest-une-pour-homme": {
-    "sig": "e03856f1af2fc8318e43ab32",
-    "mod": "2026-12-23"
+    "sig": "856d8e840ddf5a6d77db69c3",
+    "mod": "2026-12-25"
   },
   "frag:afnan-rare-reef": {
-    "sig": "116e341092f66be52b038787",
-    "mod": "2026-12-23"
+    "sig": "2795bbf16d7407328966b5a4",
+    "mod": "2026-12-25"
   },
   "frag:afnan-snoi-supremacy-not-only-intense": {
-    "sig": "bbd5e7b852d945368e02f555",
-    "mod": "2026-12-23"
+    "sig": "3d83429049e5985e06fbd339",
+    "mod": "2026-12-25"
   },
   "frag:afnan-supremacy-collector-s-edition": {
-    "sig": "e8a67d293776ec899f2b4590",
-    "mod": "2026-12-23"
+    "sig": "d66661f015d5e0f0d3fa9cd2",
+    "mod": "2026-12-25"
   },
   "frag:afnan-supremacy-incense": {
-    "sig": "11b8d0d0d92c1b323f15083b",
-    "mod": "2026-12-23"
+    "sig": "8b4faba59a426f5180947bb6",
+    "mod": "2026-12-25"
   },
   "frag:afnan-turathi-blue": {
-    "sig": "d72c49bcf14b5994eaf4fe8b",
-    "mod": "2026-12-23"
+    "sig": "e33a5091fb28e5d1af33bd93",
+    "mod": "2026-12-25"
   },
   "frag:afnan-9-pm-elixir": {
-    "sig": "a15ea5764545491b4d0e557f",
-    "mod": "2026-12-23"
+    "sig": "d32b146a358e4d395d8f87e0",
+    "mod": "2026-12-25"
   },
   "frag:afnan-9-pm-og": {
-    "sig": "3dfd20a94453378ad0eac449",
-    "mod": "2026-12-23"
+    "sig": "217d98e448d6ac532cfa570b",
+    "mod": "2026-12-25"
   },
   "frag:afnan-9-pm-rebel": {
-    "sig": "dfd8ca343bcc9207b1d1c652",
-    "mod": "2026-12-23"
+    "sig": "63bbc126d830de5a4d2c8551",
+    "mod": "2026-12-25"
   },
   "frag:afnan-turathi-brown": {
-    "sig": "c4d119f145d531fa0cb82c11",
-    "mod": "2026-12-23"
+    "sig": "5120bc8b939fc64d99450b18",
+    "mod": "2026-12-25"
   },
   "frag:afnan-historic-sahara": {
-    "sig": "3b289cad40f6ad0142414fae",
-    "mod": "2026-12-23"
+    "sig": "08297d68da2d93fe6b927f61",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-black-fume": {
-    "sig": "54e71ced0f5163d1bc7d63aa",
-    "mod": "2026-12-23"
+    "sig": "7c33ce737e495ec5be0f5632",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-blu-oud": {
-    "sig": "9ce3a7e8a957bcc7bfada8d3",
-    "mod": "2026-12-23"
+    "sig": "033619c4637c6b625ca4228c",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-blue-by-ahmed": {
-    "sig": "44a2846394975d0231f7a17b",
-    "mod": "2026-12-23"
+    "sig": "203f2762e0ac72a93edb31bd",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-kaaf": {
-    "sig": "1db654fcbb0b15c6cbc5ea76",
-    "mod": "2026-12-23"
+    "sig": "704888ac8214cf883d41321a",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-kaaf-noir": {
-    "sig": "407cdc60715c7c43d4bcf6e9",
-    "mod": "2026-12-23"
+    "sig": "079b83455916cf695199c83c",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-leather": {
-    "sig": "6c20b8898432cfd3289e13ec",
-    "mod": "2026-12-23"
+    "sig": "66cdbb7383717cc248b9d2c9",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-muzn": {
-    "sig": "dbd96916c8f3ae97728922cb",
-    "mod": "2026-12-23"
+    "sig": "5986753e6ae135730b8e5b48",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-zeleny": {
-    "sig": "21d248cebbbebc3f95ac7135",
-    "mod": "2026-12-23"
+    "sig": "a753ab34b55aa4a4cde09fc5",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-laathani": {
-    "sig": "70d8e9a62c3e463118b78d19",
-    "mod": "2026-12-23"
+    "sig": "01972f509a730ed7d9e887cb",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-marj": {
-    "sig": "bbb02c8728d659bf1a8420eb",
-    "mod": "2026-12-23"
+    "sig": "29c51ef4046746be780056ab",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-rose-noir": {
-    "sig": "15abd93d0ea79787266e1d7b",
-    "mod": "2026-12-23"
+    "sig": "5ed2a07bc5e476aa5cf9e01d",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-ignite-oud": {
-    "sig": "f78e2050b018c9c2d4294536",
-    "mod": "2026-12-23"
+    "sig": "1551747c2f243e45cd063990",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-ghaf": {
-    "sig": "de018636a2d80e84d9e4450a",
-    "mod": "2026-12-23"
+    "sig": "2fca6f0c84d5f6ced5e3bd8d",
+    "mod": "2026-12-25"
   },
   "frag:al-majed-oud-boisee": {
-    "sig": "9f2f0d17b18cd3f9029d6c0b",
-    "mod": "2026-12-23"
+    "sig": "79bff2d9c76b43ff1bb0153e",
+    "mod": "2026-12-25"
   },
   "frag:albait-aldimashqi-l-nuit": {
-    "sig": "2e9e5d9291adc31f0ca6f129",
-    "mod": "2026-12-23"
+    "sig": "cdd5027a8dd433f5524f81a0",
+    "mod": "2026-12-25"
   },
   "frag:albait-aldimashqi-y-edp": {
-    "sig": "d495b9d1dd55c56c72f53444",
-    "mod": "2026-12-23"
+    "sig": "1ee9f0335e41510209be9f30",
+    "mod": "2026-12-25"
   },
   "frag:albait-aldimashqi-gentlemen-reserve-priv-e": {
-    "sig": "732c3906a9ca0276a60372a4",
-    "mod": "2026-12-23"
+    "sig": "0ffc7c56cfcb255c704a1e3b",
+    "mod": "2026-12-25"
   },
   "frag:ajmal-wave": {
-    "sig": "38fe47ce399883a4d8b818f2",
-    "mod": "2026-12-23"
+    "sig": "ce61a05fe2cdcf86b6a4e508",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-midnight-oud-al-layl": {
-    "sig": "91818895863dd10e94edf1a9",
-    "mod": "2026-12-23"
+    "sig": "3fece6c7c5dab89f187ae9bc",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-oud-al-layal": {
-    "sig": "b8c1f537aab34d2ab02cd6b5",
-    "mod": "2026-12-23"
+    "sig": "62d10797a5bdf95a20d822e6",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-oud-al-layal-aswad": {
-    "sig": "3aee7a71472bacbf8c88d3bb",
-    "mod": "2026-12-23"
+    "sig": "2fce2ad32f21b77b3d35e6e6",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-raees": {
-    "sig": "5542372ab342d7bf86a01dca",
-    "mod": "2026-12-23"
+    "sig": "757272770ded9f1570a6689c",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-marwa": {
-    "sig": "6788bd717087bc080ee1a94b",
-    "mod": "2026-12-23"
+    "sig": "87cdde854e47b39598fa5e60",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-marwa-extrait": {
-    "sig": "808a6cf2e16e5d999ecb3ffa",
-    "mod": "2026-12-23"
+    "sig": "e0a25581975115711c56959d",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-aariz-l-absolu": {
-    "sig": "fad4520adb672245a84476ae",
-    "mod": "2026-12-23"
+    "sig": "4ed58e6c9252860c38f1467c",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-mahd-al-dhahab": {
-    "sig": "e50caa5eba292ab007743d9f",
-    "mod": "2026-12-23"
+    "sig": "5122f99fa48d8ad1b7795e3a",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-kohl-opulence": {
-    "sig": "401103e32e24e8b701f88d51",
-    "mod": "2026-12-23"
+    "sig": "07248ec8a1a6eed88a0b37a4",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-la-di-da-for-him": {
-    "sig": "4b7219d419316d3b75d6fffb",
-    "mod": "2026-12-23"
+    "sig": "c60f2583bdadc7c6b1447cf7",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-aristo": {
-    "sig": "bce5af9115bfe4949fcd3d02",
-    "mod": "2026-12-23"
+    "sig": "f4507592c0e4882ca1f520da",
+    "mod": "2026-12-25"
   },
   "frag:armaf-cdnim-pp-club-de-nuit-intense-man-pure-parfum": {
-    "sig": "1648817a32c0c1bc52ed824b",
-    "mod": "2026-12-23"
+    "sig": "5e0879164090d6b4bbb1cd9f",
+    "mod": "2026-12-25"
   },
   "frag:armaf-dunescape": {
-    "sig": "089a301e9ff1ec104adce7b3",
-    "mod": "2026-12-23"
+    "sig": "ddcdada5b07d4a5deeb30146",
+    "mod": "2026-12-25"
   },
   "frag:armaf-odyssey-mandarin-sky-elixir": {
-    "sig": "c18a027bee31c474b9e63a84",
-    "mod": "2026-12-23"
+    "sig": "039e483adaaa6d5a9d664f8f",
+    "mod": "2026-12-25"
   },
   "frag:armaf-overdose": {
-    "sig": "ebf99f9a7171e84e96947a13",
-    "mod": "2026-12-23"
+    "sig": "71df7a194f917e173aaebdd1",
+    "mod": "2026-12-25"
   },
   "frag:armaf-odyssey-mega": {
-    "sig": "cfd0f77de280349a92112265",
-    "mod": "2026-12-23"
+    "sig": "be0f8481013ac68fc7050ff3",
+    "mod": "2026-12-25"
   },
   "frag:armaf-club-de-nuit-urban-man-elixir": {
-    "sig": "af708fee2127d84b2e8ef329",
-    "mod": "2026-12-23"
+    "sig": "d392030ae0667ca34e6cff29",
+    "mod": "2026-12-25"
   },
   "frag:armaf-club-de-nuit-iconic": {
-    "sig": "ad542672395c1e566f992808",
-    "mod": "2026-12-23"
+    "sig": "3cc1bc10b78d2cccb7a2ae1a",
+    "mod": "2026-12-25"
   },
   "frag:assaf-tobacco-jam-50": {
-    "sig": "e495fb5036a0ed58ccac1b2d",
-    "mod": "2026-12-23"
+    "sig": "a4e9248613dd7caebb3af3e6",
+    "mod": "2026-12-25"
   },
   "frag:french-avenue-aether-extrait": {
-    "sig": "d52ec89e36e125c1bc905fdd",
-    "mod": "2026-12-23"
+    "sig": "0efb1f55c212b0a17c9e8649",
+    "mod": "2026-12-25"
   },
   "frag:french-avenue-liquid-brun": {
-    "sig": "c37209897063b2f51f750361",
-    "mod": "2026-12-23"
+    "sig": "d4f0ac8575a30ae4d9311c42",
+    "mod": "2026-12-25"
   },
   "frag:french-avenue-spectre-ghost": {
-    "sig": "af856ab8a514b2e2a06e7c31",
-    "mod": "2026-12-23"
+    "sig": "c3f6033db17b1e0e095a36c3",
+    "mod": "2026-12-25"
   },
   "frag:french-avenue-vulcan-feu": {
-    "sig": "44e1fe66d94ef7778a0c1a59",
-    "mod": "2026-12-23"
+    "sig": "cad9f054b85914bf9dee8a99",
+    "mod": "2026-12-25"
   },
   "frag:french-avenue-vulcan-sable": {
-    "sig": "9aac437faf852c6db630b02c",
-    "mod": "2026-12-23"
+    "sig": "a63e3c4a5920f9dc110120b5",
+    "mod": "2026-12-25"
   },
   "frag:french-avenue-aromatix-teas-me": {
-    "sig": "085f2e86d2a9acd7c568542a",
-    "mod": "2026-12-23"
+    "sig": "da6957678828e8d1c2dfa20e",
+    "mod": "2026-12-25"
   },
   "frag:french-avenue-zenith-santal": {
-    "sig": "ef195f396237ecaa8c82f20b",
-    "mod": "2026-12-23"
+    "sig": "d8b10937af455c0a9e1297b7",
+    "mod": "2026-12-25"
   },
   "frag:french-avenue-ravine-ice": {
-    "sig": "fcf413d33c8c9e01189abb8b",
-    "mod": "2026-12-23"
+    "sig": "ec66275a19876677d79071a6",
+    "mod": "2026-12-25"
   },
   "frag:french-avenue-zenith-blue": {
-    "sig": "254afab6533fec281b045b93",
-    "mod": "2026-12-23"
+    "sig": "3478451aac7920c41c2df0dd",
+    "mod": "2026-12-25"
   },
   "frag:fragrance-world-kohl": {
-    "sig": "5d078f91a250b8f2ac6d13c2",
-    "mod": "2026-12-23"
+    "sig": "9c3e0f679bda3f4f02d10357",
+    "mod": "2026-12-25"
   },
   "frag:ibraq-blue-diamond-aqua": {
-    "sig": "b2870dbb3f872290b87f44d5",
-    "mod": "2026-12-23"
+    "sig": "87dfb8d04942c1f43420423b",
+    "mod": "2026-12-25"
   },
   "frag:ibraq-blue-oud": {
-    "sig": "2dacd9fb071dfe3983b6f18d",
-    "mod": "2026-12-23"
+    "sig": "bf02a60f301433e0d671e6cb",
+    "mod": "2026-12-25"
   },
   "frag:ibraq-blueberry-musk": {
-    "sig": "182bcc85cc4d7c4031604bb6",
-    "mod": "2026-12-23"
+    "sig": "17a08792d1f477435af75662",
+    "mod": "2026-12-25"
   },
   "frag:ibraq-brazilian-tobacco": {
-    "sig": "71f36585899c6b0bbc25d422",
-    "mod": "2026-12-23"
+    "sig": "c7e228720aa3459311e0c001",
+    "mod": "2026-12-25"
   },
   "frag:ibraq-sandalwood": {
-    "sig": "510af990a1e1afa2f89ff400",
-    "mod": "2026-12-23"
+    "sig": "0f3b79fc0c19bc2037d512ca",
+    "mod": "2026-12-25"
   },
   "frag:ibraq-spanish-tobacco": {
-    "sig": "f35bac41170e4d0696d19d44",
-    "mod": "2026-12-23"
+    "sig": "3c97b16f54414cfdf504ae80",
+    "mod": "2026-12-25"
   },
   "frag:khadlaj-mocha-latte": {
-    "sig": "d69dd26c66cbb764648390ec",
-    "mod": "2026-12-23"
+    "sig": "6ab9d0226a9c7fe5dab9dbfa",
+    "mod": "2026-12-25"
   },
   "frag:khadlaj-shiyaaka-snow": {
-    "sig": "3eda2943833c3d26ef3a2637",
-    "mod": "2026-12-23"
+    "sig": "4e8030afddc71b30317fb7c1",
+    "mod": "2026-12-25"
   },
   "frag:khadlaj-shiyaaka-shadow": {
-    "sig": "069b3d1c7f80fa7de12f7606",
-    "mod": "2026-12-23"
+    "sig": "daa9277c093e59210cb3a32a",
+    "mod": "2026-12-25"
   },
   "frag:khadlaj-island": {
-    "sig": "1f693b876e13668e6532e88a",
-    "mod": "2026-12-23"
+    "sig": "461070c79030865de1ba5afd",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-ana-abiyed-coral": {
-    "sig": "5ba4692ca88fb88b962447b6",
-    "mod": "2026-12-23"
+    "sig": "a65c45f8570581f8d1d2e828",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-asad": {
-    "sig": "389cf777febcde403435b581",
-    "mod": "2026-12-23"
+    "sig": "53b467ab87981a85976857b4",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-asad-elixir": {
-    "sig": "b0421b015a24117feb58afb2",
-    "mod": "2026-12-23"
+    "sig": "20891d80accb6b4b68ac6c54",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-habik": {
-    "sig": "60c95f2c02e75ea2dd8925d6",
-    "mod": "2026-12-23"
+    "sig": "1cdb9de1336e328fcef8ba90",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-khamrah": {
-    "sig": "7d63926503f71ba53b8583f1",
-    "mod": "2026-12-23"
+    "sig": "a206d2c59a97682ed366ed67",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-khamrah-dukhan": {
-    "sig": "ab9f2f5520023a687db33c58",
-    "mod": "2026-12-23"
+    "sig": "8660592430cdb1f646771eff",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-khamrah-qahwa": {
-    "sig": "9592c9af014dc4c0c5ff14e1",
-    "mod": "2026-12-23"
+    "sig": "19896b74085c3bdab7064423",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-kingdom": {
-    "sig": "d2db979d98f15904a4cf89c6",
-    "mod": "2026-12-23"
+    "sig": "698d88ed12aeac5809c465be",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-maahir-gold": {
-    "sig": "e45a80d6df0db69d33aeeafd",
-    "mod": "2026-12-23"
+    "sig": "b23383df0c1571916deec823",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-maahir-legacy": {
-    "sig": "a142410efd3bfd64f2ffe873",
-    "mod": "2026-12-23"
+    "sig": "938826f98c1789cdb24ac38c",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-qaed-al-fursan": {
-    "sig": "2f36df5a498e717bf484a768",
-    "mod": "2026-12-23"
+    "sig": "1e46df3961c4d2a1ef7217ff",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-raghba-wood-intense": {
-    "sig": "ce80c30985c051ef2a6853a2",
-    "mod": "2026-12-23"
+    "sig": "b92a700e9b9bdd3091a52984",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-rave-now-rouge": {
-    "sig": "7f5df2d752caf5623eed5ce0",
-    "mod": "2026-12-23"
+    "sig": "fa4764127d9d92a33d2b2932",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-sehr": {
-    "sig": "473e3d36fa19f36042a8fd9d",
-    "mod": "2026-12-23"
+    "sig": "2becedbc3611ac4dd66a1741",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-sherif": {
-    "sig": "4e781fc26545bf06ad531dc0",
-    "mod": "2026-12-23"
+    "sig": "2b7fbab55d6f90f8746b40f4",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-teriaq-intense": {
-    "sig": "0a1a222e5efb8df1644147a3",
-    "mod": "2026-12-23"
+    "sig": "999d6087e9b8937a51b11300",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-jasoor": {
-    "sig": "accb91b7b05c34435b7e9a64",
-    "mod": "2026-12-23"
+    "sig": "074a9af6fe0c017a9ac35014",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-raghba": {
-    "sig": "ac9a0d0d6aa26236a5c3110f",
-    "mod": "2026-12-23"
+    "sig": "b8999f5a2ef3f8147aa5f237",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-al-nashama-caprice": {
-    "sig": "00caeab7418d05f6c070e25b",
-    "mod": "2026-12-23"
+    "sig": "587ee1a31cf42d16cde8a0f6",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-badee-al-oud-amethyst": {
-    "sig": "ed4cee53161fd4b3496b1004",
-    "mod": "2026-12-23"
+    "sig": "2700d2a5aa67950682b22a40",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-badee-al-oud-amethyst-fusion": {
-    "sig": "c12c34f7c33edbabc87b9bec",
-    "mod": "2026-12-23"
+    "sig": "0291d7f609fc5964e058608c",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-fahad": {
-    "sig": "e9b82b2c997bbbdb1b7912cf",
-    "mod": "2026-12-23"
+    "sig": "559926be838034f5d705c08e",
+    "mod": "2026-12-25"
   },
   "frag:laverne-blue-laverne-sport": {
-    "sig": "502ceb94c2c0ce424b433c7d",
-    "mod": "2026-12-23"
+    "sig": "8b2354e934bf44600e69ea0a",
+    "mod": "2026-12-25"
   },
   "frag:mykonos-glitch": {
-    "sig": "079299a104805963f9a17bd6",
-    "mod": "2026-12-23"
+    "sig": "39153120214f1aeb121ea4e6",
+    "mod": "2026-12-25"
   },
   "frag:mykonos-reflection": {
-    "sig": "1b0fe782cc2310ea129c1a2f",
-    "mod": "2026-12-23"
+    "sig": "da1a700b11d5741ea5cb4b0a",
+    "mod": "2026-12-25"
   },
   "frag:nusuk-al-mukhtalif-silver": {
-    "sig": "a763d027b1eb542570b75dc5",
-    "mod": "2026-12-23"
+    "sig": "0ab97ba99786101329c09606",
+    "mod": "2026-12-25"
   },
   "frag:nusuk-al-mukhtalif-signature": {
-    "sig": "64973188abe1d5611c874bf1",
-    "mod": "2026-12-23"
+    "sig": "4670b6e63cd6450ba4534205",
+    "mod": "2026-12-25"
   },
   "frag:paris-corner-rifaqaat": {
-    "sig": "3748a62045f5661c185320a8",
-    "mod": "2026-12-23"
+    "sig": "46c6b27ce1ddb16282e5f165",
+    "mod": "2026-12-25"
   },
   "frag:paris-corner-rifaqaat-adorn": {
-    "sig": "97f00c03eb8494efe6a3c464",
-    "mod": "2026-12-23"
+    "sig": "adac0a6a8918111aa74a2b5b",
+    "mod": "2026-12-25"
   },
   "frag:paris-corner-mawj-moscow-mule": {
-    "sig": "c8550524221f07f55e76fdf1",
-    "mod": "2026-12-23"
+    "sig": "03a7431427b29dd12fd6af5a",
+    "mod": "2026-12-25"
   },
   "frag:paris-corner-confidential": {
-    "sig": "a12e889e94be28d0690ffe2a",
-    "mod": "2026-12-23"
+    "sig": "40bdfb7de2de24edcad7fec4",
+    "mod": "2026-12-25"
   },
   "frag:pendora-scents-vanilla-tobacco": {
-    "sig": "99ca9f0cf6e53face186c317",
-    "mod": "2026-12-23"
+    "sig": "25a7bbf3bc1d670b00afea77",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-daarej-pour-homme": {
-    "sig": "8dbe0547c1e49c5bc050e423",
-    "mod": "2026-12-23"
+    "sig": "2ef6c960e03df5df5092f0e9",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-fattan": {
-    "sig": "72908cf118ec86c2367732b0",
-    "mod": "2026-12-23"
+    "sig": "b867baa9a06501f7943716b6",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-black": {
-    "sig": "9824cc4c4d454b9717f77341",
-    "mod": "2026-12-23"
+    "sig": "6c5215cae7708d2822288046",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-fire": {
-    "sig": "2aea58a68954df85c4f175e3",
-    "mod": "2026-12-23"
+    "sig": "4976c8805581bd8be6e1da23",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-ice": {
-    "sig": "56a1e36f4e52a97e3e1b6d73",
-    "mod": "2026-12-23"
+    "sig": "41c73d83a1fd64aba7deb62a",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-kobra": {
-    "sig": "0b4563a04b944bff714712c8",
-    "mod": "2026-12-23"
+    "sig": "876c2548af9b4da8b5ff48ee",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-og": {
-    "sig": "c40a9c24022bbb6fa783e504",
-    "mod": "2026-12-23"
+    "sig": "18a3787a5cbaf6b1112b6c38",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-venom": {
-    "sig": "3d16975b245aed2b4c7818ef",
-    "mod": "2026-12-23"
+    "sig": "c2ee114002cfa19969799505",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-sapphire": {
-    "sig": "db766d9880bb3843fde8a8d9",
-    "mod": "2026-12-23"
+    "sig": "b8e4c016d7fdc97441a8f609",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-aquatica": {
-    "sig": "e577a71f2c39f18aebb4e438",
-    "mod": "2026-12-23"
+    "sig": "5ec3d6e2499df540bf0d19b9",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-crimson": {
-    "sig": "98f46ce4859387f157494dc5",
-    "mod": "2026-12-23"
+    "sig": "afdea53f550e7b6b534a3611",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-elixir": {
-    "sig": "cfae8f1ffa80ffc6313dae67",
-    "mod": "2026-12-23"
+    "sig": "a4577a29c4264cffe8d272dd",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-jungle-vibe": {
-    "sig": "ca8351293f4d8ec3fc51b4e0",
-    "mod": "2026-12-23"
+    "sig": "1b6866dec9d3603c2bd28856",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-nocturno": {
-    "sig": "5abc22e5615756c36ae61893",
-    "mod": "2026-12-23"
+    "sig": "38cca4b3ca40bb9c7eef2351",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-nocturno-elixir": {
-    "sig": "384b436f12d5edfce2ad08ff",
-    "mod": "2026-12-23"
+    "sig": "502e93b436be1ddf60c69c4e",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-obsidian": {
-    "sig": "da3772a2f9e16a96daec644c",
-    "mod": "2026-12-23"
+    "sig": "a0adec4904552b026869d50b",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-pacific": {
-    "sig": "def48d2c7321e4ef223b4450",
-    "mod": "2026-12-23"
+    "sig": "f0347254dcf88ec419aa1dbf",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-terra": {
-    "sig": "21be8c248421209610726cfc",
-    "mod": "2026-12-23"
+    "sig": "ecb9ebfd64f72710e2091d7a",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-valhalla": {
-    "sig": "85804654a33e591c969a5d06",
-    "mod": "2026-12-23"
+    "sig": "1f75f2dc1aa760708212ece8",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-wolf": {
-    "sig": "c1b795d56723fb58fa0aafb6",
-    "mod": "2026-12-23"
+    "sig": "d7fbac7adc19a547b9863b34",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-lion": {
-    "sig": "de72dadf83478bcbe9ee4fd3",
-    "mod": "2026-12-23"
+    "sig": "af3899c4995168185ba5840a",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-pacific-aura": {
-    "sig": "05b415faa1fd32bf2637bc30",
-    "mod": "2026-12-23"
+    "sig": "446612f1828b75a4aca813b1",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-italia": {
-    "sig": "af9574099d21deb6190b309b",
-    "mod": "2026-12-23"
+    "sig": "8e55f8fccf9a1c44205100df",
+    "mod": "2026-12-25"
   },
   "frag:reef-reef-33": {
-    "sig": "1758e3e122629e7342104605",
-    "mod": "2026-12-23"
+    "sig": "02c37a47c55a9374d7b1825d",
+    "mod": "2026-12-25"
   },
   "frag:riiffs-season-rise": {
-    "sig": "75c0bc5b55292d418d0ca65a",
-    "mod": "2026-12-23"
+    "sig": "83680437bc12be614cf11a9b",
+    "mod": "2026-12-25"
   },
   "frag:riiffs-costa-de-amalfi": {
-    "sig": "0fa5731f3a7dc2eeba99d58c",
-    "mod": "2026-12-23"
+    "sig": "d9c92c1ae947560c0977d102",
+    "mod": "2026-12-25"
   },
   "frag:riiffs-fareed": {
-    "sig": "49d0b56ddfed6dfc73c79ea9",
-    "mod": "2026-12-23"
+    "sig": "2e326fd7c99045f064d78e3c",
+    "mod": "2026-12-25"
   },
   "frag:riiffs-freeze": {
-    "sig": "0b4c438c4f61f71520b829a6",
-    "mod": "2026-12-23"
+    "sig": "211f61d29abd498e38c2d92f",
+    "mod": "2026-12-25"
   },
   "frag:riiffs-momento": {
-    "sig": "f53ca9ae5ffd6a4d890d9385",
-    "mod": "2026-12-23"
+    "sig": "b58d568cf7e199b6b191fdf5",
+    "mod": "2026-12-25"
   },
   "frag:riiffs-season-drift": {
-    "sig": "8ef550223ae5ea457657a50a",
-    "mod": "2026-12-23"
+    "sig": "e18c97f1ce75b9ad66d8e681",
+    "mod": "2026-12-25"
   },
   "frag:riiffs-freeze-in-flames": {
-    "sig": "c3d3ef1b3c9a58fe39b1f1e9",
-    "mod": "2026-12-23"
+    "sig": "6e582ee245c4ec662f9c863c",
+    "mod": "2026-12-25"
   },
   "frag:riiffs-priv-platinum-silver": {
-    "sig": "5dacd2eacad70556e02a2acd",
-    "mod": "2026-12-23"
+    "sig": "ac520e9dbe8f5b94e8121b6a",
+    "mod": "2026-12-25"
   },
   "frag:swiss-arabian-enigma-of-taif": {
-    "sig": "7588be8f9ef83a4521b22003",
-    "mod": "2026-12-23"
+    "sig": "943de02eb484adbad1cfd4cf",
+    "mod": "2026-12-25"
   },
   "frag:swiss-arabian-incense-01": {
-    "sig": "78a8135666a4e0645d2988ad",
-    "mod": "2026-12-23"
+    "sig": "dd83692a0589e69e2a39bea7",
+    "mod": "2026-12-25"
   },
   "frag:swiss-arabian-shaghaf-oud": {
-    "sig": "be92eba7cf26aca4ff8547d6",
-    "mod": "2026-12-23"
+    "sig": "e8ee2884e9ca6b96a2b2b841",
+    "mod": "2026-12-25"
   },
   "frag:swiss-arabian-shaghaf-oud-tonka": {
-    "sig": "e0dfd673b8989fba2cfcb6a4",
-    "mod": "2026-12-23"
+    "sig": "a8c470df1dded867091361d7",
+    "mod": "2026-12-25"
   },
   "frag:swiss-arabian-soul-of-bali": {
-    "sig": "47cd469a865bd1753a3a8e1a",
-    "mod": "2026-12-23"
+    "sig": "0f2a3128bc55b12c54f49d29",
+    "mod": "2026-12-25"
   },
   "frag:swiss-arabian-vanilla-01": {
-    "sig": "f7c8bcf29a3ffef540f6e037",
-    "mod": "2026-12-23"
+    "sig": "b27d404e50d1c867c971d77f",
+    "mod": "2026-12-25"
   },
   "frag:zimaya-mazaaj-rhythm": {
-    "sig": "391e1cc31fe2ec2c2bbc8410",
-    "mod": "2026-12-23"
+    "sig": "71d65ff2c43d915b14f63139",
+    "mod": "2026-12-25"
   },
   "article:summer-decants-under-500": {
-    "sig": "dff59dc151267aa8dc44ccf0",
-    "mod": "2026-12-22"
+    "sig": "eb65496439e9a988ddedd8fa",
+    "mod": "2026-12-25"
   },
   "article:winter-date-night-decants-under-500": {
-    "sig": "b5c33aed78de94adc87b436e",
-    "mod": "2026-12-22"
+    "sig": "f545999fdef3982e42f2b879",
+    "mod": "2026-12-25"
   },
   "article:decant-vs-full-bottle": {
     "sig": "75b5b803615b1b27fb5f0b7b",
@@ -620,172 +620,172 @@
     "mod": "2026-12-22"
   },
   "home": {
-    "sig": "04abc4a982d6cc839093a53a",
-    "mod": "2026-12-23"
+    "sig": "dd8ed3e6f2277b70792af739",
+    "mod": "2026-12-25"
   },
   "frag:albait-aldimashqi-special-ombre-leather": {
     "sig": "6ce3e95cbe73e33cd3470dbd",
     "mod": "2026-11-05"
   },
   "frag:khadlaj-shiyaaka-sky": {
-    "sig": "278dd440812018587f5e6699",
-    "mod": "2026-12-23"
+    "sig": "2996d556382536187705b693",
+    "mod": "2026-12-25"
   },
   "frag:khadlaj-karus-gold-absolu": {
-    "sig": "0f8c16c261173e4d93413acb",
-    "mod": "2026-12-23"
+    "sig": "9960b13c67ac449b70f6b8a1",
+    "mod": "2026-12-25"
   },
   "frag:riiffs-portofino-noir": {
-    "sig": "b2f0c34e02b5840ee096f197",
-    "mod": "2026-12-23"
+    "sig": "94952ed2c00316b973a6d35f",
+    "mod": "2026-12-25"
   },
   "frag:ysl-myself": {
-    "sig": "6e4d22a7da89a611080ecf2a",
-    "mod": "2026-12-23"
+    "sig": "83f4b5b2b9e5bf98d817f80e",
+    "mod": "2026-12-25"
   },
   "frag:azzaro-most-wanted-parfum": {
-    "sig": "83600b667f625fcbf575a02e",
-    "mod": "2026-12-23"
+    "sig": "d811162200401a0031b3d43c",
+    "mod": "2026-12-25"
   },
   "frag:calvin-klein-one": {
-    "sig": "c668d9110b987f7d51fb9b7f",
-    "mod": "2026-12-23"
+    "sig": "5ea732cf67daee72e79cae7c",
+    "mod": "2026-12-25"
   },
   "frag:mancera-red-tobacco": {
-    "sig": "b1f2f4062e5db6fe1a4624d5",
-    "mod": "2026-12-23"
+    "sig": "22c6ea855bbd0bb26e7abbe4",
+    "mod": "2026-12-25"
   },
   "frag:montblanc-individuel": {
-    "sig": "92ca88cb1f85406706db1abb",
-    "mod": "2026-12-23"
+    "sig": "ed543904df353a9cee0495f3",
+    "mod": "2026-12-25"
   },
   "frag:versace-eros": {
-    "sig": "991a0c9ee771e54ccdd31cbb",
-    "mod": "2026-12-23"
+    "sig": "18af8e415dae15d5c9eefe20",
+    "mod": "2026-12-25"
   },
   "frag:al-wataniah-kayaan-classic": {
-    "sig": "a399fc26c48a06c7f829cbe0",
-    "mod": "2026-12-23"
+    "sig": "cf58270bc55a2974375f55ce",
+    "mod": "2026-12-25"
   },
   "frag:armaf-cdn-intense-ltd-edition": {
-    "sig": "a90c7f5abe0b6a412f2b5454",
-    "mod": "2026-12-23"
+    "sig": "d5560b863c5bc73e09a84c18",
+    "mod": "2026-12-25"
   },
   "frag:armaf-spartacus": {
-    "sig": "9bb50eab7c37b21b2d50b874",
-    "mod": "2026-12-23"
+    "sig": "db31409335d1a9cb04779c24",
+    "mod": "2026-12-25"
   },
   "frag:ibraq-black-diamond-incense": {
-    "sig": "16256ea727e5fff2e8f0d701",
-    "mod": "2026-12-23"
+    "sig": "965dbb68159f95d2fd2cdd93",
+    "mod": "2026-12-25"
   },
   "frag:khadlaj-onyx-gold": {
-    "sig": "2beb6288f0ddcf807c48effd",
-    "mod": "2026-12-23"
+    "sig": "a8aa4aa06fb659d243bd56b5",
+    "mod": "2026-12-25"
   },
   "frag:maison-alhambra-jean-lowe-immortal": {
-    "sig": "5400a3cc751ab8d6ef68f013",
-    "mod": "2026-12-23"
+    "sig": "c73b65fb1e13a514545bd051",
+    "mod": "2026-12-25"
   },
   "frag:nusuk-sama": {
-    "sig": "9cbc9cc5e40cee65fcc21421",
-    "mod": "2026-12-23"
+    "sig": "74cc75efe6c83ea2abb7ddb6",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-chrome": {
-    "sig": "1a7353fbc04d948627cb6ccd",
-    "mod": "2026-12-23"
+    "sig": "24cfaf765ef8fd5a691292e9",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-ice-freeze": {
-    "sig": "676b8398b997a8085cbfff9a",
-    "mod": "2026-12-23"
+    "sig": "3d9176ffccb7d7615a77fd81",
+    "mod": "2026-12-25"
   },
   "frag:rue-broca-theoreme": {
-    "sig": "9a4e80cc3ab478837f078161",
-    "mod": "2026-12-23"
+    "sig": "2401339fd1a423d338eb74cf",
+    "mod": "2026-12-25"
   },
   "frag:assaf-tobacco-jam-60": {
-    "sig": "756cf9415a87c87ce4873358",
-    "mod": "2026-12-23"
+    "sig": "e6ed4b1571d76235c6ceee20",
+    "mod": "2026-12-25"
   },
   "frag:bvlgari-man-in-black-edp": {
-    "sig": "c674787fb4304353c7092daf",
-    "mod": "2026-12-23"
+    "sig": "c3e6d863ac349d101c08ce42",
+    "mod": "2026-12-25"
   },
   "frag:al-wataniah-kayaan-terra": {
-    "sig": "6a846b7db7e9d53900d204bd",
-    "mod": "2026-12-23"
+    "sig": "88fe5e32b25135dd446bf9c9",
+    "mod": "2026-12-25"
   },
   "frag:armaf-tres-nuit": {
-    "sig": "9254f483651ec427ddf6e424",
-    "mod": "2026-12-23"
+    "sig": "e8b511a759f992a99227328a",
+    "mod": "2026-12-25"
   },
   "frag:dumont-nitro-red": {
-    "sig": "d451735b35609d4fc0fdee13",
-    "mod": "2026-12-23"
+    "sig": "f62f30cd80ece94bcf1f5951",
+    "mod": "2026-12-25"
   },
   "frag:french-avenue-liquid-brun-limited-edition": {
-    "sig": "ebd3ef282de3ccbfe4d378c2",
-    "mod": "2026-12-23"
+    "sig": "597fc77e004c02bbbd437a0e",
+    "mod": "2026-12-25"
   },
   "frag:mykonos-inception": {
-    "sig": "e7ca1aba0623f1c7b5d62182",
-    "mod": "2026-12-23"
+    "sig": "9c73c55ac4894593436bdf8f",
+    "mod": "2026-12-25"
   },
   "frag:mykonos-slow-living": {
-    "sig": "b8239091322f81d17a0a02cb",
-    "mod": "2026-12-23"
+    "sig": "9b537b6a7283d9a1082e0472",
+    "mod": "2026-12-25"
   },
   "frag:mykonos-reflection-elixir": {
-    "sig": "e1315772c372a43cf0904d5c",
-    "mod": "2026-12-23"
+    "sig": "5771d214af146314629fa6a1",
+    "mod": "2026-12-25"
   },
   "frag:riiffs-momento-liquid-gold": {
-    "sig": "8e3b33d72a1e72557698dca9",
-    "mod": "2026-12-23"
+    "sig": "30df692cf1a6f0f035803f85",
+    "mod": "2026-12-25"
   },
   "frag:zimaya-sharaf-divine": {
-    "sig": "fb23b17d6d427334049f41ab",
-    "mod": "2026-12-23"
+    "sig": "ff60ad16cd6406e89cd5591e",
+    "mod": "2026-12-25"
   },
   "frag:zimaya-fatima": {
-    "sig": "c49fd2fdfecd04e963ffd9bb",
-    "mod": "2026-12-23"
+    "sig": "190740c1dbf6c3e959d31612",
+    "mod": "2026-12-25"
   },
   "frag:zimaya-tiramisu-caramel": {
-    "sig": "86a9c13b21345d68ded5fd30",
-    "mod": "2026-12-23"
+    "sig": "a744331de9373c633537be28",
+    "mod": "2026-12-25"
   },
   "frag:zimaya-tiramisu-s-mores": {
-    "sig": "d2e1cdea5917276a25c82f7d",
-    "mod": "2026-12-23"
+    "sig": "12d3d74da9dc0c149b7dd46d",
+    "mod": "2026-12-25"
   },
   "frag:assaf-wild-colt-tobacco": {
-    "sig": "af3b5e6dd1cf1f503892e85c",
-    "mod": "2026-12-23"
+    "sig": "3eecc4321d02ca033f410f32",
+    "mod": "2026-12-25"
   },
   "frag:laverne-king-tobacco": {
-    "sig": "f586e9c6ef334685f3465623",
-    "mod": "2026-12-23"
+    "sig": "46738f554e8c42ddbdde836c",
+    "mod": "2026-12-25"
   },
   "frag:laverne-la-dor-bakhur": {
-    "sig": "226ee6c5ab354dac7105dd44",
-    "mod": "2026-12-23"
+    "sig": "4fbdf8f851d47cd352a5610e",
+    "mod": "2026-12-25"
   },
   "frag:swiss-arabian-opulence-of-dubai": {
-    "sig": "d9539abc930a6faeb98bb111",
-    "mod": "2026-12-23"
+    "sig": "8769ed70029712ed0d778176",
+    "mod": "2026-12-25"
   },
   "contact": {
     "sig": "5c7dc62d9bfe3fd3d9b1d55c",
     "mod": "2026-12-12"
   },
   "bottles": {
-    "sig": "f5d19c7c2d038946cc9ce968",
-    "mod": "2026-12-23"
+    "sig": "81e90d76e9016e3f1414b3c0",
+    "mod": "2026-12-25"
   },
   "brand:afnan": {
-    "sig": "b355377c36ca3ae5df6c2d5c",
-    "mod": "2026-12-23"
+    "sig": "860de2050628e58c7fa53109",
+    "mod": "2026-12-25"
   },
   "brand:ahmed-al-maghribi": {
     "sig": "6f2a103d3c6c2e4c5faaae24",
@@ -840,8 +840,8 @@
     "mod": "2026-12-22"
   },
   "brand:fragrance-world": {
-    "sig": "7f14d92c66be0a064f3bda36",
-    "mod": "2026-12-22"
+    "sig": "b14fa308d9c8e5514985cc7f",
+    "mod": "2026-12-25"
   },
   "brand:french-avenue": {
     "sig": "c5e9de68c7f3019d3e1b1728",
@@ -888,16 +888,16 @@
     "mod": "2026-12-22"
   },
   "brand:paris-corner": {
-    "sig": "63d5552977659444d7202800",
-    "mod": "2026-12-22"
+    "sig": "d438c01d17e7eb46c6eca31c",
+    "mod": "2026-12-25"
   },
   "brand:pendora-scents": {
     "sig": "e5f4ed7b1b8a4830aba1a311",
     "mod": "2026-12-22"
   },
   "brand:rasasi": {
-    "sig": "709c10d10aebd154aa0246b3",
-    "mod": "2026-12-22"
+    "sig": "69d2f414d18b736543c3aedf",
+    "mod": "2026-12-25"
   },
   "brand:rayhaan": {
     "sig": "f56a401229c1e4ea8b22ce29",
@@ -920,8 +920,8 @@
     "mod": "2026-12-22"
   },
   "brand:versace": {
-    "sig": "9406e5e1c1f2951bc1123e71",
-    "mod": "2026-12-22"
+    "sig": "a3883f7ddc1de170165f0602",
+    "mod": "2026-12-25"
   },
   "brand:ysl": {
     "sig": "8b077eb45eab116e973acb43",
@@ -932,296 +932,296 @@
     "mod": "2026-12-22"
   },
   "collection:decants-under-200": {
-    "sig": "9655ce55abb964684cf5fb29",
-    "mod": "2026-12-23"
+    "sig": "a156e80c2377df6a3453baac",
+    "mod": "2026-12-25"
   },
   "collection:3ml-decants": {
     "sig": "28df372c752a817e1c2c9ed3",
     "mod": "2026-12-15"
   },
   "collection:men": {
-    "sig": "3261f0d739d7a694798c7b90",
-    "mod": "2026-12-23"
+    "sig": "4caba0eb216ab7d1a9875943",
+    "mod": "2026-12-25"
   },
   "collection:unisex": {
-    "sig": "f3a930b61bff254edc4317cc",
-    "mod": "2026-12-23"
+    "sig": "c35a9ce7420b3d288c13aeec",
+    "mod": "2026-12-25"
   },
   "collection:women": {
-    "sig": "ce4b4bd660e7556e2c10b5af",
-    "mod": "2026-12-22"
+    "sig": "a33076e6f3447a2b97822f99",
+    "mod": "2026-12-25"
   },
   "collection:new-arrivals": {
-    "sig": "82fb351dbc6ec764eba0ecd7",
-    "mod": "2026-12-23"
+    "sig": "715d3cf3954da6637a63384f",
+    "mod": "2026-12-25"
   },
   "frag:assaf-wild-colt": {
-    "sig": "8faef21cfe6eb2bbac99b26e",
-    "mod": "2026-12-23"
+    "sig": "96c2ae1317a270ce2058bdd5",
+    "mod": "2026-12-25"
   },
   "frag:laverne-fearless": {
-    "sig": "6b4b75e3dec581e1a8da8568",
-    "mod": "2026-12-23"
+    "sig": "6ab679995346585ae0da389c",
+    "mod": "2026-12-25"
   },
   "frag:ibraq-golden-amber": {
-    "sig": "6a33736955b1955935f9c940",
-    "mod": "2026-12-23"
+    "sig": "22809f1bc5f38f6cedbcf6af",
+    "mod": "2026-12-25"
   },
   "frag:ibraq-dark-lavender": {
-    "sig": "7d57e512f739277566dafda8",
-    "mod": "2026-12-23"
+    "sig": "452048b1c32c1a9eb2c2ec02",
+    "mod": "2026-12-25"
   },
   "frag:riiffs-prive-noir": {
-    "sig": "de58b756a50eefa300e7e335",
-    "mod": "2026-12-23"
+    "sig": "9c4c5f7e9d6f899dc9ce8af3",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-vantage": {
-    "sig": "cabdd4ca875dd70beb49e942",
-    "mod": "2026-12-23"
+    "sig": "c992109b09833082e410e8f1",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-gold-digger": {
-    "sig": "ffd8bdecb4def238ad5393ae",
-    "mod": "2026-12-23"
+    "sig": "0c4f070a9a335ee056797584",
+    "mod": "2026-12-25"
   },
   "frag:armaf-club-de-nuit-elite": {
-    "sig": "fa33e5d31990db118adcc040",
-    "mod": "2026-12-23"
+    "sig": "5bf3c58341d5e564d6bbaadd",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-kohl-luminous": {
-    "sig": "3fcd8993425203f1355db9f5",
-    "mod": "2026-12-23"
+    "sig": "624382f031bbc711453e5f9b",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-rihla": {
-    "sig": "8a12385c218066f58f8ef314",
-    "mod": "2026-12-23"
+    "sig": "4a4d027d8fc47852b86cbdbc",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-nisma": {
-    "sig": "0d2fac471d5ae95093fb5a99",
-    "mod": "2026-12-23"
+    "sig": "404563241102d87d098e55d0",
+    "mod": "2026-12-25"
   },
   "frag:armaf-odyssey-homme": {
-    "sig": "8b6058b22d84799a9468edc8",
-    "mod": "2026-12-23"
+    "sig": "3094b1ab5ba804e09e36c331",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-musamam-black-intense": {
-    "sig": "d122a9e31a44ef1dcff557fd",
-    "mod": "2026-12-23"
+    "sig": "39d04ac9eb4eaf3798bb1c36",
+    "mod": "2026-12-25"
   },
   "frag:mykonos-conquer": {
-    "sig": "516939014397fb0a292404f9",
-    "mod": "2026-12-23"
+    "sig": "0bfcf7b17f8d9aba5e9a1a52",
+    "mod": "2026-12-25"
   },
   "frag:mykonos-sorrento": {
-    "sig": "4b3f7c32a170671464375417",
-    "mod": "2026-12-23"
+    "sig": "feb9a72037a1879850456288",
+    "mod": "2026-12-25"
   },
   "frag:nusuk-mahab": {
-    "sig": "cca53eceeee130ac85961220",
-    "mod": "2026-12-23"
+    "sig": "6717fd1b78089bf428d78e00",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-boa": {
-    "sig": "eac2a8bdb973630a2ff7fcb3",
-    "mod": "2026-12-23"
+    "sig": "b6854ebf937dd8762bfbdfac",
+    "mod": "2026-12-25"
   },
   "frag:riiffs-aswaar": {
-    "sig": "5741612521d82e264bf18730",
-    "mod": "2026-12-23"
+    "sig": "0d263b4df95e2117555012c2",
+    "mod": "2026-12-25"
   },
   "frag:anfar-london-midnight-frost-intense": {
-    "sig": "9de20b88a57e58e4d94211a7",
-    "mod": "2026-12-23"
+    "sig": "c1bbbe3dab42271c7db19c86",
+    "mod": "2026-12-25"
   },
   "brand:anfar-london": {
     "sig": "0d8f80740f93892f8fd082e1",
     "mod": "2026-12-22"
   },
   "frag:albait-aldimashqi-ombre-leather-16": {
-    "sig": "6ccfef702f463020f3607b1b",
-    "mod": "2026-12-23"
+    "sig": "6a120e00216f6e6c7e7ceaad",
+    "mod": "2026-12-25"
   },
   "frag:fragrance-world-flora-by-flora": {
-    "sig": "e191cd9d8cb76594221ac663",
-    "mod": "2026-12-23"
+    "sig": "575466ba0b493de16aa8834d",
+    "mod": "2026-12-25"
   },
   "frag:fragrance-world-aventos-blue-for-him": {
-    "sig": "48966bad47b64886cf13930b",
-    "mod": "2026-12-23"
+    "sig": "c86f28d2a8154dfb672d0473",
+    "mod": "2026-12-25"
   },
   "frag:fragrance-world-elysia-lychee-fizz": {
-    "sig": "cb90da3587be0361ed28a7c7",
-    "mod": "2026-12-23"
+    "sig": "95a58f225d00ce558948c026",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-bin-shaikh": {
-    "sig": "c54fcd5c9726f1369a5d46f1",
-    "mod": "2026-12-23"
+    "sig": "bc8e05920fd9c11d54759a52",
+    "mod": "2026-12-25"
   },
   "frag:swiss-arabian-musk-07": {
-    "sig": "b1e3a43ce4069f4af33cceb1",
-    "mod": "2026-12-23"
+    "sig": "15e675b9a21887276b9059c5",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-bombay-oud": {
-    "sig": "dcaeb1be8c7c3422b177546d",
-    "mod": "2026-12-23"
+    "sig": "09a45e6e297deb72f436e598",
+    "mod": "2026-12-25"
   },
   "frag:khadlaj-island-dreams": {
-    "sig": "a2fbb17e2f3a768e9cfc6144",
-    "mod": "2026-12-23"
+    "sig": "27ac432c68b5faffd841714d",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-azure-royal": {
-    "sig": "8c17094c665ca7cebe26b9c7",
-    "mod": "2026-12-23"
+    "sig": "37bbe4f53fe13d04b72ca2ef",
+    "mod": "2026-12-25"
   },
   "frag:afnan-rare-carbon": {
-    "sig": "88f8fc4e632ec29904b28d91",
-    "mod": "2026-12-23"
+    "sig": "0453eaa24bd4bd3b7fce5e81",
+    "mod": "2026-12-25"
   },
   "frag:dolce-gabbana-the-one-pour-homme-parfum": {
-    "sig": "33544676245492ab49f72cac",
-    "mod": "2026-12-23"
+    "sig": "c3927a90199525c791839f8f",
+    "mod": "2026-12-25"
   },
   "frag:afnan-stardust": {
-    "sig": "7d2d6ff79194b95927958a3c",
-    "mod": "2026-12-23"
+    "sig": "3d2718eddcb7df3d18f7c811",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-revolt-uncaged": {
-    "sig": "3a05a985dcd4dd37237c9e3a",
-    "mod": "2026-12-23"
+    "sig": "d309f40c04cc83392a3215e3",
+    "mod": "2026-12-25"
   },
   "frag:dumont-nitro-red-intensely": {
-    "sig": "0de3c559eb04724b2760985d",
-    "mod": "2026-12-23"
+    "sig": "cc1e646ae81cb4ede8abfcb5",
+    "mod": "2026-12-25"
   },
   "frag:french-avenue-miraj-absolu": {
-    "sig": "2a75b2ef506c9da0ab734451",
-    "mod": "2026-12-23"
+    "sig": "85b2d84c633748360ba36552",
+    "mod": "2026-12-25"
   },
   "frag:khadlaj-island-sun": {
-    "sig": "a9b4526d3bd8b27e100bb353",
-    "mod": "2026-12-23"
+    "sig": "1e7bfca338c5e8dc01908c37",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-asad-bourbon": {
-    "sig": "1bcfcc099ddd3c62fc21630f",
-    "mod": "2026-12-23"
+    "sig": "c9ea632bda194e350d967182",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-nautilus": {
-    "sig": "3f7a4f7e11ac7155e9673060",
-    "mod": "2026-12-23"
+    "sig": "134e0f009ff0d45eafbaf270",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-lava-gold": {
-    "sig": "2065b4f44650d7ade32e5847",
-    "mod": "2026-12-23"
+    "sig": "1b14d966a8efc4993301c319",
+    "mod": "2026-12-25"
   },
   "brand:dolce-and-gabbana": {
     "sig": "ef65bf73c0c758175da8a3ff",
     "mod": "2026-12-22"
   },
   "frag:al-majed-ice": {
-    "sig": "3234c103301792cfc50f0102",
-    "mod": "2026-12-23"
+    "sig": "bcdc72ec282e830dc47f3b52",
+    "mod": "2026-12-25"
   },
   "frag:assaf-frankel-aventus": {
-    "sig": "eb8810859c62c982dda1cc2c",
-    "mod": "2026-12-23"
+    "sig": "b3b188968c82a41101957996",
+    "mod": "2026-12-25"
   },
   "frag:assaf-frankel-imagination": {
-    "sig": "9ed6a7cc868597817d465644",
-    "mod": "2026-12-23"
+    "sig": "feace0084dbe057242ed5d63",
+    "mod": "2026-12-25"
   },
   "frag:ibraq-dominican-tobacco": {
-    "sig": "1ad293e1bd89e4394b4086b1",
-    "mod": "2026-12-23"
+    "sig": "966ed2f1e246413de7b7d6ce",
+    "mod": "2026-12-25"
   },
   "frag:ibraq-french-tobacco": {
-    "sig": "6e123cdaf3201660dda64850",
-    "mod": "2026-12-23"
+    "sig": "2a25c5993ffad1d46056e539",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-tiger": {
-    "sig": "21babaf52608d080b0c1158b",
-    "mod": "2026-12-23"
+    "sig": "efdbf3f399f4e8dcb0bbf63a",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-musk-roses": {
-    "sig": "37a1d3134398082e19961a97",
-    "mod": "2026-12-23"
+    "sig": "8611c6d69d156780fe046a21",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-aqua-oud": {
-    "sig": "71b53cc6caea1fb5afd2c42a",
-    "mod": "2026-12-23"
+    "sig": "0003977df08ba4a5d3eb38f2",
+    "mod": "2026-12-25"
   },
   "frag:khadlaj-island-vanilla-dunes": {
-    "sig": "1dfb2854b93d6b97947378d0",
-    "mod": "2026-12-23"
+    "sig": "12f6287601c855b096dfbe2d",
+    "mod": "2026-12-25"
   },
   "frag:khadlaj-panache-angel-dust": {
-    "sig": "aa582fd1064b728f870d6347",
-    "mod": "2026-12-23"
+    "sig": "0c940bbbb1f7bf9d982a0d00",
+    "mod": "2026-12-25"
   },
   "frag:scentedelic-equilibrium-loop": {
-    "sig": "d24af596e9541bb609d1217d",
-    "mod": "2026-12-23"
+    "sig": "a164cdf389247783a653f2be",
+    "mod": "2026-12-25"
   },
   "frag:scentedelic-pentagram-3-0": {
-    "sig": "b33b1135148556cbdd39f943",
-    "mod": "2026-12-23"
+    "sig": "5e20369fb08bb2815dfdf0e4",
+    "mod": "2026-12-25"
   },
   "frag:scentedelic-solar-spectrum-6-0": {
-    "sig": "25f229c1891a792f442c6e80",
-    "mod": "2026-12-23"
+    "sig": "f3e0c200a547d8921cd0e4e8",
+    "mod": "2026-12-25"
   },
   "frag:scentedelic-inner-child": {
-    "sig": "a588a55fcb520a09bceb95e5",
-    "mod": "2026-12-23"
+    "sig": "530d5b1d5cf2658ae6971329",
+    "mod": "2026-12-25"
   },
   "frag:scentedelic-geranium-groove-paradime": {
-    "sig": "e15d831b543c8ca5dd2bff0a",
-    "mod": "2026-12-23"
+    "sig": "5e74968e720a435d60ede284",
+    "mod": "2026-12-25"
   },
   "frag:scentedelic-super-saiyan-blue-perfected": {
-    "sig": "a2c045c74c41da36eedef20e",
-    "mod": "2026-12-23"
+    "sig": "136b730e797be2dc6a23e68d",
+    "mod": "2026-12-25"
   },
   "frag:scentedelic-enlightened-mist-limited-edition": {
-    "sig": "8e689f5f952f7e71557a392a",
-    "mod": "2026-12-23"
+    "sig": "760da479d308094fb7c2149d",
+    "mod": "2026-12-25"
   },
   "brand:scentedelic": {
     "sig": "217886bc106b3efa30d91536",
     "mod": "2026-12-22"
   },
   "frag:bvlgari-man-terrae-essence": {
-    "sig": "1c9500291149235790c9dd23",
-    "mod": "2026-12-23"
+    "sig": "1ece839ad2d18bba5b5cbc68",
+    "mod": "2026-12-25"
   },
   "frag:afnan-turathi-electric": {
-    "sig": "1d72a7042caa4c428e0f4946",
-    "mod": "2026-12-23"
+    "sig": "bb100859aaf621cdb2698ef7",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-mahd-al-dhahab-extrait": {
-    "sig": "ff75ca5dcefcd0aefe8ca995",
-    "mod": "2026-12-23"
+    "sig": "eac63e22433a8ad6026685d2",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-hypnotic-vanilla": {
-    "sig": "34174e673d0b1806e11acdd2",
-    "mod": "2026-12-23"
+    "sig": "c6c6f99c2097f6d7eb54f3b7",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-bois-blanc": {
-    "sig": "0966eca197a49bb185d6791c",
-    "mod": "2026-12-23"
+    "sig": "bca791b3aa29afa644fa2b46",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-mouda-high-end": {
-    "sig": "c50f0e3fc3f9a90160d6c082",
-    "mod": "2026-12-23"
+    "sig": "66f7e24e9292e6499de20191",
+    "mod": "2026-12-25"
   },
   "frag:arabiyat-prestige-mouda": {
-    "sig": "e71c109b9dd3b11b9516ebc5",
-    "mod": "2026-12-23"
+    "sig": "c98451f7bf2a353b776d9477",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-thunder": {
-    "sig": "34348095e10f98271b0bdd66",
-    "mod": "2026-12-23"
+    "sig": "efcd96940203c8f58dcf0a42",
+    "mod": "2026-12-25"
   },
   "frag:lalique-encre-noire": {
-    "sig": "47839885042c501380208367",
-    "mod": "2026-12-23"
+    "sig": "87ced0d007be77909ea8672f",
+    "mod": "2026-12-25"
   },
   "brand:lalique": {
     "sig": "d8e55fd8bd2d78c86d281f12",
@@ -1232,135 +1232,175 @@
     "mod": "2026-12-22"
   },
   "frag:ahmed-al-maghribi-oud-roses": {
-    "sig": "21e8cb3dcbd09eee09de41b5",
-    "mod": "2026-12-23"
+    "sig": "d49ebb5c1f572e4dc36ad4d2",
+    "mod": "2026-12-25"
   },
   "frag:ard-al-zaafaran-dirham-oud": {
-    "sig": "f5332787c064e454337a9ad4",
-    "mod": "2026-12-23"
+    "sig": "938080b0e377a97fb5ba14d9",
+    "mod": "2026-12-25"
   },
   "brand:ard-al-zaafaran": {
     "sig": "149c3deebd6e6ba37b98860e",
     "mod": "2026-12-22"
   },
   "frag:laverne-player": {
-    "sig": "e140e5031354ed25261bae9f",
-    "mod": "2026-12-23"
+    "sig": "e63348f7e5f35463357e57e6",
+    "mod": "2026-12-25"
   },
   "frag:laverne-champion": {
-    "sig": "189091ae7841fa9f883ceeca",
-    "mod": "2026-12-23"
+    "sig": "ca17f94e685d88ac1dda5e3a",
+    "mod": "2026-12-25"
   },
   "frag:carolina-herrera-212-men": {
-    "sig": "96820098581fead6eab5bbed",
-    "mod": "2026-12-23"
+    "sig": "1e6f4464c6583c9bc65242a7",
+    "mod": "2026-12-25"
   },
   "frag:versace-pour-homme-dylan-blue": {
-    "sig": "56b2a24b05f88bccfa922da0",
-    "mod": "2026-12-23"
+    "sig": "7c342c05d3d72a64b9f23ecf",
+    "mod": "2026-12-25"
   },
   "frag:fragrance-world-hartnell": {
-    "sig": "700e4491a52311d0c1eb8abc",
-    "mod": "2026-12-23"
+    "sig": "cbfa0b167d8e6e67dc46bbe7",
+    "mod": "2026-12-25"
   },
   "frag:fragrance-world-aqua-pura": {
-    "sig": "3507a46473936471592867ef",
-    "mod": "2026-12-23"
+    "sig": "9b45d1459818db4a151e464d",
+    "mod": "2026-12-25"
   },
   "frag:fragrance-world-star-men-nebula": {
-    "sig": "84c0d9c05005af79d5316e65",
-    "mod": "2026-12-23"
+    "sig": "aa33a4d49a627db28427d3cd",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-ramz-lattafa-silver": {
-    "sig": "4592687b069fa970934dcccd",
-    "mod": "2026-12-23"
+    "sig": "2f4322d58a7aa1ffc205edd2",
+    "mod": "2026-12-25"
   },
   "frag:pendora-scents-allusion-eau-de-sport-extreme": {
-    "sig": "8a59486b9bf62e22b988701a",
-    "mod": "2026-12-23"
+    "sig": "8080ea76284c9616efc6f766",
+    "mod": "2026-12-25"
   },
   "brand:carolina-herrera": {
     "sig": "8f2ca0e510cd534979a5af06",
     "mod": "2026-12-22"
   },
   "frag:riiffs-zenith": {
-    "sig": "cdaef78af3598aca053b1ab3",
-    "mod": "2026-12-23"
+    "sig": "68e6f9426c575e064d8856bd",
+    "mod": "2026-12-25"
   },
   "frag:lattafa-atlas": {
-    "sig": "5036c9fd53d091cb2964d4f6",
-    "mod": "2026-12-23"
+    "sig": "8a803642483205b609788e70",
+    "mod": "2026-12-25"
   },
   "frag:zimaya-inekas-luna": {
-    "sig": "7e84c7f17e3acbd38d0d05f4",
-    "mod": "2026-12-23"
+    "sig": "92286ea77a6a418d6a4b8317",
+    "mod": "2026-12-25"
   },
   "frag:laverne-tyrant": {
-    "sig": "3cb4377929bb583c7ab701eb",
-    "mod": "2026-12-23"
+    "sig": "620028b4c3692b19868f77c0",
+    "mod": "2026-12-25"
   },
   "frag:armaf-club-de-nuit-sillage": {
-    "sig": "623204ceadf369fb3195fc3b",
-    "mod": "2026-12-23"
+    "sig": "767ed03a121aae8fbe27f103",
+    "mod": "2026-12-25"
   },
   "frag:armaf-club-de-nuit-milestone": {
-    "sig": "6c55050793e72ee3f7c74c8c",
-    "mod": "2026-12-23"
+    "sig": "213770fddcb082a8d12b02b6",
+    "mod": "2026-12-25"
   },
   "frag:ibraq-raspberry-musk": {
-    "sig": "d995954965092083a627ecad",
-    "mod": "2026-12-23"
+    "sig": "d6db869fe9a3fccc4c657a95",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-tropical": {
-    "sig": "4f07c48216fc2754f6d8140b",
-    "mod": "2026-12-23"
+    "sig": "bb3d2d800d2860bb2c014a96",
+    "mod": "2026-12-25"
   },
   "frag:rasasi-hawas-elixir": {
-    "sig": "2ce017df8c9c5bcf3aa212ca",
-    "mod": "2026-12-23"
+    "sig": "7700d56c62621a3c8e6dcf83",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-nava-sol": {
-    "sig": "c6dd55a49458f67fd60188cc",
-    "mod": "2026-12-23"
+    "sig": "5f62da85574eb63d6b9af539",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-cedrus-blanc": {
-    "sig": "23b59abe1ec68f12937157a2",
-    "mod": "2026-12-23"
+    "sig": "0434552c6e2165bf978dd42d",
+    "mod": "2026-12-25"
   },
   "collection:4ml-decants": {
-    "sig": "5d0bc67b167f5a2fa5e2b5f8",
-    "mod": "2026-12-23"
+    "sig": "110cd9e9d1de6e1dfba7b9d1",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-ahl": {
-    "sig": "145373ec536358314d4a90af",
-    "mod": "2026-12-23"
+    "sig": "7dd4dba16d2932074b99771c",
+    "mod": "2026-12-25"
   },
   "frag:albait-aldimashqi-most-wanted": {
-    "sig": "5d0aa090369d112b5fd8f4f5",
-    "mod": "2026-12-23"
+    "sig": "deb6339a0539cb2da2d64880",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-d-or-the-oud": {
-    "sig": "62758df0702b58e7dfd9dd96",
-    "mod": "2026-12-23"
+    "sig": "a5d4b67ecf84c81d37973954",
+    "mod": "2026-12-25"
   },
   "frag:ahmed-al-maghribi-oud-and-roses-auric": {
-    "sig": "bf142622ccd712a094ebcb93",
-    "mod": "2026-12-23"
+    "sig": "3fee8db63a46a7d36fa4d197",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-palawan": {
-    "sig": "ec21c9681cd83b07ccf89320",
-    "mod": "2026-12-23"
+    "sig": "4475203e11711406945db9c3",
+    "mod": "2026-12-25"
   },
   "frag:rayhaan-amazonica": {
-    "sig": "ec316f41ff0b1bb2e1624c2b",
-    "mod": "2026-12-23"
+    "sig": "6640bda911f3e94cace4e294",
+    "mod": "2026-12-25"
   },
   "frag:afnan-supremacy-in-heaven": {
-    "sig": "16f31bf10032fcd689b605fc",
-    "mod": "2026-12-23"
+    "sig": "82f2fcdb9abf19e2841d6e33",
+    "mod": "2026-12-25"
   },
   "frag:afnan-supremacy-pour-homme": {
-    "sig": "f1b6d8d19684742a091c3964",
-    "mod": "2026-12-23"
+    "sig": "29e3ba75136984069c2d12e7",
+    "mod": "2026-12-25"
+  },
+  "frag:afnan-kiaana-crush": {
+    "sig": "6912ebf536a919584572e786",
+    "mod": "2026-12-25"
+  },
+  "frag:paris-corner-rifaaqat-ume": {
+    "sig": "aa09f8b95bc741ddbef3d717",
+    "mod": "2026-12-25"
+  },
+  "frag:versace-man-eau-fraiche-edt": {
+    "sig": "02e9658797a179d28db10010",
+    "mod": "2026-12-25"
+  },
+  "frag:chanel-bleu-de-chanel-eau-de-parfum": {
+    "sig": "33c2c48dc5c02ffec10d9a9b",
+    "mod": "2026-12-25"
+  },
+  "frag:fragrance-world-midori": {
+    "sig": "0606c0ad9272aed9e83a7f6f",
+    "mod": "2026-12-25"
+  },
+  "frag:fragrance-world-barakkat-rouge-540": {
+    "sig": "f461c6df2eafa66473731afd",
+    "mod": "2026-12-25"
+  },
+  "frag:fragrance-world-suits": {
+    "sig": "809b0d546a59528ba5b8434d",
+    "mod": "2026-12-25"
+  },
+  "frag:rasasi-hawas-blanche": {
+    "sig": "7f78c26063a60702619598ce",
+    "mod": "2026-12-25"
+  },
+  "frag:rasasi-hawas-crystelle": {
+    "sig": "0613856fcc96dcefd289a94b",
+    "mod": "2026-12-25"
+  },
+  "brand:chanel": {
+    "sig": "417bef49601876cccfacc677",
+    "mod": "2026-12-25"
   }
 }
