@@ -620,6 +620,15 @@ try{(function(){
   }
   function wireRail(track){
     if(!track||!track.children.length)return;
+    // Task 5: gold '01/12 →' counter that follows the scroll-snap position
+    var cnt=document.querySelector('[data-rail-count="'+track.id+'"]');
+    function syncCount(){
+      if(!cnt)return;
+      var n=track.children.length, w=track.clientWidth||1, i=Math.round(track.scrollLeft/w)+1;
+      if(i<1)i=1; if(i>n)i=n;
+      cnt.textContent=(i<10?'0':'')+i+'/'+(n<10?'0':'')+n+' \u2192';
+    }
+    if(cnt){track.addEventListener('scroll',syncCount,{passive:true});syncCount();}
     track.addEventListener('click',function(e){
       var f=e.target.closest('.feat-card,.best-card');if(!f)return;
       var pid=f.getAttribute('data-pid');
