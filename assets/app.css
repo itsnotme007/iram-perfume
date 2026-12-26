@@ -1123,12 +1123,16 @@ body.pc-lock{overflow:hidden}
 .cart-drawer-footer{border-top:1px solid rgba(255,255,255,.08);background:transparent}
 .cart-total-row{color:var(--ds-text)}
 .cart-grand-total{color:var(--ds-gold);border-top-color:rgba(255,255,255,.10)}
-.cart-action-btn{border-radius:12px;min-height:44px;font-weight:800;letter-spacing:.02em}
+.cart-action-btn{border-radius:14px;min-height:46px;font:800 13px var(--font-ui);letter-spacing:.02em}
+.cart-action-btn:disabled{opacity:1;background:transparent;border:1px solid rgba(221,178,83,.32);color:var(--ds-muted);filter:none}
+.cart-action-btn:not(:disabled){background:var(--ds-gold);color:#14100A}
+.cart-whatsapp-btn:not(:disabled){background:#25D366;color:#0B1F12}
 .cart-copy-btn{background:var(--ds-gold);color:#14100A}
 .cart-copy-btn:hover{background:var(--ds-gold);filter:brightness(1.07)}
 .cart-whatsapp-btn{background:#25D366;color:#0B1F12}
 .cart-whatsapp-btn:hover{background:#22c05e}
-.cart-clear-btn{border-color:rgba(233,69,96,.5);color:#ffb4ad;border-radius:10px}
+.cart-clear-btn,[data-theme="dark"] .cart-clear-btn{border:1px solid rgba(255,255,255,.12);color:var(--ds-muted);border-radius:10px;background:transparent}
+[data-theme="dark"] .cart-clear-btn:hover,.cart-clear-btn:hover{background:rgba(255,255,255,.08);color:var(--ds-text)}
 .cart-clear-btn:hover{background:#e8706a;color:#14100A}
 .cart-stat-val{color:var(--ds-text)}
 .cart-stat-label{color:var(--ds-muted)}
@@ -1147,3 +1151,9 @@ body.pc-lock{overflow:hidden}
 .ship-partner:has(input:checked) .ship-partner-name{color:var(--ds-gold)}
 .vial-promo{border-color:rgba(221,178,83,.25);background:rgba(221,178,83,.06);border-radius:12px}
 .cart-minimum-notice{border-color:rgba(221,178,83,.35);border-radius:12px;background:rgba(221,178,83,.06);color:var(--ds-text)}
+
+/* sub-page search box (links to the home search) */
+.subpage-searchbox{display:block;text-decoration:none}
+.search-bar-link{display:flex;align-items:center;cursor:pointer}
+.search-bar-link:hover{border-color:var(--ds-gold)}
+[data-theme="dark"] .search-bar-link{background:var(--bg-surface)}

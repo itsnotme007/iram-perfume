@@ -48,10 +48,11 @@
 }
 @media (min-width:1441px){.filter-panel-host{left:calc((100vw - 1500px)/2 + 32px)}}
 @media (max-width:768px){
-  .frag-card .pc-size-pills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;order:6;width:calc(100% - 24px);margin:9px 12px 0}.frag-card .pc-size-pill{display:flex;align-items:center;justify-content:center;min-height:31px;padding:3px 2px;border-radius:7px;font-size:9.5px;line-height:1}.frag-card .pc-price-line{order:7}.frag-card .pc-add{order:8}.frag-card .pc-size-pills .pc-size-pill-retail{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:4px;border-style:solid;border-color:rgba(221,178,83,.35);color:var(--ds-gold);background:rgba(221,178,83,.06);min-height:30px;font-size:8.5px;white-space:nowrap;overflow:hidden;padding:0 4px}
+  .frag-card .pc-size-pills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;order:4;width:calc(100% - 24px);margin:9px 12px 0}.frag-card .pc-size-pill{display:flex;align-items:center;justify-content:center;min-height:31px;padding:3px 2px;border-radius:7px;font-size:9.5px;line-height:1}.frag-card .pc-price-line{order:5}.frag-card .pc-add{order:9;margin-bottom:12px}.frag-card .pc-size-pills .pc-size-pill-retail{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:4px;border-style:solid;border-color:rgba(221,178,83,.35);color:var(--ds-gold);background:rgba(221,178,83,.06);min-height:30px;font-size:8.5px;white-space:nowrap;overflow:hidden;padding:0 4px}
   .frag-card .pc-size-pills .pc-size-pill-retail[aria-pressed=true]{border-color:var(--ds-gold);background:var(--ds-gold);color:#14100A}
   .frag-card .pc-size-pills .pc-size-pill-retail .pc-mrp{color:var(--ds-muted);font-size:8px;margin-left:0}
   .frag-card .pc-size-pills .pc-size-pill-retail .pc-off{font-size:7px;padding:1px 4px;margin-left:0}
+  .frag-card .pc-size-pills .pc-size-pill-retail .pc-tag-new{display:inline-block;font-style:normal;font-size:7px;font-weight:900;letter-spacing:.06em;padding:1px 4px;border-radius:4px;background:var(--ds-gold);color:#14100A;margin-left:2px}
   .frag-card .pc-size-pills .pc-size-pill-retail[aria-pressed=true] .pc-mrp{color:#3a2f10}.frag-card .pc-size-pill[aria-pressed=true]{border-color:var(--ds-gold);background:var(--ds-gold);color:#14100A;font-weight:800}.frag-card .pc-size-pill:disabled{opacity:.42}
 }
 

@@ -1323,18 +1323,18 @@ try{(function(){
   // 4ml is a real bottle size in the shop (not the old 3ml option), so the
   // registry needs it in its size list or cart items are dropped as unavailable.
   var defs=[
-    ['Plastic Atomizer Bottle',{0:15,1:15,2:15}],
-    ['Metal Black Atomizer Bottle',{0:25,1:25,2:25,3:28}],
-    ['Metal Gold Atomizer Bottle',{0:25,1:25,2:25,3:28}],
-    ['Round Gold Bottle',{4:30}],
-    ['Round Black Bottle',{4:30}],
-    ['Square Gold Bottle',{5:35}],
-    ['Square Black Bottle',{5:35}],
-    ['Oval Gold Bottle',{5:35}],
-    ['Oval Black Bottle',{5:35}],
+    ['Plastic Atomizer Bottle',{0:35,1:35,2:35}],
+    ['Metal Black Atomizer Bottle',{0:45,1:45,2:45,3:48}],
+    ['Metal Gold Atomizer Bottle',{0:45,1:45,2:45,3:48}],
+    ['Round Gold Bottle',{4:50}],
+    ['Round Black Bottle',{4:50}],
+    ['Square Gold Bottle',{5:55}],
+    ['Square Black Bottle',{5:55}],
+    ['Oval Gold Bottle',{5:55}],
+    ['Oval Black Bottle',{5:55}],
     ['Crimp Tool',{0:150,1:150,2:150,3:150,4:150,5:150}],
-    ['Plastic Atomizer Bottle 4ml',{6:15}],
-    ['Metal Black Atomizer Bottle 4ml',{6:25}]
+    ['Plastic Atomizer Bottle 4ml',{6:35}],
+    ['Metal Black Atomizer Bottle 4ml',{6:45}]
   ];
   for(var i=0;i<defs.length;i++){
     var name=defs[i][0],slots=defs[i][1];
@@ -2444,8 +2444,8 @@ try{(function(){
       var rb=document.createElement('button');rb.type='button';rb.className='pc-size-pill pc-size-pill-retail';
       var rlbl=String(d.retailLabel||'').trim();
       if(!rlbl||/^retail$/i.test(rlbl))rlbl='Full bottle';
-      rb.textContent=rlbl+(d.retailSize?' '+d.retailSize:'');
-      if(d.mrp&&d.mrp>d.retailPrice){var mr=document.createElement('s');mr.className='pc-mrp';mr.textContent='\u20B9'+Number(d.mrp).toLocaleString('en-IN');rb.appendChild(mr);var off=document.createElement('em');off.className='pc-off';off.textContent=Math.round((1-d.retailPrice/d.mrp)*100)+'% off';rb.appendChild(off);}
+      rb.textContent=rlbl+(d.retailSize?' \u00b7 '+d.retailSize:'');
+      var ntag=document.createElement('em');ntag.className='pc-tag-new';ntag.textContent='NEW';rb.appendChild(ntag);
       rb.setAttribute('aria-pressed','false');rb.setAttribute('data-i','r');wrap.appendChild(rb);
     }
     select(chosen);

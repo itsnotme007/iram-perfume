@@ -434,8 +434,8 @@ function pageShell({ title, desc, body, schema, canonical, og }, lang = 'en-IN')
     + '<link rel="stylesheet" href="../assets/page.css?v=' + PAGE_CSS_VER + '">\n'
     + '<script>(function(){var root=document.documentElement,s=null;try{s=localStorage.getItem(\'theme\')}catch(e){}if(s===\'dark\'||(!s&&window.matchMedia&&window.matchMedia(\'(prefers-color-scheme:dark)\').matches))root.setAttribute(\'data-theme\',\'dark\');})();</script>\n'
     + '</head>\n<body>\n'
-    + '<header class="desktop-store-header" aria-label="IRAM Perfume navigation"><a class="desktop-brand" href="../index.html"><img src="../logo-banner.png" alt="" width="42" height="42">IRAM PERFUME</a><nav class="desktop-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../index.html#catalogue">Shop</a><a href="../index.html#filterBar">Brands</a><a href="../index.html#bestsellers">Bestsellers</a><a href="../bottles.html">Bottles</a><a href="../vials.html">Vials</a><a href="../contact.html">Contact</a></nav><div class="desktop-actions"><a class="desktop-cart subpage-cart" href="../index.html?cart=open" aria-label="Open cart"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.44C5.09 14.32 5 14.65 5 15c0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03L20.88 5.5c.08-.14.12-.31.12-.5 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2z"/></svg><span class="desktop-cart-count" data-cart-count aria-label="0 items in cart">0</span></a><button type="button" class="desktop-theme" data-theme-toggle aria-label="Toggle dark mode"><span class="theme-ico theme-ico-moon">&#9789;</span><span class="theme-ico theme-ico-sun">&#9788;</span></button></div></header>\n'
-    + '<header class="mobile-store-header subpage-mobile-header" aria-label="IRAM Perfume">' + menuButtonMarkup() + '<a href="../index.html" class="mobile-store-brand">IRAM PERFUME</a><a class="subpage-search" href="../index.html?search=open" aria-label="Search fragrances">&#128269;</a><button type="button" class="mobile-theme" data-theme-toggle aria-label="Toggle dark mode"><span class="theme-ico theme-ico-moon">&#9789;</span><span class="theme-ico theme-ico-sun">&#9788;</span></button><a href="../index.html?cart=open" class="mobile-cart-head" aria-label="Open cart"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.44C5.09 14.32 5 14.65 5 15c0-.35.09-.68.25-.97l.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03L20.88 5.5c.08-.14.12-.31.12-.5 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2z"/></svg><span class="mobile-cart-head-count" data-cart-count aria-label="0 items in cart">0</span></a></header>\n' + mobileMenuMarkup('../') + '<script defer src="../assets/site-menu.js"></script>\n<div class="wrap">\n'
+    + '<header class="desktop-store-header" aria-label="IRAM Perfume navigation"><a class="desktop-brand" href="../index.html"><img src="../logo-banner.png" alt="" width="42" height="42">IRAM PERFUME</a><nav class="desktop-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../index.html#catalogue">Shop</a><a href="../index.html#filterBar">Brands</a><a href="../index.html#bestsellers">Bestsellers</a><a href="../bottles.html">Bottles</a><a href="../vials.html">Vials</a><a href="../contact.html">Contact</a></nav><div class="desktop-actions"><a class="search-wrap subpage-searchbox" href="../index.html?search=open" aria-label="Search fragrances"><span class="search-bar search-bar-link">Search fragrances</span><span class="search-shortcut">Ctrl+K</span></a><a class="desktop-cart subpage-cart" href="../index.html?cart=open" aria-label="Open cart"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.44C5.09 14.32 5 14.65 5 15c0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03L20.88 5.5c.08-.14.12-.31.12-.5 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2z"/></svg><span class="desktop-cart-count" data-cart-count aria-label="0 items in cart">0</span></a><button type="button" class="desktop-theme" data-theme-toggle aria-label="Toggle dark mode"><span class="theme-ico theme-ico-moon">&#9789;</span><span class="theme-ico theme-ico-sun">&#9788;</span></button></div></header>\n'
+    + '<header class="mobile-store-header subpage-mobile-header" aria-label="IRAM Perfume">' + menuButtonMarkup() + '<a href="../index.html" class="mobile-store-brand">IRAM PERFUME</a><a class="subpage-search" href="../index.html?search=open" aria-label="Search fragrances"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></a><button type="button" class="mobile-theme" data-theme-toggle aria-label="Toggle dark mode"><span class="theme-ico theme-ico-moon">&#9789;</span><span class="theme-ico theme-ico-sun">&#9788;</span></button><a href="../index.html?cart=open" class="mobile-cart-head" aria-label="Open cart"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.44C5.09 14.32 5 14.65 5 15c0-.35.09-.68.25-.97l.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03L20.88 5.5c.08-.14.12-.31.12-.5 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2z"/></svg><span class="mobile-cart-head-count" data-cart-count aria-label="0 items in cart">0</span></a></header>\n' + mobileMenuMarkup('../') + '<script defer src="../assets/site-menu.js"></script>\n<div class="wrap">\n'
     + body
     + '<footer class="site-footer"><div><h2>IRAM Perfume</h2><p>Authentic designer and Middle Eastern decants, filled with care in India.</p><p>Free shipping on orders over \u20b9999 (min 2 decants).</p></div><div><h2>Shop</h2><a href="../index.html#catalogue">All fragrances</a><a href="../bottles.html">Bottle options</a><a href="../vials.html">Sample vials</a></div><div><h2>Contact</h2><a href="../contact.html">Contact &amp; FAQs</a><a href="tel:' + PHONE_TEL + '">' + PHONE_DISPLAY + '</a><a href="mailto:' + EMAIL + '">' + EMAIL + '</a></div><div><h2>Follow</h2><a href="' + IG + '" target="_blank" rel="noopener">Instagram</a><a href="' + WA + '" target="_blank" rel="noopener">WhatsApp community</a><p>Secure packing \u00b7 India-wide delivery</p></div></footer>' +
     + '</div>\n<script>(function(){var root=document.documentElement;document.querySelectorAll(\'[data-theme-toggle]\').forEach(function(t){t.addEventListener(\'click\',function(){var dark=root.getAttribute(\'data-theme\')===\'dark\';if(dark){root.removeAttribute(\'data-theme\');try{localStorage.setItem(\'theme\',\'light\')}catch(e){}}else{root.setAttribute(\'data-theme\',\'dark\');try{localStorage.setItem(\'theme\',\'dark\')}catch(e){}}})});document.querySelectorAll(\'[data-frag-add],[data-retail-add]\').forEach(function(b){b.addEventListener(\'click\',function(){var pid=b.getAttribute(\'data-pid\'),brand=b.getAttribute(\'data-brand\'),frag=b.getAttribute(\'data-name\'),size=b.getAttribute(\'data-size\'),price=Number(b.getAttribute(\'data-price\')),key=pid+\'|\'+size,cart=[];try{cart=JSON.parse(localStorage.getItem(\'iram_cart\')||\'[]\')}catch(e){}var item=cart.find(function(x){return x.key===key});if(item)item.qty=(Number(item.qty)||1)+1;else cart.push({key:key,brand:brand,frag:frag,size:size,price:price,qty:1,pid:pid});try{localStorage.setItem(\'iram_cart\',JSON.stringify(cart));if(window.__syncSubpageCartCount)window.__syncSubpageCartCount();b.textContent=\'Added ✓\';b.classList.add(\'frag-page-added\')}catch(e){b.textContent=\'Cart unavailable\'}})})})();</script>\n</body>\n</html>\n';
@@ -883,10 +883,10 @@ const BOTTLE_SHOP_HTML = `<div class="bottle-shop">
     <div class="bottle-body">
       <div class="bottle-name">4ml</div>
       <div class="bottle-opts" role="group" aria-label="Atomizer type">
-        <button type="button" class="bottle-opt" data-frag="Plastic Atomizer Bottle" data-price="15" aria-pressed="true">Plastic &middot; &#8377;15</button>
-        <button type="button" class="bottle-opt" data-frag="Metal Black Atomizer Bottle" data-price="25" aria-pressed="false">Metal Black &middot; &#8377;25</button>
+        <button type="button" class="bottle-opt" data-frag="Plastic Atomizer Bottle" data-price="35" aria-pressed="true">Plastic &middot; &#8377;35</button>
+        <button type="button" class="bottle-opt" data-frag="Metal Black Atomizer Bottle" data-price="45" aria-pressed="false">Metal Black &middot; &#8377;45</button>
       </div>
-      <div class="bottle-price"><span data-price-out>&#8377;15</span></div>
+      <div class="bottle-price"><span data-price-out>&#8377;55</span></div>
       <button type="button" class="bottle-add">&#128722; Add to Cart</button>
     </div>
   </div>
@@ -899,11 +899,11 @@ const BOTTLE_SHOP_HTML = `<div class="bottle-shop">
         <button type="button" class="bottle-opt" data-size="7.5ml" aria-pressed="false">7.5ml</button>
       </div>
       <div class="bottle-opts" role="group" aria-label="Atomizer type">
-        <button type="button" class="bottle-opt" data-frag="Plastic Atomizer Bottle" data-price="15" aria-pressed="true">Plastic &middot; &#8377;15</button>
-        <button type="button" class="bottle-opt" data-frag="Metal Black Atomizer Bottle" data-price="25" aria-pressed="false">Metal Black &middot; &#8377;25</button>
-        <button type="button" class="bottle-opt" data-frag="Metal Gold Atomizer Bottle" data-price="25" aria-pressed="false">Metal Gold &middot; &#8377;25</button>
+        <button type="button" class="bottle-opt" data-frag="Plastic Atomizer Bottle" data-price="35" aria-pressed="true">Plastic &middot; &#8377;35</button>
+        <button type="button" class="bottle-opt" data-frag="Metal Black Atomizer Bottle" data-price="45" aria-pressed="false">Metal Black &middot; &#8377;45</button>
+        <button type="button" class="bottle-opt" data-frag="Metal Gold Atomizer Bottle" data-price="45" aria-pressed="false">Metal Gold &middot; &#8377;45</button>
       </div>
-      <div class="bottle-price"><span data-price-out>&#8377;15</span></div>
+      <div class="bottle-price"><span data-price-out>&#8377;55</span></div>
       <button type="button" class="bottle-add">&#128722; Add to Cart</button>
     </div>
   </div>
@@ -912,10 +912,10 @@ const BOTTLE_SHOP_HTML = `<div class="bottle-shop">
     <div class="bottle-body">
       <div class="bottle-name">10ml</div>
       <div class="bottle-opts" role="group" aria-label="Atomizer colour">
-        <button type="button" class="bottle-opt" data-frag="Metal Black Atomizer Bottle" data-price="28" aria-pressed="true">Metal Black &middot; &#8377;28</button>
-        <button type="button" class="bottle-opt" data-frag="Metal Gold Atomizer Bottle" data-price="28" aria-pressed="false">Metal Gold &middot; &#8377;28</button>
+        <button type="button" class="bottle-opt" data-frag="Metal Black Atomizer Bottle" data-price="48" aria-pressed="true">Metal Black &middot; &#8377;48</button>
+        <button type="button" class="bottle-opt" data-frag="Metal Gold Atomizer Bottle" data-price="48" aria-pressed="false">Metal Gold &middot; &#8377;48</button>
       </div>
-      <div class="bottle-price"><span data-price-out>&#8377;28</span></div>
+      <div class="bottle-price"><span data-price-out>&#8377;48</span></div>
       <button type="button" class="bottle-add">&#128722; Add to Cart</button>
     </div>
   </div>
@@ -925,10 +925,10 @@ const BOTTLE_SHOP_HTML = `<div class="bottle-shop">
       <div class="bottle-name">20ml</div>
       <div class="bottle-note">Pressurised atomiser</div>
       <div class="bottle-opts" role="group" aria-label="Bottle colour">
-        <button type="button" class="bottle-opt" data-frag="Round Gold Bottle" data-price="30" aria-pressed="true">Gold &middot; &#8377;30</button>
-        <button type="button" class="bottle-opt" data-frag="Round Black Bottle" data-price="30" aria-pressed="false">Black &middot; &#8377;30</button>
+        <button type="button" class="bottle-opt" data-frag="Round Gold Bottle" data-price="50" aria-pressed="true">Gold &middot; &#8377;50</button>
+        <button type="button" class="bottle-opt" data-frag="Round Black Bottle" data-price="50" aria-pressed="false">Black &middot; &#8377;50</button>
       </div>
-      <div class="bottle-price"><span data-price-out>&#8377;30</span></div>
+      <div class="bottle-price"><span data-price-out>&#8377;50</span></div>
       <button type="button" class="bottle-add">&#128722; Add to Cart</button>
     </div>
   </div>
@@ -938,12 +938,12 @@ const BOTTLE_SHOP_HTML = `<div class="bottle-shop">
       <div class="bottle-name">30ml</div>
       <div class="bottle-note">Pressurised atomiser</div>
       <div class="bottle-opts" role="group" aria-label="Bottle style">
-        <button type="button" class="bottle-opt" data-frag="Square Gold Bottle" data-price="35" aria-pressed="true">Square Gold &middot; &#8377;35</button>
-        <button type="button" class="bottle-opt" data-frag="Square Black Bottle" data-price="35" aria-pressed="false">Square Black &middot; &#8377;35</button>
-        <button type="button" class="bottle-opt" data-frag="Oval Gold Bottle" data-price="35" aria-pressed="false">Oval Gold &middot; &#8377;35</button>
-        <button type="button" class="bottle-opt" data-frag="Oval Black Bottle" data-price="35" aria-pressed="false">Oval Black &middot; &#8377;35</button>
+        <button type="button" class="bottle-opt" data-frag="Square Gold Bottle" data-price="55" aria-pressed="true">Square Gold &middot; &#8377;55</button>
+        <button type="button" class="bottle-opt" data-frag="Square Black Bottle" data-price="55" aria-pressed="false">Square Black &middot; &#8377;55</button>
+        <button type="button" class="bottle-opt" data-frag="Oval Gold Bottle" data-price="55" aria-pressed="false">Oval Gold &middot; &#8377;55</button>
+        <button type="button" class="bottle-opt" data-frag="Oval Black Bottle" data-price="55" aria-pressed="false">Oval Black &middot; &#8377;55</button>
       </div>
-      <div class="bottle-price"><span data-price-out>&#8377;35</span></div>
+      <div class="bottle-price"><span data-price-out>&#8377;55</span></div>
       <button type="button" class="bottle-add">&#128722; Add to Cart</button>
     </div>
   </div>
@@ -964,7 +964,7 @@ const BOTTLE_SHOP_HTML = `<div class="bottle-shop">
     <div class="bottle-body">
       <div class="bottle-name">50ml</div>
       <p class="bottle-note">Pressurised atomizer with a wooden cap.</p>
-      <div class="bottle-price">&#8377;70</div>
+      <div class="bottle-price">&#8377;90</div>
       <p class="bottle-note">Available on request.</p>
       <a class="bottle-add bottle-add-wa" href="https://chat.whatsapp.com/JSWEIoCsFd96wzlRAeaewe" target="_blank" rel="noopener">Ask on WhatsApp</a>
     </div>
@@ -1008,7 +1008,7 @@ function buildBottles(mod) {
   const cssV = crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'assets/app.css'))).digest('hex').slice(0, 12);
   const canonical = siteUrl('bottles.html');
   const title = 'Bottle Options & Collection Statistics | IRAM Perfume';
-  const desc = 'Empty 4ml to 30ml spray bottles with plastic and metal atomisers from \u20b915, plus collection statistics for IRAM Perfume\u2019s ' + products.length + ' fragrance decants in India.';
+  const desc = 'Empty 4ml to 30ml spray bottles with plastic and metal atomisers from \u20b935, plus collection statistics for IRAM Perfume\u2019s ' + products.length + ' fragrance decants in India.';
   const schema = [
     { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description: desc, url: canonical, dateModified: mod, isPartOf: { '@type': 'WebSite', name: 'IRAM Perfume', url: siteUrl() } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -1017,7 +1017,7 @@ function buildBottles(mod) {
     ] }
   ];
   const body = ''
-    + '<header class="desktop-store-header" aria-label="IRAM Perfume navigation"><a class="desktop-brand" href="index.html"><img src="logo-banner.png" alt="" width="42" height="42">IRAM PERFUME</a><nav class="desktop-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#catalogue">Shop</a><a href="index.html#filterBar">Brands</a><a href="index.html#bestsellers">Bestsellers</a><a href="bottles.html" aria-current="page">Bottles</a><a href="vials.html">Vials</a><a href="contact.html">Contact</a></nav><div class="desktop-actions"><a class="desktop-cart subpage-cart" href="index.html?cart=open" aria-label="Open cart"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.44C5.09 14.32 5 14.65 5 15c0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03L20.88 5.5c.08-.14.12-.31.12-.5 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2z"/></svg><span class="desktop-cart-count" data-cart-count aria-label="0 items in cart">0</span></a><button type="button" class="desktop-theme" data-theme-toggle aria-label="Toggle dark mode"><span class="theme-ico theme-ico-moon">&#9789;</span><span class="theme-ico theme-ico-sun">&#9788;</span></button></div></header>\n'
+    + '<header class="desktop-store-header" aria-label="IRAM Perfume navigation"><a class="desktop-brand" href="index.html"><img src="logo-banner.png" alt="" width="42" height="42">IRAM PERFUME</a><nav class="desktop-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#catalogue">Shop</a><a href="index.html#filterBar">Brands</a><a href="index.html#bestsellers">Bestsellers</a><a href="bottles.html" aria-current="page">Bottles</a><a href="vials.html">Vials</a><a href="contact.html">Contact</a></nav><div class="desktop-actions"><a class="search-wrap subpage-searchbox" href="index.html?search=open" aria-label="Search fragrances"><span class="search-bar search-bar-link">Search fragrances</span><span class="search-shortcut">Ctrl+K</span></a><a class="desktop-cart subpage-cart" href="index.html?cart=open" aria-label="Open cart"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.44C5.09 14.32 5 14.65 5 15c0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03L20.88 5.5c.08-.14.12-.31.12-.5 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2z"/></svg><span class="desktop-cart-count" data-cart-count aria-label="0 items in cart">0</span></a><button type="button" class="desktop-theme" data-theme-toggle aria-label="Toggle dark mode"><span class="theme-ico theme-ico-moon">&#9789;</span><span class="theme-ico theme-ico-sun">&#9788;</span></button></div></header>\n'
     + standaloneMobileHeader()
     + mobileMenuMarkup('') + '<script defer src="assets/site-menu.js"></script>\n' + '<main class="btl-main" id="top">\n'
     + '<div class="btl-hero"><div><a class="btl-back" href="index.html">&#8592; Full collection</a><h1>Bottle Options</h1><p class="btl-lead">Empty spray bottles for decants and travel \u2014 pick a size and atomiser, add it to your cart, and we ship it along with your order.</p></div></div>\n'
@@ -1223,7 +1223,7 @@ function buildVials(mod) {
   ];
 
   const body = ''
-    + '<header class="desktop-store-header" aria-label="IRAM Perfume navigation"><a class="desktop-brand" href="index.html"><img src="logo-banner.png" alt="" width="42" height="42">IRAM PERFUME</a><nav class="desktop-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#catalogue">Shop</a><a href="index.html#filterBar">Brands</a><a href="bottles.html">Bottles</a><a href="vials.html" aria-current="page">Vials</a><a href="contact.html">Contact</a></nav><div class="desktop-actions"><a class="desktop-cart subpage-cart" href="index.html?cart=open" aria-label="Open cart"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.44C5.09 14.32 5 14.65 5 15c0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03L20.88 5.5c.08-.14.12-.31.12-.5 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2z"/></svg><span class="desktop-cart-count" data-cart-count aria-label="0 items in cart">0</span></a><button type="button" class="desktop-theme" data-theme-toggle aria-label="Toggle dark mode"><span class="theme-ico theme-ico-moon">&#9789;</span><span class="theme-ico theme-ico-sun">&#9788;</span></button></div></header>\n'
+    + '<header class="desktop-store-header" aria-label="IRAM Perfume navigation"><a class="desktop-brand" href="index.html"><img src="logo-banner.png" alt="" width="42" height="42">IRAM PERFUME</a><nav class="desktop-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#catalogue">Shop</a><a href="index.html#filterBar">Brands</a><a href="bottles.html">Bottles</a><a href="vials.html" aria-current="page">Vials</a><a href="contact.html">Contact</a></nav><div class="desktop-actions"><a class="search-wrap subpage-searchbox" href="index.html?search=open" aria-label="Search fragrances"><span class="search-bar search-bar-link">Search fragrances</span><span class="search-shortcut">Ctrl+K</span></a><a class="desktop-cart subpage-cart" href="index.html?cart=open" aria-label="Open cart"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.44C5.09 14.32 5 14.65 5 15c0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03L20.88 5.5c.08-.14.12-.31.12-.5 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2z"/></svg><span class="desktop-cart-count" data-cart-count aria-label="0 items in cart">0</span></a><button type="button" class="desktop-theme" data-theme-toggle aria-label="Toggle dark mode"><span class="theme-ico theme-ico-moon">&#9789;</span><span class="theme-ico theme-ico-sun">&#9788;</span></button></div></header>\n'
     + standaloneMobileHeader()
     + mobileMenuMarkup('') + '<script defer src="assets/site-menu.js"></script>\n' + '<main class="btl-main" id="top">\n'
     + '<div class="btl-hero"><div><a class="btl-back" href="index.html">&#8592; Full collection</a><h1>Sample Vials</h1></div></div>\n'

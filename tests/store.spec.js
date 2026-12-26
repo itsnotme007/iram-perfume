@@ -654,14 +654,14 @@ test('bottle options page: stats render, chips switch, add to cart survives home
   await expect(page.locator('#statBrands')).toHaveText('45');
   await expect(page.locator('.bottle-card')).toHaveCount(7);
   const out = page.locator('.bottle-card[data-bottle="group"] [data-price-out]');
-  await expect(out).toHaveText('\u20B915');
+  await expect(out).toHaveText('\u20B935');
   await page.locator('.bottle-card[data-bottle="group"] .bottle-opt[data-frag="Metal Gold Atomizer Bottle"]').click();
-  await expect(out).toHaveText('\u20B925');
+  await expect(out).toHaveText('\u20B945');
   await page.locator('.bottle-card[data-bottle="group"] .bottle-add').click();
   await expect(page.locator('#toastRoot .toast')).toBeVisible();
   const cart = await page.evaluate(() => JSON.parse(localStorage.getItem('iram_cart') || '[]'));
   expect(cart).toHaveLength(1);
-  expect(cart[0]).toMatchObject({ key: 'Bottles|Metal Gold Atomizer Bottle|5ml', brand: 'Bottles', frag: 'Metal Gold Atomizer Bottle', size: '5ml', price: 25, qty: 1 });
+  expect(cart[0]).toMatchObject({ key: 'Bottles|Metal Gold Atomizer Bottle|5ml', brand: 'Bottles', frag: 'Metal Gold Atomizer Bottle', size: '5ml', price: 45, qty: 1 });
   await page.goto('/');
   const after = await page.evaluate(() => JSON.parse(localStorage.getItem('iram_cart') || '[]'));
   expect(after).toHaveLength(1);
