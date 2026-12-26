@@ -2396,8 +2396,26 @@ try{(function(){
     });
     function select(i){if(i<0||!d.available[i])return;chosen=i;wrap.querySelectorAll('.pc-size-pill').forEach(function(b){b.setAttribute('aria-pressed',Number(b.getAttribute('data-i'))===i?'true':'false')});var from=card.querySelector('.pc-from b');if(from)from.textContent=money(d.prices[i]);var fsz=card.querySelector('.pc-fsz');if(fsz)fsz.textContent=sizes[i];}
     wrap.addEventListener('click',function(e){var b=e.target.closest('.pc-size-pill');if(!b)return;if(b.getAttribute('data-i')==='r'){chosenRetail=true;wrap.querySelectorAll('.pc-size-pill').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});var from=card.querySelector('.pc-from b');if(from)from.textContent=money(d.retailPrice);var fsz=card.querySelector('.pc-fsz');if(fsz)fsz.textContent=(d.retailLabel||'Retail');return}chosenRetail=false;select(Number(b.getAttribute('data-i')))});
-    if(d.retailPrice){var rb=document.createElement('button');rb.type='button';rb.className='pc-size-pill pc-size-pill-retail';var rlbl=(d.retailLabel||'Retail bottle');rlbl=rlbl.replace(/\s*(price|bottle)\s*$/i,'').trim()||'Retail';rb.textContent=rlbl+(d.retailSize?' '+d.retailSize:'');rb.setAttribute('aria-pressed','false');rb.setAttribute('data-i','r');wrap.appendChild(rb);}
     var priceLine=card.querySelector('.pc-price-line');if(priceLine)priceLine.before(wrap);select(chosen);
+    // Task 2: full bottle lives in its own block under the decant Add button
+    if(d.retailPrice&&!d.isSoldOut&&!d.isComingSoon&&!card.querySelector('.pc-full-bottle')){
+      var fb=document.createElement('div');fb.className='pc-full-bottle';
+      var rawLbl=String(d.retailLabel||'').trim();
+      var lbl=(rawLbl&&!/^retail$/i.test(rawLbl))?rawLbl:'FULL BOTTLE';
+      fb.innerHTML='<span class="pc-fb-label"></span><span class="pc-fb-size"></span>'
+        +'<span class="pc-fb-price"></span>'
+        +'<button type="button" class="pc-fb-btn">Buy bottle</button>';
+      fb.querySelector('.pc-fb-label').textContent=lbl;
+      fb.querySelector('.pc-fb-size').textContent=d.retailSize?('\u00b7 '+d.retailSize):'';
+      fb.querySelector('.pc-fb-price').textContent='\u20B9'+Number(d.retailPrice).toLocaleString('en-IN');
+      fb.querySelector('.pc-fb-btn').addEventListener('click',function(e){
+        e.preventDefault();e.stopPropagation();
+        if(window.__iramAddToCart)window.__iramAddToCart(d.brand,d.frag,'Retail bottle',d.retailPrice,1,d.id);
+      });
+      var addEl=card.querySelector('.pc-add');
+      if(addEl&&addEl.parentNode)addEl.parentNode.insertBefore(fb,addEl.nextSibling);
+      else card.appendChild(fb);
+    }
     var add=card.querySelector('.pc-add');
     if(add&&!add.disabled){
       add.removeAttribute('data-open');

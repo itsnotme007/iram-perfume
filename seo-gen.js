@@ -471,10 +471,10 @@ function fragPage(pr) {
       : '<span class="muted">Unavailable</span>';
     return '<tr><td>' + k + '</td><td class="' + cls + '">' + (v == null ? '\u2014' : rupees(v)) + '</td><td class="muted">' + perMl + '</td><td>' + buy + '</td></tr>';
   }).join('')
-  + (pr.retailPrice ? '<tr class="retail-table-row"><td>' + esc((pr.retailLabel || 'Retail bottle').replace(/\s*price$/i, '')) + (pr.retailSize ? ' ' + esc(pr.retailSize) : '') + '</td>'
+  + (pr.retailPrice ? '<tr class="retail-table-row"><td>' + esc((function () { var lbl = String(pr.retailLabel || '').trim(); if (!lbl || /^retail/i.test(lbl)) lbl = 'FULL BOTTLE'; return lbl + (pr.retailSize ? ' \u00b7 ' + pr.retailSize : ''); })()) + '</td>'
     + '<td class="n">' + rupees(pr.retailPrice) + '</td>'
     + '<td class="muted">' + (pr.retailSize ? rupees(Math.round(pr.retailPrice / (parseInt(pr.retailSize, 10) || 100))) : '') + '</td>'
-    + '<td><button type="button" class="frag-page-add" data-retail-add data-pid="' + esc(pr.key) + '" data-brand="' + esc(pr.brand) + '" data-name="' + esc(pr.name) + '" data-size="' + esc(pr.retailSize ? ('Retail ' + pr.retailSize) : 'Retail bottle') + '" data-price="' + Number(pr.retailPrice) + '">Add to Cart</button></td></tr>' : '');
+    + '<td><button type="button" class="frag-page-add" data-retail-add data-pid="' + esc(pr.key) + '" data-brand="' + esc(pr.brand) + '" data-name="' + esc(pr.name) + '" data-size="' + esc(pr.retailSize ? ('Retail ' + pr.retailSize) : 'Retail bottle') + '" data-price="' + Number(pr.retailPrice) + '">Buy bottle</button></td></tr>' : '');
   const wearBits = [];
   if (pr.season) wearBits.push(['Season', pr.season]);
   if (pr.occasion) wearBits.push(['Occasion', pr.occasion]);
