@@ -1714,7 +1714,7 @@ try{(function(){
     var hero='<div class="pc-hero">'+imgHtml
       +'<div class="pc-hero-title"><span class="pc-hero-brand">'+esc(brand)+'</span><h3 class="pc-hero-name">'+esc(frag)+'</h3>'
       +(d.gender?'<span class="pc-gender pc-gender-'+d.gender.toLowerCase()+'">'+d.gender+'</span>':'')
-      +'<a class="pc-rating" href="#reviewsGrid" data-close-sheet><span class="pc-rating-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>5.0</span><small>&middot; verified reviews</small></a>'
+      +'<a class="pc-rating" href="#reviewsGrid" data-close-sheet><span class="pc-rating-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>5.0</span><small>&middot; store rating</small></a>'
       +'</div></div>';
     var firstAvail=null;
     for(var i=0;i<sizes.length;i++)if(d.available[i]){firstAvail=i;break}
