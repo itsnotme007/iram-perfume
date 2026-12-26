@@ -22,12 +22,14 @@ async function optPng(file, dir) {
   const webpPath = p.replace(/\.png$/, '.webp');
   const webp = await resized().webp(WEBCAP).toBuffer();
   const prevWebp = fs.existsSync(webpPath) ? fs.statSync(webpPath).size : Infinity;
-  if (webp.length < prevWebp) fs.writeFileSync(webpPath, webp);
+  const pngNewer = fs.existsSync(webpPath) && fs.statSync(p).mtimeMs > fs.statSync(webpPath).mtimeMs;
+  if (webp.length < prevWebp || pngNewer) fs.writeFileSync(webpPath, webp);
   // 500w sibling for srcset (cards render at ~152px CSS)
   const smallPath = p.replace(/\.png$/, '-500.webp');
   const small = await sharp(src).resize({ width: 500, height: 500, fit: 'inside', withoutEnlargement: true }).webp(WEBCAP).toBuffer();
   const prevSmall = fs.existsSync(smallPath) ? fs.statSync(smallPath).size : Infinity;
-  if (small.length < prevSmall) fs.writeFileSync(smallPath, small);
+  const pngNewer2 = fs.existsSync(smallPath) && fs.statSync(p).mtimeMs > fs.statSync(smallPath).mtimeMs;
+  if (small.length < prevSmall || pngNewer2) fs.writeFileSync(smallPath, small);
   return { file, before, after: Math.min(png.length, before), webp: webp.length, small: small.length, dims: await sharp(src).metadata().then(m => m.width + 'x' + m.height) };
 }
 
