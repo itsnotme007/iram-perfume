@@ -1851,7 +1851,14 @@ try{(function(){
   function current(){var ok=false,pr=0,ret=false;if(_card&&_card._cartData){if(selSize==='r'){if(_card._cartData.retailPrice){ok=true;pr=_card._cartData.retailPrice||0;ret=true}}else{for(var i=0;i<sizes.length;i++){if(i===selSize&&_card._cartData.available[i]){ok=true;pr=_card._cartData.prices[i]||0}}}}return{ok:ok,price:pr,retail:ret}}
   function sync(){
     var c=current();var addBtn=document.getElementById('pcAddBtn');
-    if(addBtn){addBtn.disabled=!c.ok;addBtn.classList.toggle('disabled',!c.ok);addBtn.textContent=c.ok?'Add to Cart':'Unavailable'}
+    if(addBtn){addBtn.disabled=!c.ok;addBtn.classList.toggle('disabled',!c.ok);addBtn.innerHTML=c.ok?('<span class="pc-buy-price">'+fmt(c.price)+'</span> Add &#8594;'):'Unavailable'}
+    // Task 6: sticky bar price + label follow the selected size
+    var bar=document.getElementById('pcBuyBar');
+    if(bar){
+      var bp=bar.querySelector('.pc-buy-price');
+      if(bp)bp.textContent=c.ok?fmt(c.price):'Unavailable';
+      bar.classList.toggle('pc-buy-off',!c.ok);
+    }
   }
   function open(card){
     _card=card;
@@ -1874,11 +1881,19 @@ try{(function(){
     var hasSrc=img&&img.getAttribute('src');
     var imgHtml='<div class="pc-hero-ph" aria-hidden="true"></div>';
     if(hasSrc)imgHtml='<img src="'+esc(img.getAttribute('src'))+'" alt="'+esc(frag)+'" class="pc-hero-img" loading="lazy">';
-    var hero='<div class="pc-hero">'+imgHtml
+    // Task 6: big centred bottle on black, rounded bottom, 4 square tiles
+    var fam=(String(d.attrs&&d.attrs.family?d.attrs.family.join(','):(card.getAttribute('data-family')||'')).split(',')[0]||'').trim();
+    var tiles='';
+    var selName=(selSize==='r')?('Retail '+(d.retailSize||'')):sizes[selSize]||'';
+    if(selName)tiles+='<div class="pc-tile"><small>Size</small><b>'+esc(selName)+'</b></div>';
+    if(d.gender)tiles+='<div class="pc-tile"><small>Gender</small><b>'+esc(d.gender)+'</b></div>';
+    if(fam)tiles+='<div class="pc-tile"><small>Family</small><b>'+esc(fam)+'</b></div>';
+    if(brand)tiles+='<div class="pc-tile"><small>Brand</small><b>'+esc(brand)+'</b></div>';
+    var hero='<div class="pc-hero">'+'<div class="pc-hero-bottle">'+imgHtml+'</div>'
       +'<div class="pc-hero-title"><span class="pc-hero-brand">'+esc(brand)+'</span><h3 class="pc-hero-name">'+esc(frag)+'</h3>'
-      +(d.gender?'<span class="pc-gender pc-gender-'+d.gender.toLowerCase()+'">'+d.gender+'</span>':'')
-      +'<a class="pc-rating" href="#reviewsGrid" data-close-sheet><span class="pc-rating-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>5.0</span><small>&middot; store rating</small></a>'
-      +'</div></div>';
+      +'</div>'
+      +'</div>'
+      +(tiles?'<div class="pc-tiles">'+tiles+'</div>':'');
     var firstAvail=null;
     for(var i=0;i<sizes.length;i++)if(d.available[i]){firstAvail=i;break}
     selSize=firstAvail===null?0:firstAvail;
@@ -1899,13 +1914,14 @@ try{(function(){
     var dis=(card.getAttribute('data-division'))?'<div class="pc-attr-chip pc-dis"><small>Division</small><span>'+esc(card.getAttribute('data-division'))+'</span></div>':'';
     body.innerHTML=hero+'<div class="pc-info">'+(dis+attrHtml?'<div class="pc-attr-grid">'+dis+attrHtml+'</div>':'')+inspHtml+refsHtml
       +'<div class="pc-size-label">Choose size</div>'+sizeWrap
-      +'<div class="pc-sheet-actions">'
+      +'<div class="pc-buybar" id="pcBuyBar">'
+      +'<button type="button" class="pc-buy-wish" aria-label="Save '+esc(frag)+'" data-wish-sheet>&#9825;</button>'
       +'<div class="pc-qty" role="group" aria-label="Quantity">'
       +'<button type="button" class="pc-qty-btn" id="pcQtyMinus" aria-label="Decrease quantity">&#8722;</button>'
       +'<span class="pc-qty-val" id="pcQtyVal" aria-live="polite">1</span>'
       +'<button type="button" class="pc-qty-btn" id="pcQtyPlus" aria-label="Increase quantity">+</button>'
       +'</div>'
-      +'<button type="button" class="pc-btn-add" id="pcAddBtn">Add to Cart</button>'
+      +'<button type="button" class="pc-btn-add" id="pcAddBtn"><span class="pc-buy-price"></span> Add &#8594;</button>'
       +'</div>'
       +'<ul class="pc-trust">'
       +'<li>&#10003; 100% authentic, poured from sealed bottles</li>'
@@ -1966,6 +1982,20 @@ try{(function(){
     if(qp){setQty(selQty+1);return}
   });
   if(closeBtn)closeBtn.addEventListener('click',close);
+  // Task 6: sheet wishlist button mirrors the card's save state
+  document.addEventListener('click',function(e){
+    var w=e.target.closest('[data-wish-sheet]');
+    if(!w||!_card)return;
+    e.preventDefault();e.stopPropagation();
+    var cid=_card.getAttribute('data-product');if(!cid)return;
+    var ids=[];try{ids=JSON.parse(localStorage.getItem('iram_wishlist')||'[]')}catch(err){}
+    var at=ids.indexOf(cid);if(at>-1)ids.splice(at,1);else ids.push(cid);
+    try{localStorage.setItem('iram_wishlist',JSON.stringify(ids))}catch(err){}
+    var cardWish=_card.querySelector('[data-wish]');if(cardWish)cardWish.classList.toggle('active',at<0);
+    w.classList.toggle('active',at<0);
+    if(window.__syncWishlist)window.__syncWishlist();
+    if(window.__toast){var nm=esc(_card._cartData?_card._cartData.frag:'');window.__toast(nm+(at>-1?' removed from':' saved to')+' wishlist')}
+  });
   if(overlay)overlay.addEventListener('click',close);
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&sheet.classList.contains('open'))close()});
 })();}catch(e){console.warn('Product sheet init failed:',e)}

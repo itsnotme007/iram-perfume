@@ -740,12 +740,16 @@ tr.pc-sold td{color:var(--text-muted)}
 .pc-dup-primary{background:var(--accent-primary);color:var(--text-on-dark);border:1px solid var(--accent-primary)}
 .pc-dup-cancel{background:var(--bg-surface);color:var(--text-primary);border:1px solid var(--border-strong)}
 .pc-dup-primary:focus-visible,.pc-dup-cancel:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
-.pc-hero{display:flex;gap:14px;padding-bottom:14px}
-.pc-hero-img{flex:0 0 110px;position:relative;border-radius:10px;overflow:hidden;aspect-ratio:1/1;background:var(--bg-surface);object-fit:contain;padding:8px}
-.pc-hero-img-bg{background:linear-gradient(135deg,#efe9df,#e6ddd0)}
-[data-theme="dark"] .pc-hero-img-bg{background:linear-gradient(135deg,#262c33,#181d24)}
-.pc-hero-ph{flex:0 0 110px;aspect-ratio:1/1;border-radius:10px;background:linear-gradient(135deg,#efe9df,#e6ddd0);position:relative}
-[data-theme="dark"] .pc-hero-ph{background:linear-gradient(135deg,#262c33,#181d24)}
+.pc-hero{display:flex;flex-direction:column;gap:10px;padding-bottom:12px}
+.pc-hero-bottle{position:relative;display:grid;place-items:center;width:100%;height:min(38vh,300px);padding:12px;border-radius:var(--ds-radius-card) var(--ds-radius-card) 0 0;background:var(--ds-black);overflow:hidden}
+.pc-hero-bottle .pc-hero-img{width:100%;height:100%;max-width:100%;object-fit:contain;object-position:center;border-radius:0;background:transparent;padding:12px}
+.pc-hero-title{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px}
+.pc-hero-brand{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted)}
+.pc-hero-name{font:700 22px/1.15 var(--font-display);color:var(--text-heading);margin:0;text-align:center;overflow-wrap:anywhere}
+.pc-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:2px 0 10px}
+.pc-tile{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:58px;padding:6px 4px;border:1px solid var(--border-default);border-radius:var(--ds-radius-chip);background:var(--bg-surface-alt);text-align:center;overflow:hidden}
+.pc-tile small{font-size:8.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted)}
+.pc-tile b{font-size:10.5px;font-weight:700;color:var(--text-heading);line-height:1.2;overflow-wrap:anywhere}
 .pc-hero-ph::before{content:'';position:absolute;left:50%;bottom:16%;width:42%;height:52%;transform:translateX(-50%);background:var(--accent-brand);opacity:.25;border-radius:8px 8px 14px 14px}
 .pc-hero-ph::after{content:'';position:absolute;left:50%;bottom:calc(16% + 50%);width:16%;height:24%;transform:translateX(-50%);background:var(--accent-brand);opacity:.25;border-radius:5px 5px 0 0}
 .pc-hero-title{flex:1;min-width:0;padding-top:2px}
@@ -772,6 +776,15 @@ tr.pc-sold td{color:var(--text-muted)}
 .pc-size-opt:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
 .pc-size-opt small.pc-unavail-t{font-size:9.5px;color:var(--accent-danger);text-transform:uppercase;letter-spacing:.3px}
 .pc-sheet-actions{display:grid;grid-template-columns:auto 1fr;gap:10px;margin-top:14px;align-items:stretch}
+.pc-buybar{position:sticky;bottom:0;z-index:3;display:grid;grid-template-columns:auto auto 1fr;gap:8px;align-items:center;margin:16px -18px -18px;padding:10px 14px calc(12px + env(safe-area-inset-bottom,0px));background:var(--bg-surface);border-top:1px solid var(--border-default)}
+.pc-buy-wish{width:46px;height:46px;display:grid;place-items:center;border:1px solid var(--border-strong);border-radius:var(--ds-radius-chip);background:transparent;color:var(--text-heading);font-size:20px;line-height:1;cursor:pointer}
+.pc-buy-wish:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
+.pc-buybar .pc-qty{padding:2px}
+.pc-buybar .pc-btn-add{background:var(--ds-gold);color:#14100A;font-weight:800}
+.pc-buybar .pc-btn-add:not(:disabled):hover{background:var(--ds-gold);filter:brightness(1.07)}
+.pc-buybar .pc-buy-price{font-weight:900}
+.pc-buybar.pc-buy-off .pc-btn-add{opacity:.45}
+
 .pc-qty{display:flex;align-items:center;gap:2px;border:1px solid var(--border-strong);border-radius:12px;background:var(--bg-elevated);padding:3px}
 .pc-qty-btn{width:40px;height:42px;border:0;border-radius:9px;background:var(--bg-surface);color:var(--text-primary);font-size:19px;line-height:1;cursor:pointer;font-family:inherit;box-shadow:var(--shadow-sm)}
 .pc-qty-btn:hover:not(:disabled){background:var(--bg-hover)}
