@@ -266,7 +266,8 @@
     "availability": "https://schema.org/InStock",
     "retailPrice": 2599,
     "retailSize": "120ml",
-    "retailLabel": "Retail"
+    "retailLabel": "Retail",
+    "mrp": 5500
   },
   {
     "key": "Dolce & Gabbana|The One Pour Homme Parfum",

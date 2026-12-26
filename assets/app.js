@@ -1274,7 +1274,7 @@ try{(function(){
       prices.push(p.prices[k]||0);
       available.push(p.statusPerSize[k]==='ok');
     });
-    var data={id:p.key,brand:p.brand,frag:p.name,gender:p.gender||'',badges:(p.tags||[]).join(' '),prices:prices,retailPrice:p.retailPrice||0,retailLabel:p.retailLabel||'',retailSize:p.retailSize||'',available:available,inspired:dec(p.inspired||''),links:p.links||'',attrs:{},isSoldOut:p.status==='soldout',isComingSoon:p.status==='coming'};
+    var data={id:p.key,brand:p.brand,frag:p.name,gender:p.gender||'',badges:(p.tags||[]).join(' '),prices:prices,retailPrice:p.retailPrice||0,retailLabel:p.retailLabel||'',retailSize:p.retailSize||'',mrp:p.mrp||0,available:available,inspired:dec(p.inspired||''),links:p.links||'',attrs:{},isSoldOut:p.status==='soldout',isComingSoon:p.status==='coming'};
     attrs.forEach(function(a){if(p[a])data.attrs[a]=p[a].split(',')});
     _products[p.key]=data;
   });
@@ -1907,7 +1907,7 @@ try{(function(){
         +'<b>'+sizes[i]+'</b><span>'+(d.prices[i]?fmt(d.prices[i]):'')+'</span>'+(ok?'':'<small class="pc-unavail-t">unavailable</small>')
         +'</button>';
     }
-    if(d.retailPrice){      var rlbl=(d.retailLabel||'Retail bottle').replace(/\s*(price|bottle)\s*$/i,'').trim()||'Retail';      sizeWrap+='<button type="button" role="radio" aria-checked="false" class="pc-size-opt pc-size-opt-retail'+(selSize==='r'?' sel':'')+'" data-i="r">'+'<b>'+esc(rlbl)+(d.retailSize?' '+esc(d.retailSize):'')+'</b><span>'+(d.retailPrice?fmt(d.retailPrice):'')+'</span></button>';    }
+    if(d.retailPrice){      var rlbl=(d.retailLabel||'Retail bottle').replace(/\s*(price|bottle)\s*$/i,'').trim()||'Retail';      var mrpHtml='';      if(d.mrp&&d.mrp>d.retailPrice){var pct=Math.round((1-d.retailPrice/d.mrp)*100);mrpHtml='<s class="pc-mrp">'+fmt(d.mrp)+'</s><em class="pc-off">'+pct+'% off</em>';}      sizeWrap+='<button type="button" role="radio" aria-checked="false" class="pc-size-opt pc-size-opt-retail'+(selSize==='r'?' sel':'')+'" data-i="r">'+'<b>'+esc(rlbl)+(d.retailSize?' '+esc(d.retailSize):'')+'</b><span>'+(d.retailPrice?fmt(d.retailPrice):'')+mrpHtml+'</span></button>';    }
     sizeWrap+='</div>';
     var inspTxt=(d.inspired||'').replace(/\s+/g,' ').trim();
     if(inspTxt==='-')inspTxt='';
@@ -2436,27 +2436,19 @@ try{(function(){
       var b=document.createElement('button');b.type='button';b.className='pc-size-pill';b.textContent=sizes[i];b.disabled=!ok;b.setAttribute('aria-pressed','false');b.setAttribute('data-i',i);wrap.appendChild(b);
     });
     function select(i){if(i<0||!d.available[i])return;chosen=i;wrap.querySelectorAll('.pc-size-pill').forEach(function(b){b.setAttribute('aria-pressed',Number(b.getAttribute('data-i'))===i?'true':'false')});var from=card.querySelector('.pc-from b');if(from)from.textContent=money(d.prices[i]);var fsz=card.querySelector('.pc-fsz');if(fsz)fsz.textContent=sizes[i];}
-    wrap.addEventListener('click',function(e){var b=e.target.closest('.pc-size-pill');if(!b)return;if(b.getAttribute('data-i')==='r'){chosenRetail=true;wrap.querySelectorAll('.pc-size-pill').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});var from=card.querySelector('.pc-from b');if(from)from.textContent=money(d.retailPrice);var fsz=card.querySelector('.pc-fsz');if(fsz)fsz.textContent=(d.retailLabel||'Retail');return}chosenRetail=false;select(Number(b.getAttribute('data-i')))});
-    var priceLine=card.querySelector('.pc-price-line');if(priceLine)priceLine.before(wrap);select(chosen);
-    // Task 2: full bottle lives in its own block under the decant Add button
-    if(d.retailPrice&&!d.isSoldOut&&!d.isComingSoon&&!card.querySelector('.pc-full-bottle')){
-      var fb=document.createElement('div');fb.className='pc-full-bottle';
-      var rawLbl=String(d.retailLabel||'').trim();
-      var lbl=(rawLbl&&!/^retail$/i.test(rawLbl))?rawLbl:'FULL BOTTLE';
-      fb.innerHTML='<span class="pc-fb-label"></span><span class="pc-fb-size"></span>'
-        +'<span class="pc-fb-price"></span>'
-        +'<button type="button" class="pc-fb-btn">Buy bottle</button>';
-      fb.querySelector('.pc-fb-label').textContent=lbl;
-      fb.querySelector('.pc-fb-size').textContent=d.retailSize?('\u00b7 '+d.retailSize):'';
-      fb.querySelector('.pc-fb-price').textContent='\u20B9'+Number(d.retailPrice).toLocaleString('en-IN');
-      fb.querySelector('.pc-fb-btn').addEventListener('click',function(e){
-        e.preventDefault();e.stopPropagation();
-        if(window.__iramAddToCart)window.__iramAddToCart(d.brand,d.frag,'Retail bottle',d.retailPrice,1,d.id);
-      });
-      var addEl=card.querySelector('.pc-add');
-      if(addEl&&addEl.parentNode)addEl.parentNode.insertBefore(fb,addEl.nextSibling);
-      else card.appendChild(fb);
+    wrap.addEventListener('click',function(e){var b=e.target.closest('.pc-size-pill');if(!b)return;if(b.getAttribute('data-i')==='r'){chosenRetail=true;wrap.querySelectorAll('.pc-size-pill').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});var from=card.querySelector('.pc-from b');if(from)from.textContent=money(d.retailPrice);var fsz=card.querySelector('.pc-fsz');if(fsz)fsz.textContent=(d.retailLabel||'Retail');var pl=card.querySelector('.pc-price-line');if(pl){var oldMrp=pl.querySelector('.pc-mrp-lg');if(d.mrp&&d.mrp>d.retailPrice&&!oldMrp){var s=document.createElement('s');s.className='pc-mrp-lg';s.textContent='\u20B9'+Number(d.mrp).toLocaleString('en-IN');var pct=Math.round((1-d.retailPrice/d.mrp)*100);s.appendChild(document.createElement('span'));s.lastChild.className='pc-off';s.lastChild.textContent=pct+'% off';from&&from.parentNode.insertBefore(s,from.nextSibling);}}return}chosenRetail=false;select(Number(b.getAttribute('data-i')))});
+    var priceLine=card.querySelector('.pc-price-line');if(priceLine)priceLine.before(wrap);
+    // full bottle is a size option (not a separate button): selecting it makes
+    // the single Add button buy the full bottle.
+    if(d.retailPrice&&!d.isSoldOut&&!d.isComingSoon){
+      var rb=document.createElement('button');rb.type='button';rb.className='pc-size-pill pc-size-pill-retail';
+      var rlbl=String(d.retailLabel||'').trim();
+      if(!rlbl||/^retail$/i.test(rlbl))rlbl='Full bottle';
+      rb.textContent=rlbl+(d.retailSize?' '+d.retailSize:'');
+      if(d.mrp&&d.mrp>d.retailPrice){var mr=document.createElement('s');mr.className='pc-mrp';mr.textContent='\u20B9'+Number(d.mrp).toLocaleString('en-IN');rb.appendChild(mr);var off=document.createElement('em');off.className='pc-off';off.textContent=Math.round((1-d.retailPrice/d.mrp)*100)+'% off';rb.appendChild(off);}
+      rb.setAttribute('aria-pressed','false');rb.setAttribute('data-i','r');wrap.appendChild(rb);
     }
+    select(chosen);
     var add=card.querySelector('.pc-add');
     if(add&&!add.disabled){
       add.removeAttribute('data-open');
