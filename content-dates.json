@@ -84,7 +84,7 @@
     "mod": "2026-12-26"
   },
   "frag:afnan-turathi-brown": {
-    "sig": "6c906ac4d3576fd1293389ad",
+    "sig": "48c469e1adad3bf8849998b8",
     "mod": "2026-12-26"
   },
   "frag:afnan-historic-sahara": {
@@ -156,7 +156,7 @@
     "mod": "2026-12-26"
   },
   "frag:albait-aldimashqi-gentlemen-reserve-priv-e": {
-    "sig": "75a38a03e43e7bb7c70732eb",
+    "sig": "79a928dae4dee8c401869e52",
     "mod": "2026-12-26"
   },
   "frag:ajmal-wave": {
@@ -340,7 +340,7 @@
     "mod": "2026-12-26"
   },
   "frag:lattafa-khamrah-dukhan": {
-    "sig": "a86aa994045ca8d3ed26d88c",
+    "sig": "50132ec91848aba56fd2a124",
     "mod": "2026-12-26"
   },
   "frag:lattafa-khamrah-qahwa": {
@@ -392,7 +392,7 @@
     "mod": "2026-12-26"
   },
   "frag:lattafa-al-nashama-caprice": {
-    "sig": "effee23a6789ef59e1335246",
+    "sig": "2ff17ebfc9dd053592fb9401",
     "mod": "2026-12-26"
   },
   "frag:lattafa-badee-al-oud-amethyst": {
@@ -524,7 +524,7 @@
     "mod": "2026-12-26"
   },
   "frag:rayhaan-wolf": {
-    "sig": "c50995fcc322e3b9a0b48180",
+    "sig": "7d500138bbf8ea52fc765292",
     "mod": "2026-12-26"
   },
   "frag:rayhaan-lion": {
@@ -620,7 +620,7 @@
     "mod": "2026-12-22"
   },
   "home": {
-    "sig": "404adb0673cd601b6db3dc9d",
+    "sig": "1203d07e0ff8b86101e7c439",
     "mod": "2026-12-26"
   },
   "frag:albait-aldimashqi-special-ombre-leather": {
@@ -644,7 +644,7 @@
     "mod": "2026-12-26"
   },
   "frag:azzaro-most-wanted-parfum": {
-    "sig": "40e2b59a70ef58797873358d",
+    "sig": "39a9245f6c1b2418e61bfa8f",
     "mod": "2026-12-26"
   },
   "frag:calvin-klein-one": {
@@ -780,7 +780,7 @@
     "mod": "2026-12-12"
   },
   "bottles": {
-    "sig": "64f278cee6edf941046de775",
+    "sig": "7083994080118f5055c1d46f",
     "mod": "2026-12-26"
   },
   "brand:afnan": {
@@ -940,8 +940,8 @@
     "mod": "2026-12-15"
   },
   "collection:men": {
-    "sig": "4caba0eb216ab7d1a9875943",
-    "mod": "2026-12-25"
+    "sig": "0fe757806f690c36fce4a001",
+    "mod": "2026-12-26"
   },
   "collection:unisex": {
     "sig": "bd6acd16f85df219b66b78d7",
@@ -952,7 +952,7 @@
     "mod": "2026-12-26"
   },
   "collection:new-arrivals": {
-    "sig": "012f9ae421a404b5437667e5",
+    "sig": "9898f598a4e536b982dde7ab",
     "mod": "2026-12-26"
   },
   "frag:assaf-wild-colt": {
@@ -1084,7 +1084,7 @@
     "mod": "2026-12-26"
   },
   "frag:arabiyat-prestige-revolt-uncaged": {
-    "sig": "79c29d26656e6f60097370a3",
+    "sig": "4152b041805c0539f3c3ebb6",
     "mod": "2026-12-26"
   },
   "frag:dumont-nitro-red-intensely": {
@@ -1260,7 +1260,7 @@
     "mod": "2026-12-26"
   },
   "frag:fragrance-world-hartnell": {
-    "sig": "585c43953b306b75b66e5831",
+    "sig": "7cb13257dc0dd1367ca8868f",
     "mod": "2026-12-26"
   },
   "frag:fragrance-world-aqua-pura": {
@@ -1328,7 +1328,7 @@
     "mod": "2026-12-26"
   },
   "collection:4ml-decants": {
-    "sig": "7bafbee5d8e02b08d268e250",
+    "sig": "f3f5dcebda6e31fe08862202",
     "mod": "2026-12-26"
   },
   "frag:ahmed-al-maghribi-ahl": {
@@ -1336,7 +1336,7 @@
     "mod": "2026-12-26"
   },
   "frag:albait-aldimashqi-most-wanted": {
-    "sig": "18844d0a65051ce2ffba29ea",
+    "sig": "4791484387bf7ee8ed25c17d",
     "mod": "2026-12-26"
   },
   "frag:ahmed-al-maghribi-d-or-the-oud": {
@@ -1409,6 +1409,14 @@
   },
   "frag:riiffs-tahira": {
     "sig": "5ad7cc0a49841683ea95e17e",
+    "mod": "2026-12-26"
+  },
+  "frag:armani-stronger-with-you-intensely": {
+    "sig": "25140582d2ed43c7184282ed",
+    "mod": "2026-12-26"
+  },
+  "brand:armani": {
+    "sig": "3cf19e8c7803cf730d514eff",
     "mod": "2026-12-26"
   }
 }

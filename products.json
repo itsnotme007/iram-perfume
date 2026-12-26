@@ -11108,6 +11108,44 @@
     "availability": "https://schema.org/InStock"
   },
   {
+    "key": "Armani|Stronger With You Intensely",
+    "brand": "Armani",
+    "brandImg": "",
+    "name": "Stronger With You Intensely",
+    "gender": "Men",
+    "status": "instock",
+    "tags": [],
+    "prices": {
+      "4": 359,
+      "10": 825,
+      "20": 1599,
+      "30": 2349,
+      "7.5": 659
+    },
+    "statusPerSize": {
+      "4": "ok",
+      "10": "ok",
+      "20": "ok",
+      "30": "ok",
+      "7.5": "ok"
+    },
+    "inspired": "Original",
+    "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Giorgio-Armani/Emporio-Armani-Stronger-With-You-Intensely-52802.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Giorgio_Armani/emporio-armani-stronger-with-you-intensely'>Parfumo</a>",
+    "linksRaw": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Giorgio-Armani/Emporio-Armani-Stronger-With-You-Intensely-52802.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Giorgio_Armani/emporio-armani-stronger-with-you-intensely'>Parfumo</a>",
+    "cat": "Designer",
+    "scent": "sweet,amber,vanilla,warm-spicy,cinnamon,woody,gourmand,powdery",
+    "season": "fall,winter",
+    "occasion": "date-night,party",
+    "time": "evening,night",
+    "weather": "cold,mild",
+    "mood": "sexy,bold,elegant",
+    "family": "amber,spicy,gourmand,woody",
+    "added": "2026-12-26",
+    "slug": "armani-stronger-with-you-intensely",
+    "url": "https://iramperfume.in/fragrance/armani-stronger-with-you-intensely.html",
+    "availability": "https://schema.org/InStock"
+  },
+  {
     "key": "Fragrance World|Midori",
     "brand": "Fragrance World",
     "brandImg": "logos/fragrance-world.png",
