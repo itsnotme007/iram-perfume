@@ -1605,10 +1605,10 @@ function editHomepage(products, faqHtml, articlesHtml) {
   out = out.replace(LEGACY_SITE_RE, BASE);
 
   // 1) title + description
-  out = out.replace(/<title>[\s\S]*?<\/title>/, '<title>Perfume Decants India | IRAM Perfume</title>');
+  out = out.replace(/<title>[\s\S]*?<\/title>/, '<title>Perfume Decants in Delhi & India | IRAM Perfume</title>');
   out = out.replace(
     /<meta name="description" content="[^"]*"/,
-    '<meta name="description" content="Perfume decants in India from 4ml to 30ml, across designer, Middle Eastern and Indian brands. Prices from \u20b979; free shipping over \u20b9' + FREE_SHIP_MIN + ' on ' + FREE_SHIP_MIN_QTY + '+ decants."'
+    '<meta name="description" content="Perfume decants delivered to Delhi NCR & across India, 4ml to 30ml, designer and Middle Eastern brands. From ' + rupees(Math.min(...products.map(p => { const v = Object.keys(p.statusPerSize).filter(k => p.statusPerSize[k] === 'ok' && p.prices[k]); return v.length ? Math.min(...v.map(k => p.prices[k])) : Infinity; }))) + '; free shipping over \u20b9' + FREE_SHIP_MIN + ' on ' + FREE_SHIP_MIN_QTY + '+ decants."'
   );
 
   // 1b) catalogue count strings. These three are static markup that nothing else
@@ -1685,7 +1685,7 @@ function editHomepage(products, faqHtml, articlesHtml) {
   out = replaceJsonType(out, 'WebSite', websiteSchema);
 
   // 2c) homepage H1: keep the brand but add the primary keyword (one H1 per page)
-  const h1Rich = '<h1>Perfume Decants in India <span class="h1-sub">Designer, Middle Eastern &amp; Indian, 4ml to 30ml</span></h1>';
+  const h1Rich = '<h1>Perfume Decants in India <span class="h1-sub">Designer, Middle Eastern &amp; Indian, 4ml to 30ml, delivered to Delhi NCR</span></h1>';
   out = out.replace(/<h1>[^<]*(?:<span class="h1-sub">[\s\S]*?<\/span>)?<\/h1>/, h1Rich);
 
   // 4) FAQPage schema + visible FAQ + articles strip (idempotent markers)
