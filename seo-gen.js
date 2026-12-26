@@ -341,6 +341,9 @@ const PAGE_CSS = [
   '*{box-sizing:border-box;margin:0;padding:0}',
   'body{font-family:var(--font-ui);background:var(--bg-page);color:var(--text-primary);line-height:1.6;-webkit-font-smoothing:antialiased}',
   '.wrap{max-width:1200px;margin:0 auto;padding:34px clamp(18px,4vw,48px) 72px}',
+  '.article{max-width:760px;margin:0 auto}',
+  '.article table{width:100%;border-collapse:collapse;font-size:14px}',
+  '.article .card{overflow-x:auto;-webkit-overflow-scrolling:touch}',
   '.top{display:flex;align-items:center;gap:16px;justify-content:space-between;flex-wrap:wrap;border-bottom:2px solid var(--accent-brand);padding-bottom:18px;margin-bottom:24px}',
   '.top a{color:var(--accent-link);text-decoration:none;font-weight:650;font-size:14px}',
   '.brand-chip{font:700 12px var(--font-ui);text-transform:uppercase;letter-spacing:.12em;color:var(--accent-link)}',
@@ -367,7 +370,13 @@ const PAGE_CSS = [
   'details.qa summary{cursor:pointer;font-weight:650;font-size:15px;color:var(--text-heading)}',
   'details.qa p{margin-top:8px;font-size:14px;color:var(--text-body)}',
   '.muted{color:var(--muted);font-size:13px}',
-  '.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}',
+  '.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}',
+  '.rel-card{display:flex;flex-direction:column;gap:5px;padding:8px}',
+  '.rel-media{display:grid;place-items:center;width:100%;aspect-ratio:1/1;padding:12px;border-radius:var(--ds-radius-chip);background:var(--ds-black);overflow:hidden;box-sizing:border-box}',
+  '.rel-media img{width:100%;height:100%;object-fit:contain;object-position:center}',
+  '.rel-card b{font-size:13px;line-height:1.3;color:var(--text-heading);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}',
+  '.rel-card .muted{font-size:10.5px}',
+  '.rel-card small{font-size:12px;font-weight:800;color:var(--text-heading)}',
   '.rel{background:var(--bg-surface);border:1px solid var(--border-default);border-radius:var(--ds-radius-card);padding:14px 16px;text-decoration:none;color:var(--text-primary);font-size:14px;display:block;box-shadow:var(--shadow-sm);transition:transform .18s,border-color .18s}.rel:hover{transform:translateY(-2px);border-color:var(--accent-brand)}',
   '.frag-page-add{border:0;border-radius:var(--ds-radius-chip);padding:8px 12px;background:#2e7d32;color:#fff;font:700 12px/1.2 system-ui,sans-serif;cursor:pointer;white-space:nowrap}.frag-page-add:hover{background:#1b5e20}.frag-page-added{background:#1a1a2e!important}',
   '.desktop-cart-count{display:grid;place-items:center}',
@@ -577,7 +586,12 @@ function brandPage(brand, items, allBrands) {
   const cards = items.map(pr => {
     const mm = minMax(pr);
     const status = pr.status === 'soldout' ? 'SOLD OUT' : pr.status === 'coming' ? 'COMING SOON' : '';
-    return '<a class="rel" href="../fragrance/' + pr.slug + '.html"><b>' + esc(pr.name) + '</b>'
+    const hasWebp = fs.existsSync(path.join(ROOT, 'images', 'bottles', pr.slug + '.webp'));
+    const hasPng = fs.existsSync(path.join(ROOT, 'images', 'bottles', pr.slug + '.png'));
+    const img = (hasWebp || hasPng)
+      ? '<span class="rel-media"><img src="../images/bottles/' + pr.slug + (hasWebp ? '.webp' : '.png') + '" alt="" loading="lazy"></span>'
+      : '';
+    return '<a class="rel rel-card" href="../fragrance/' + pr.slug + '.html">' + img + '<b>' + esc(pr.name) + '</b>'
       + '<span class="muted">' + esc(pr.gender || 'Fragrance') + (status ? ' \u00b7 ' + status : '') + '</span>'
       + '<small>from ' + rupees(mm.min) + '</small></a>';
   }).join('');
@@ -685,16 +699,18 @@ function buildArticle(a, innerBody, faqs, pub, mod) {
     ] },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(([q, x]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: x } })) }
   ];
-  const body = '<div class="top"><div><div class="brand-chip">IRAM PERFUME \u00b7 GUIDES</div><h1>' + esc(a.title) + '</h1></div><a href="/">\u2190 Full collection</a></div>'
+  const body = '<div class="article"><div class="top"><div><div class="brand-chip">IRAM PERFUME \u00b7 GUIDES</div><h1>' + esc(a.title) + '</h1></div><a href="/">\u2190 Full collection</a></div>'
     + '<p class="lead">' + esc(a.desc) + '</p>' + innerBody
     + '<div class="cta"><h3>Shop the Selection</h3><p>Browse the full decant catalogue \u2014 ' + FREE_SHIP_ABOVE + '.</p><a class="btn" href="/">View All Fragrances</a><a class="btn ghost" href="https://wa.me/' + PHONE_TEL.replace('+', '') + '">WhatsApp Us</a></div>'
-    + '<div class="foot">IRAM Perfume \u00b7 ' + esc(PHONE_DISPLAY) + ' \u00b7 <a href="mailto:' + EMAIL + '">' + EMAIL + '</a></div>';
+    + '<div class="foot">IRAM Perfume \u00b7 ' + esc(PHONE_DISPLAY) + ' \u00b7 <a href="mailto:' + EMAIL + '">' + EMAIL + '</a></div></div>';
   return pageShell({ title: a.title, desc: a.desc, canonical: a.url, body, schema, og: { iconPath: '../favicon.png', type: 'article', image: siteUrl('og-image.jpg'), published: pub, modified: mod } });
 }
 function productGrid(list) {
   return '<div class="grid">' + list.map((pr, i) => {
     const rm = minMax(pr);
-    return '<a class="rel" href="../fragrance/' + pr.slug + '.html"><small>' + (i + 1) + '.</small> <b>' + esc(pr.name) + '</b><span class="muted">by ' + esc(pr.brand) + '</span><small>Decants from ' + rupees(rm.min) + '</small></a>';
+    const hasWebp = fs.existsSync(path.join(ROOT, 'images', 'bottles', pr.slug + '.webp'));
+    const img = hasWebp ? '<span class="rel-media"><img src="../images/bottles/' + pr.slug + '.webp" alt="" loading="lazy"></span>' : '';
+    return '<a class="rel rel-card" href="../fragrance/' + pr.slug + '.html">' + img + '<b>' + esc(pr.name) + '</b><span class="muted">by ' + esc(pr.brand) + '</span><small>Decants from ' + rupees(rm.min) + '</small></a>';
   }).join('') + '</div>';
 }
 function faqBox(faqs) {
