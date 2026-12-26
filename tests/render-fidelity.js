@@ -38,8 +38,12 @@ for (let i = 0; i < 2; i++) {
     .replace(/ data-price="\d+"/g, '')
     .replace(/ data-pid="[^"]*"/g, '');
   const rows = (a[i].match(/class="frag-cell"/g) || []).length;
-  if (stripped === a[i]) {
-    console.log('tbody' + i + ': EXACT MATCH (' + rows + ' product rows)');
+  // order-insensitive row-set comparison (seo-gen now puts in-stock first, sold out last)
+  var splitRows = function(tb){ return (tb.match(/<tr[\s>][\s\S]*?<\/tr>/g) || []).map(function(r){ return r.replace(/<td class="brand-cell"[^>]*>[\s\S]*?<\/td>/, '').replace(/^<tr class="brand-sep">/, '<tr>'); }).sort(); };
+  var aRows = splitRows(a[i]), bRows = splitRows(stripped);
+  var sameSet = aRows.length === bRows.length && aRows.every(function(r,k){ return r === bRows[k]; });
+  if (sameSet) {
+    console.log('tbody' + i + ': EXACT MATCH (row set, ' + rows + ' product rows)');
   } else {
     bad++;
     const n = Math.min(stripped.length, a[i].length);

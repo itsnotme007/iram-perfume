@@ -1407,6 +1407,10 @@ function cheapestPrice(pr) {
   }
   return cheapest !== null ? cheapest : any;
 }
+function statusRank(pr) { return pr.status === 'soldout' ? 2 : pr.status === 'coming' ? 1 : 0; }
+function sortByStatusStable(list) {
+  return list.map((pr, i) => ({ pr, i })).sort((a, b) => statusRank(a.pr) - statusRank(b.pr) || a.i - b.i).map((x) => x.pr);
+}
 function renderTbody(cat) {
   const list = products.filter((p) => p.cat === cat);
   if (!list.length) throw new Error('renderTbody: no products for ' + cat);
@@ -1418,6 +1422,7 @@ function renderTbody(cat) {
   }
   const rows = [];
   for (const b of blocks) {
+    b.items = sortByStatusStable(b.items);
     b.items.forEach((pr, i) => {
       let tr = '<tr' + (i === 0 ? ' class="brand-sep"' : '') + '>';
       if (i === 0) {
@@ -1457,7 +1462,16 @@ function renderTbody(cat) {
 // mirrors the runtime card builder (index.html .table-wrap IIFE) — the builder
 // skips its DOM construction when this static .frag-cards grid is present
 function renderCards(cat) {
-  return products.filter((p) => p.cat === cat).map((pr) => {
+  const list = products.filter((p) => p.cat === cat);
+  const blocks = [];
+  for (const pr of list) {
+    const last = blocks[blocks.length - 1];
+    if (last && last.brand === pr.brand) last.items.push(pr);
+    else blocks.push({ brand: pr.brand, items: [pr] });
+  }
+  const ordered = [];
+  for (const b of blocks) for (const pr of sortByStatusStable(b.items)) ordered.push(pr);
+  return ordered.map((pr) => {
     const isSO = pr.status === 'soldout';
     const isCS = pr.status === 'coming';
     const gTag = pr.gender || '';

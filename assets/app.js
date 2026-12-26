@@ -937,6 +937,12 @@ try{(function(){
     }
     return cost;
   }
+  function pcStatusRank(el){
+    // featured order: in-stock first, coming soon next, sold out last
+    var st=el.getAttribute('data-status');
+    if(!st){ var d=(window._products||{})[el.getAttribute('data-pid')]; if(d)st=d.isSoldOut?'soldout':d.isComingSoon?'coming':'instock'; }
+    return st==='soldout'?2:st==='coming'?1:0;
+  }
   function pcCompare(mode){
     return function(a,b){
       if(mode==='low')return (a._pcCost===null?1e9:a._pcCost)-(b._pcCost===null?1e9:b._pcCost);
@@ -978,7 +984,14 @@ try{(function(){
     for(var gi=0;gi<parents.length;gi++){
       for(var ri=0;ri<groups[gi].length;ri++)parents[gi].appendChild(groups[gi][ri]);
     }
-    if(mode==='featured')return;
+    if(mode==='featured'){
+      for(var gi2=0;gi2<groups.length;gi2++){
+        var rows=groups[gi2];
+        var before={}; rows.forEach(function(r,i){before[r]=i});
+        rows.slice().sort(function(a,b){return (pcStatusRank(a)-pcStatusRank(b))||(before[a]-before[b])}).forEach(function(r){parents[gi2].appendChild(r)});
+      }
+      return;
+    }
     var products=[];
     orig.forEach(function(e){
       var cell=e.row.querySelector('.frag-cell');
@@ -1010,7 +1023,8 @@ try{(function(){
         c._pcAdded=c.getAttribute('data-added')||'';
       });
       if(mode==='featured'){
-        cards.forEach(function(c){c.style.order=''});
+        var idx={}; cards.forEach(function(c,i){idx[c]=i});
+        cards.slice().sort(function(a,b){return (pcStatusRank(a)-pcStatusRank(b))||(idx[a]-idx[b])}).forEach(function(c,i){c.style.order=i});
       }else{
         cards.sort(cmp);
         cards.forEach(function(c,i){c.style.order=i});
