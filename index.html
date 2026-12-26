@@ -2718,7 +2718,7 @@ document.querySelectorAll('.frag-card').forEach(function(card){
 });
 brandTrack.innerHTML=html;
 })()}catch(e){}
-try{(function(){
+function __buildFeatRail(){try{
 var featRail=document.getElementById('featuredRail'),featTrack=document.getElementById('featuredTrack');
 if(!featRail||!featTrack)return;
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
@@ -2752,7 +2752,8 @@ if(featPicks.length>=4){
   }).join('');
   featRail.hidden=false;
 }
-})()}catch(e){}
+}catch(e){}}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',__buildFeatRail)}else{__buildFeatRail()}
 </script>
 
 <div class="section-heading">Indian</div>
