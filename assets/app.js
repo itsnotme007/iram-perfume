@@ -422,7 +422,7 @@ try{(function(){
         +'<button type="button" class="card-frag-name pc-name" data-open>'+esc(fName)+'</button>'
         +slotHtml
         +'<div class="pc-price-line'+(minIdx>=0?' pc-has-range':'')+'">'
-        +'<span class="pc-from">'+(minIdx>=0?'<span class="pc-fsz">'+szLabels[minIdx]+'</span>':'')+'<span class="pc-fw">from</span> <b>'+fmt(minAvail)+'</b></span>'
+        +(minIdx>=0?'<span class="pc-from"><span class="pc-fsz">'+szLabels[minIdx]+'</span><span class="pc-fw">from</span> <b>'+fmt(minAvail)+'</b></span>':'')
         +(available[5]?'<span class="pc-30">30ml '+fmt(prices[5])+'</span>':'')
         +(nAvail>1?'<span class="pc-rmax">'+szLabels[maxIdx]+' <b>'+fmt(prices[maxIdx])+'</b></span>':'')
         +'</div>'

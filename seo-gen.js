@@ -1497,7 +1497,7 @@ function renderCards(cat) {
       + '<button type="button" class="card-frag-name pc-name" data-open>' + cardEsc(pr.name) + '</button>'
       + slotHtml
       + '<div class="pc-price-line' + (minIdx >= 0 ? ' pc-has-range' : '') + '">'
-      + '<span class="pc-from">' + (minIdx >= 0 ? '<span class="pc-fsz">' + SIZES6[minIdx] + 'ml</span>' : '') + '<span class="pc-fw">from</span> <b>' + fmt(minAvail) + '</b></span>'
+      + (minIdx >= 0 ? '<span class="pc-from">' + '<span class="pc-fsz">' + SIZES6[minIdx] + 'ml</span>' + '<span class="pc-fw">from</span> <b>' + fmt(minAvail) + '</b></span>' : '')
       + (available[5] ? '<span class="pc-30">30ml ' + fmt(prices[5]) + '</span>' : '')
       + (nAvail > 1 ? '<span class="pc-rmax">' + SIZES6[maxIdx] + 'ml <b>' + fmt(prices[maxIdx]) + '</b></span>' : '')
       + '</div>'

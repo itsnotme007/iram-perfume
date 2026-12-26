@@ -95,8 +95,8 @@
   .frag-card .pc-add{width:auto;align-self:stretch;min-height:40px;margin:auto 14px 14px;border:none;border-radius:9px;background:linear-gradient(180deg,#e0b961,#c79a3d);color:#1d1608;font:800 12.5px var(--font-ui);letter-spacing:.02em}
   .frag-card .pc-add:hover{background:linear-gradient(180deg,#eac674,#d2a74a)}
   .frag-card .pc-add:focus-visible{outline:2px solid #e4c470;outline-offset:2px}
-  .frag-card .pc-add-so{background:transparent;border:1px solid rgba(240,110,130,.55);color:#ff9aa8;cursor:not-allowed}
-  .frag-card .pc-add-cs{background:transparent;border:1px solid rgba(110,200,140,.5);color:#8fdcae;cursor:not-allowed}
+  .frag-card .pc-add-so{background:transparent;border:1px solid rgba(140,140,140,.55);color:#9a9a9a;cursor:not-allowed}
+  .frag-card .pc-add-cs{background:transparent;border:1px solid rgba(140,140,140,.55);color:#9a9a9a;cursor:not-allowed}
   .frag-card.pc-sold{background:linear-gradient(180deg,#15161d,#111218);border-color:rgba(255,255,255,.08)}
   .frag-card.pc-sold:hover{border-color:rgba(255,255,255,.16)}
   .frag-card.pc-sold .card-brand-name,.frag-card.pc-sold .card-frag-name,.frag-card.pc-sold .pc-name,.frag-card.pc-sold .card-inspired,.frag-card.pc-sold .pc-price-line,.frag-card.pc-sold .pc-from b,.frag-card.pc-sold .card-links a{color:#8b857a}
