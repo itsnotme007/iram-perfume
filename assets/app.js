@@ -1,4 +1,158 @@
 
+// Builds the catalogue table rows from window.__PRODUCTS. The static HTML ships
+// only <tbody data-cat="..."></tbody> (Task 8: keep index.html light). Runs
+// before the filter / cart / sort IIFEs (they read the rows).
+(function () {
+  var SZ6 = ['4', '7.5', '10', '20', '30'];
+  var SZ_LBL = ['4ml', '7.5ml', '10ml', '20ml', '30ml'];
+  var SRCS = ['scent', 'season', 'occasion', 'time', 'weather', 'mood', 'family'];
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function num(n) { return Number(n).toLocaleString('en-IN'); }
+  function cheapest(p) {
+    var c = null, any = null;
+    for (var i = 0; i < SZ6.length; i++) {
+      var k = SZ6[i], v = p.prices[k];
+      if (!v) continue;
+      if (any === null || v < any) any = v;
+      if (p.statusPerSize[k] !== 'ok') continue;
+      if (c === null || v < c) c = v;
+    }
+    return c !== null ? c : any;
+  }
+  function build(cat) {
+    var list = (window.__PRODUCTS || []).filter(function (p) { return p.cat === cat; });
+    var blocks = [];
+    list.forEach(function (p) {
+      var last = blocks[blocks.length - 1];
+      if (last && last.brand === p.brand) last.items.push(p);
+      else blocks.push({ brand: p.brand, items: [p] });
+    });
+    var rows = [];
+    blocks.forEach(function (b) {
+      // in-stock first, coming next, sold out last (stable)
+      var rank = function (x) { return x.status === 'soldout' ? 2 : x.status === 'coming' ? 1 : 0; };
+      b.items = b.items.map(function (x, i) { return { x: x, i: i }; })
+        .sort(function (a, c) { return (rank(a.x) - rank(c.x)) || (a.i - c.i); })
+        .map(function (o) { return o.x; });
+      b.items.forEach(function (p, idx) {
+        var h = '<tr' + (idx === 0 ? ' class="brand-sep"' : '') + '>';
+        if (idx === 0) {
+          h += '<td class="brand-cell" rowspan="' + b.items.length + '">'
+            + (p.brandImg ? '<img src="' + esc(String(p.brandImg).replace(/\.png$/, '.webp')) + '" alt="' + esc(b.brand) + '" style="background:#fff;padding:2px;border-radius:4px">' : '')
+            + esc(b.brand) + '</td>';
+        }
+        var price = cheapest(p);
+        h += '<td class="frag-cell"';
+        SRCS.forEach(function (a) { if (p[a]) h += ' data-' + a + '="' + esc(p[a]) + '"'; });
+        if(p.added) h += ' data-added="' + esc(p.added) + '"';
+        h += ' data-brand="' + esc(p.brand) + '"';
+        if (price !== null) h += ' data-price="' + price + '"';
+        h += ' data-pid="' + esc(p.key) + '">'
+          + '<a href="fragrance/' + esc(p.slug) + '.html" style="text-decoration:none;color:inherit">' + esc(p.name) + '</a>';
+        if (p.gender) h += '<span class="tag tag-' + esc(p.gender.toLowerCase()) + '">' + esc(p.gender) + '</span>';
+        if (p.status === 'soldout') h += '<span class="tag" style="background:#e94560;color:#fff;margin-left:6px">SOLD OUT</span>';
+        else if (p.status === 'coming') h += '<span class="tag" style="background:#2e7d32;color:#fff;margin-left:6px">COMING SOON</span>';
+        h += '</td>';
+        SZ6.forEach(function (k, i) {
+          var st = p.statusPerSize[k], v = p.prices[k];
+          var body = v == null ? '\u2014'
+            : st === 'struck' ? '<s class="u-price">' + num(v) + '</s>'
+            : st === 'coming' ? '<span class="u-price">' + num(v) + '</span>'
+            : String(num(v));
+          h += '<td class="size-cell">' + (i === 5 ? '<strong>' + body + '</strong>' : body) + '</td>';
+        });
+        h += '<td class="inspired-cell">' + (p.inspired || '') + '</td>';
+        h += '<td class="links-cell">' + (p.links || '') + '</td>';
+        h += '</tr>';
+        rows.push(h);
+      });
+    });
+    return rows.join('\n');
+  }
+  function ensure() {
+    var done = false;
+    document.querySelectorAll('tbody[data-cat]').forEach(function (tb) {
+      if (tb.getAttribute('data-built') === '1') return;
+      var cat = tb.getAttribute('data-cat');
+      tb.innerHTML = build(cat);
+      tb.setAttribute('data-built', '1');
+      done = true;
+    });
+    return done;
+  }
+  function hydrateCards(){
+    var list=(window.__PRODUCTS||[]);
+    var byKey={};
+    list.forEach(function(p){byKey[p.key]=p});
+    document.querySelectorAll('.frag-card[data-pid]').forEach(function(c){
+      var p=byKey[c.getAttribute('data-pid')];
+      if(!p)return;
+      ['scent','season','occasion','time','weather','mood','family'].forEach(function(a){
+        if(p[a]&&!c.getAttribute('data-'+a))c.setAttribute('data-'+a,p[a]);
+      });
+      if(p.brand&&!c.getAttribute('data-brand'))c.setAttribute('data-brand',p.brand);
+      if(p.gender&&!c.getAttribute('data-gender'))c.setAttribute('data-gender',p.gender);
+      if(p.added&&!c.getAttribute('data-added'))c.setAttribute('data-added',p.added);
+      if(!c.getAttribute('data-price')){
+        var sz=['4','7.5','10','20','30'],best=null,any=null;
+        sz.forEach(function(k){var v=p.prices[k];if(!v)return;if(any===null||v<any)any=v;if(p.statusPerSize[k]!=='ok')return;if(best===null||v<best)best=v});
+        var pr=best!==null?best:any;
+        if(pr!==null)c.setAttribute('data-price',String(pr));
+      }
+      // price line (was shipped per card; rebuilt from __PRODUCTS)
+      var pl=c.querySelector('.pc-price-line[data-price-line]');
+      if(pl){
+        var SZ=['4','7.5','10','20','30'];
+        var avail=SZ.map(function(k){return p.statusPerSize[k]==='ok'});
+        var vals=SZ.map(function(k){return p.prices[k]||0});
+        var minAvail=null,minIdx=-1,maxIdx=-1,nAvail=0;
+        for(var i2=0;i2<vals.length;i2++){if(avail[i2]){if(minAvail===null||vals[i2]<minAvail)minAvail=vals[i2];if(minIdx<0)minIdx=i2;maxIdx=i2;nAvail++}}
+        var fmtR=function(n){return n?('\u20B9'+Number(n).toLocaleString('en-IN')):''};
+        var h='';
+        if(minIdx>=0)h+='<span class="pc-from"><span class="pc-fsz">'+SZ[minIdx]+'ml</span><span class="pc-fw">from</span> <b>'+fmtR(minAvail)+'</b></span>';
+        if(avail[5])h+='<span class="pc-30">30ml '+fmtR(vals[5])+'</span>';
+        if(nAvail>1)h+='<span class="pc-rmax">'+SZ[maxIdx]+'ml <b>'+fmtR(vals[maxIdx])+'</b></span>';
+        pl.innerHTML=h;
+        if(minIdx>=0)pl.classList.add('pc-has-range');
+      }
+      // slot: inspired-by or family
+      var slot=c.querySelector('.pc-inspired[data-slot]');
+      if(slot){
+        var iText=String(p.inspired||'').replace(/\s+/g,' ').trim();
+        var fam=String(p.family||'').split(',').slice(0,2).join(' \u00b7 ');
+        var showInsp=!!(iText&&iText.length>1&&iText!=='Original');
+        var txt=showInsp?iText:fam;
+        if(txt){
+          slot.innerHTML=(showInsp?'&#8618; ':'')+txt.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+          if(showInsp)slot.setAttribute('title','Reminds me of: '+iText);
+        }
+      }
+      var lk=c.querySelector('.card-links[data-links]');
+      if(lk&&p.links&&!lk.firstChild)lk.innerHTML=p.links;
+    });
+  }
+  hydrateCards();
+  window.__buildTables = ensure;
+  // Build immediately on every viewport: filters, the cart registry, the sort
+  // and the price slider all read the .frag-cell rows even on mobile (the
+  // table itself is just CSS-hidden there).
+  ensure();
+  // and when the user switches to table view
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (t && t.closest && t.closest('[data-catalogue-view]')) {
+      if (t.closest('[data-catalogue-view="table"]')) ensure();
+    }
+  });
+  if (window.matchMedia) {
+    var mq = window.matchMedia('(min-width: 1024px)');
+    if (mq.addEventListener) mq.addEventListener('change', function () { if (mq.matches) ensure(); });
+  }
+})();
+
 try{(function(){var NEW_MS=window.IRAM_NEW_DAYS_MS||7*864e5;var now=new Date();document.querySelectorAll('.frag-cell[data-added]').forEach(function(c){var added=new Date(c.getAttribute('data-added'));if(now-added<NEW_MS&&!c.querySelector('.tag-new')){var t=document.createElement('span');t.className='tag tag-new';t.textContent='NEW';c.appendChild(t)}else if(now-added>=NEW_MS){c.removeAttribute('data-added')}});document.querySelectorAll('.frag-card[data-added]').forEach(function(card){var added=new Date(card.getAttribute('data-added')),fresh=!isNaN(added)&&(now-added)<NEW_MS;var badge=card.querySelector('.pc-badge-new');if(fresh){if(!badge){var b=document.createElement('span');b.className='pc-badge pc-badge-new';b.textContent='NEW';var media=card.querySelector('.pc-media');if(media){var w=media.querySelector('.pc-wish');media.insertBefore(b,w||null)}}card.classList.add('pc-new')}else{if(badge)badge.remove();card.removeAttribute('data-added');card.classList.remove('pc-new')}})})();}catch(e){console.warn('NEW tag init failed:',e)}
 
 try{(function(){
@@ -2799,10 +2953,32 @@ try{(function(){
   var list=document.getElementById('threeMlList');
   var sec=document.getElementById('threeMl');
   if(!btn||!list||!sec)return;
+  function esc3(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+  function num3(n){return Number(n).toLocaleString('en-IN')}
+  function ensureRows(){
+    var grid=document.getElementById('threeMlGrid');
+    if(!grid||grid.getAttribute('data-built')==='1')return;
+    var out='';
+    (window.__PRODUCTS||[]).forEach(function(p){
+      var price=p.prices&&p.prices['4'];
+      if(!price)return;
+      var st=(p.statusPerSize&&p.statusPerSize['4'])||'ok';
+      var fmt='\u20B9'+num3(price);
+      var html=fmt;
+      if(st==='struck')html='<s>'+fmt+'</s>';
+      else if(st==='coming')html='<span class="three-ml-soon">'+fmt+'</span>';
+      var off=(st==='struck'||st==='coming')?' three-ml-off':'';
+      out+='<div class="three-ml-row'+off+'"><span class="three-ml-name"><b>'+esc3(p.brand)+'</b> '+esc3(p.name)+'</span><span class="three-ml-price">'+html+'</span></div>';
+    });
+    grid.innerHTML=out;
+    grid.setAttribute('data-built','1');
+    btn.textContent='Show all '+grid.querySelectorAll('.three-ml-row').length+' fragrances';
+  }
   function setOpen(open){
+    if(open)ensureRows();
     list.classList.toggle('three-ml-open',open);
     btn.setAttribute('aria-expanded',open?'true':'false');
-    btn.textContent=open?'Show less':'Show all '+list.querySelectorAll('.three-ml-row').length+' fragrances';
+    if(!open)btn.textContent='Show all '+list.querySelectorAll('.three-ml-row').length+' fragrances';
   }
   btn.addEventListener('click',function(){setOpen(!list.classList.contains('three-ml-open'))});
   document.addEventListener('click',function(e){

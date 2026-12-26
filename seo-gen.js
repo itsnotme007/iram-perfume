@@ -96,13 +96,14 @@ const itemListBlock = blocks.find(b => { try { return JSON.parse(b[1]).hasOwnPro
 // table instead of products.json).
 const DATA_FILE = path.join(ROOT, 'products.json');
 const makeData = process.argv.includes('--make-data');
-let products = [];
-if (!makeData) {
-  if (!fs.existsSync(DATA_FILE)) throw new Error('products.json missing — run: node seo-gen.js --make-data once');
-  products = JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'));
-  // Do not trust persisted absolute URLs when the site's origin changes.
-  for (const pr of products) pr.url = siteUrl('fragrance/' + pr.slug + '.html');
+if (makeData) {
+  throw new Error('--make-data is disabled: products.json is the sole source of truth (the static catalogue table no longer ships rows).');
 }
+let products = [];
+if (!fs.existsSync(DATA_FILE)) throw new Error('products.json missing — it is the source of truth');
+products = JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'));
+// Do not trust persisted absolute URLs when the site's origin changes.
+for (const pr of products) pr.url = siteUrl('fragrance/' + pr.slug + '.html');
 // catalogue tbody regions — also used by editHomepage (anchor wrapping),
 // so they are computed whether or not we re-snapshot products.json
 const catStart = s.indexOf('<div class="section-heading">Designer');
@@ -111,7 +112,7 @@ const catStart = s.indexOf('<div class="section-heading">Designer');
 // always present, and always after both tables / card grids / 3ml list)
 const catEnd = s.indexOf('<!--ARTICLES-->');
 const catRaw = s.slice(catStart, catEnd > -1 ? catEnd : catStart + 400000);
-const tbodyMarks = [...catRaw.matchAll(/<tbody>/g)].map(m => ({ start: m.index + catStart }));
+const tbodyMarks = [...catRaw.matchAll(/<tbody[ >]/g)].map(m => ({ start: m.index + catStart }));
 const tbodyEnds = [...catRaw.matchAll(/<\/tbody>/g)].map(m => ({ end: m.index + '</tbody>'.length + catStart }));
 if (tbodyMarks.length !== 3 || tbodyEnds.length !== 3) throw new Error('Expected exactly 3 <tbody> in catalogue, got ' + tbodyMarks.length + '/' + tbodyEnds.length);
   const REGIONS = [
@@ -120,104 +121,8 @@ if (tbodyMarks.length !== 3 || tbodyEnds.length !== 3) throw new Error('Expected
   { start: tbodyMarks[2].start, end: tbodyEnds[2].end }
 ];
 
-if (makeData) {
-const sects = [];
-let p = s.indexOf('<div class="section-heading">');
-while (p > -1) {
-  const m = /<div class="section-heading">([^<]+)<\/div>/.exec(s.slice(p, p + 120));
-  if (m) sects.push({ name: m[1], idx: p + m.index });
-  p = s.indexOf('<div class="section-heading">', p + 1);
-}
-const sectionAt = idx => {
-  let cur = null;
-  for (const sc of sects) { if (sc.idx < idx) cur = sc.name; else break; }
-  return cur;
-};
+{ /* --make-data disabled (products.json is the only source) */ }
 
-const tbodyNew = [];
-
-for (const reg of REGIONS) {
-  const raw = s.slice(reg.start, reg.end);
-  const trs = raw.split(/(?=<tr[ >])/).filter(x => x.startsWith('<tr'));
-  let brand = null, brandRow = null;
-  for (const tr of trs) {
-    if (tr.includes('class="brand-cell"')) {
-      const bm = /class="brand-cell"[^>]*>\s*(?:<img[^>]*src="([^"]+)"[^>]*alt="([^"]*)"[^>]*>)?\s*([^<]+?)<\/td>/.exec(tr);
-      brand = bm ? (bm[2] || bm[3]).trim() : (bm ? bm[3] || '' : '');
-      brand = brand.replace(/^\s+|\s+$/g, '');
-      brandRow = bm ? { img: bm[1], name: (bm[2] || bm[3] || '').trim() } : null;
-      if (brandRow) brand = brandRow.name;
-    }
-    if (!tr.includes('class="frag-cell"')) { tbodyNew.push(tr); continue; }
-
-    const cell = /<td class="frag-cell"[^>]*>([\s\S]*?)<\/td>/.exec(tr)[1];
-    const openTag = /<td class="frag-cell"[^>]*>/.exec(tr)[0];
-    const data = {};
-    for (const a of ['scent', 'season', 'occasion', 'time', 'weather', 'mood', 'family', 'added']) {
-      const m = new RegExp('data-' + a + '="([^"]*)"').exec(openTag);
-      if (m) data[a] = m[1];
-    }
-    const nameM = /<td class="frag-cell"[^>]*>(?:<a[^>]*>)?([^<]+?)(?:<\/a>)?(?=<span|<\/td>)/.exec(tr);
-    const name = nameM ? nameM[1].trim() : null;
-    if (!name) { tbodyNew.push(tr); continue; }
-    if (!brandRow) throw new Error('row without brand for ' + name + ' — pass 1 needs brand-sep first');
-
-    const sizeCells = [...tr.matchAll(/<td class="size-cell">([\s\S]*?)<\/td>/g)].map(m => m[1]);
-    if (sizeCells.length !== 6) throw new Error('expected 6 sizes for ' + name + ', got ' + sizeCells.length);
-    const prices = {};
-    const statusPerSize = {};
-    const sizes = ['4', '7.5', '10', '20', '30'];
-    sizes.forEach((k, i) => {
-      const inner = sizeCells[i];
-      prices[k] = num(inner);
-      if (/<s[ >]/.test(inner)) statusPerSize[k] = 'struck';
-      else if (inner.includes('u-price')) statusPerSize[k] = 'coming';
-      else statusPerSize[k] = 'ok';
-    });
-
-    const tagRe = /<span class="tag(?:\s[^"]*)?"[^>]*>([^<]+)<\/span>/g;
-    const tags = [...cell.matchAll(tagRe)].map(m => m[1].trim());
-    const status = tags.includes('SOLD OUT') ? 'soldout' : tags.includes('COMING SOON') ? 'coming' : 'instock';
-    const gender = ['Men', 'Women', 'Unisex'].find(g => tags.includes(g)) || '';
-
-    const inspired = (() => { const m = /<td class="inspired-cell">([\s\S]*?)<\/td>/.exec(tr); return m ? m[1].replace(/<[^>]*>/g, '').trim() : ''; })();
-    const linksRaw = (() => { const m = /<td class="links-cell">([\s\S]*?)<\/td>/.exec(tr); return m ? m[1] : ''; })();
-    const links = linksRaw
-      .replace(/<span class="preview-trigger">[\s\S]*?<\/span>/g, '')
-      .replace(/<\/a><a /g, '</a> <a ');
-
-    const cat = ['Designer', 'Middle Eastern', 'Indian'][REGIONS.indexOf(reg)] || sectionAt(reg.start) || '';
-    const key = (brand || 'x') + '|' + name;
-    products.push({
-      key, brand: brand || '', brandImg: (brandRow.img || '').replace(/\.webp$/, '.png'), name, gender, status,
-      tags: tags.filter(t => !['Men', 'Women', 'Unisex', 'SOLD OUT', 'COMING SOON', 'NEW'].includes(t)),
-      prices, statusPerSize, inspired, links, linksRaw, cat,
-      scent: data.scent || '', season: data.season || '', occasion: data.occasion || '',
-      time: data.time || '', weather: data.weather || '', mood: data.mood || '',
-      family: data.family || '', added: data.added || ''
-    });
-    tbodyNew.push(tr);
-  }
-}
-
-// assign slugs, ensure uniqueness
-const seen = {};
-for (const pr of products) {
-  let slug = slugify(pr.brand + '-' + pr.name);
-  let n = 2, base = slug;
-  while (seen[slug]) slug = base + '-' + n++;
-  seen[slug] = 1;
-  pr.slug = slug;
-  pr.url = siteUrl('fragrance/' + slug + '.html');
-}
-const avail = new Set(['instock']);
-for (const pr of products) {
-  const a = pr.status === 'soldout' ? 'https://schema.org/OutOfStock' : pr.status === 'coming' ? 'https://schema.org/PreOrder' : 'https://schema.org/InStock';
-  pr.availability = a;
-}
-fs.writeFileSync(DATA_FILE, JSON.stringify(products, null, 1) + '\n', 'utf8');
-console.log('wrote products.json:', products.length, '— sourced from the catalogue table');
-}
 
 // ------------------------------------------------------ description builders
 const PHRASE = {
@@ -1457,7 +1362,9 @@ function renderTbody(cat) {
     });
   }
   if (rows.length !== list.length) throw new Error('renderTbody: row count drift for ' + cat);
-  return '<tbody>' + rows.join('\n') + '\n</tbody>';
+  // Task 8: rows are built client-side from window.__PRODUCTS (assets/app.js);
+  // the static HTML ships only the empty tbody + its category.
+  return '<tbody data-cat="' + cat + '"></tbody>';
 }
 // mirrors the runtime card builder (index.html .table-wrap IIFE) — the builder
 // skips its DOM construction when this static .frag-cards grid is present
@@ -1484,19 +1391,14 @@ function renderCards(cat) {
     const famTxt = pr.family ? pr.family.split(',').slice(0, 2).join(' \u00b7 ') : '';
     const showInsp = !!(iText && iText.length > 1 && iText !== 'Original');
     const slotTxt = showInsp ? iText : famTxt;
-    const slotHtml = slotTxt ? '<span class="card-inspired pc-inspired"' + (showInsp ? ' title="Reminds me of: ' + cardEsc(iText) + '"' : '') + '>' + (showInsp ? '&#8618; ' : '') + cardEsc(slotTxt) + '</span>' : '';
+    const slotHtml = '<span class="card-inspired pc-inspired" data-slot></span>';
     let badges = '';
     if (isSO) badges += '<span class="pc-badge pc-badge-so">SOLD OUT</span>';
     else if (isCS) badges += '<span class="pc-badge pc-badge-cs">COMING SOON</span>';
     const price = cheapestPrice(pr);
-    const attrs = ' data-pid="' + pr.key + '" data-product="' + pr.slug + '" data-division="' + cat + '"'
-      + ' data-scent="' + pr.scent + '" data-season="' + pr.season + '" data-occasion="' + pr.occasion
-      + '" data-time="' + pr.time + '" data-weather="' + pr.weather + '" data-mood="' + pr.mood
-      + '" data-family="' + pr.family + '"'
-      + (pr.added ? ' data-added="' + pr.added + '"' : '')
-      + ' data-brand="' + pr.brand + '"'
-      + (price !== null ? ' data-price="' + price + '"' : '')
-      + (gTag ? ' data-gender="' + gTag + '"' : '');
+    // Task 8d: identity attrs stay static; scent/season/.../brand/price/gender
+    // are hydrated client-side from window.__PRODUCTS (assets/app.js).
+    const attrs = ' data-pid="' + pr.key + '" data-product="' + pr.slug + '" data-division="' + cat + '"';
     return '<div class="frag-card' + (isSO ? ' pc-sold' : '') + '"' + attrs + '>'
       + '<div class="pc-media" role="button" tabindex="0" data-open>'
       + '<span class="pc-ph" aria-hidden="true"></span>'
@@ -1508,14 +1410,10 @@ function renderCards(cat) {
       + '</div>'
       + '<div class="card-top">' + (pr.brandImg ? '<img src="' + imgWebp(cardEsc(pr.brandImg)) + '" alt="" class="card-brand-logo"' + imgDims(pr.brandImg) + ' loading="lazy">' : '')
       + '<span class="card-brand-name">' + cardEsc(pr.brand) + '</span></div>'
-      + '<button type="button" class="card-frag-name pc-name" data-open>' + cardEsc(pr.name) + '</button>'
+      + '<a class="card-frag-name pc-name" href="fragrance/' + pr.slug + '.html" data-open>' + cardEsc(pr.name) + '</a>'
       + slotHtml
-      + '<div class="pc-price-line' + (minIdx >= 0 ? ' pc-has-range' : '') + '">'
-      + (minIdx >= 0 ? '<span class="pc-from">' + '<span class="pc-fsz">' + SIZES6[minIdx] + 'ml</span>' + '<span class="pc-fw">from</span> <b>' + fmt(minAvail) + '</b></span>' : '')
-      + (available[5] ? '<span class="pc-30">30ml ' + fmt(prices[5]) + '</span>' : '')
-      + (nAvail > 1 ? '<span class="pc-rmax">' + SIZES6[maxIdx] + 'ml <b>' + fmt(prices[maxIdx]) + '</b></span>' : '')
-      + '</div>'
-      + ((pr.linksRaw || pr.links) ? '<div class="card-links">' + (pr.linksRaw || pr.links) + '</div>' : '')
+      + '<div class="pc-price-line" data-price-line></div>'
+      + '<div class="card-links" data-links></div>'
       + '<button type="button" class="pc-add' + (isSO ? ' pc-add-so' : isCS ? ' pc-add-cs' : '') + '" data-open ' + (isSO || isCS ? 'disabled' : '') + '>'
       + (isSO ? 'SOLD OUT' : isCS ? 'COMING SOON' : 'Add') + '</button>'
       + '</div>';
@@ -1571,20 +1469,9 @@ function renderBestSellers() {
 // Static markup — crawlable and shift-free. No data-brand/data-price/.frag-cell
 // classes: brand counts and price-slider bounds read those from the table.
 function renderThreeMl() {
-  const rows = products.map((pr) => {
-    const price = pr.prices ? pr.prices['4'] : null;
-    if (!price) return '';
-    const st = (pr.statusPerSize && pr.statusPerSize['4']) || 'ok';
-    const fmt = '\u20B9' + rupeePlain(price);
-    let priceHtml = fmt;
-    if (st === 'struck') priceHtml = '<s>' + fmt + '</s>';
-    else if (st === 'coming') priceHtml = '<span class="three-ml-soon">' + fmt + '</span>';
-    const off = (st === 'struck' || st === 'coming') ? ' three-ml-off' : '';
-    return '<div class="three-ml-row' + off + '">'
-      + '<span class="three-ml-name"><b>' + cardEsc(pr.brand) + '</b> ' + cardEsc(pr.name) + '</span>'
-      + '<span class="three-ml-price">' + priceHtml + '</span>'
-      + '</div>';
-  }).join('');
+  // Task 8c: the 4ml price list is built client-side from window.__PRODUCTS
+  // when the user taps its button (see assets/app.js).
+  const rows = '';
   return '<div class="three-ml-section" id="threeMl" hidden>\n'
     + '<div class="section-heading three-ml-title">4ml decant prices</div>\n'
     + '<div class="three-ml" id="threeMlList">\n'
@@ -1745,7 +1632,7 @@ function editHomepage(products, faqHtml, articlesHtml) {
     }
     const newTbody = rebuilt.join('').split('</tbody>').join('');
     const wrapper = '<tbody>' + newTbody + '</tbody>';
-    out = out.replace(raw, wrapper);
+    if (newTbody) out = out.replace(raw, wrapper);
   }
 
   // 7) re-render catalogue tbodies from products.json (rows keep byte-parity
@@ -1801,7 +1688,7 @@ function editHomepage(products, faqHtml, articlesHtml) {
   const appIdx = out.indexOf('<!--APP-->');
   if (appIdx < 0) throw new Error('<!--APP--> anchor not found');
   const slim = products.map((p) => ({
-    key: p.key, brand: p.brand, name: p.name, gender: p.gender, status: p.status,
+    key: p.key, brand: p.brand, brandImg: p.brandImg, name: p.name, gender: p.gender, status: p.status, cat: p.cat, slug: p.slug,
     tags: p.tags, prices: p.prices, statusPerSize: p.statusPerSize,
     inspired: p.inspired, links: p.linksRaw || p.links,
     retailPrice: p.retailPrice, retailLabel: p.retailLabel, retailSize: p.retailSize,
@@ -1811,7 +1698,11 @@ function editHomepage(products, faqHtml, articlesHtml) {
   const pjson = JSON.stringify(slim).split('</').join('<\\/');
   const vialSlim = loadVials().map(v => ({ id: v.id, brand: v.brand, name: v.displayName, size: v.size, price: Number(v.price), status: v.status || 'instock' }));
   const vjson = JSON.stringify(vialSlim).split('</').join('<\\/');
-  const pblock = '<!--PRODUCTS_JSON-->\n<script>window.__PRODUCTS=' + pjson + ';window.__VIALS=' + vjson + ';</script>\n<!--/PRODUCTS_JSON-->\n';
+  // Task 8: the product/vial data lives in assets/products-data.js (loaded with
+  // defer before app.js) instead of inline in index.html.
+  fs.writeFileSync(path.join(ROOT, 'assets/products-data.js'),
+    'window.__PRODUCTS=' + pjson + ';window.__VIALS=' + vjson + ';\n');
+  const pblock = '<!--PRODUCTS_JSON-->\n<script defer src="assets/products-data.js?v=dev"></script>\n<!--/PRODUCTS_JSON-->\n';
   out = out.slice(0, appIdx) + pblock + out.slice(appIdx);
 
   // 10) external asset cache-busters: ?v= = first 12 hex of the file's sha256,
@@ -1821,13 +1712,17 @@ function editHomepage(products, faqHtml, articlesHtml) {
   if (!/src="config\.js\?v=/.test(out)) {
     const appTag = /<script src="assets\/app\.js\?v=[0-9a-z]+"><\/script>/;
     if (!appTag.test(out)) throw new Error('app.js tag missing (re-run extraction?)');
-    out = out.replace(appTag, '<script src="config.js?v=' + hashOf('config.js') + '"></script>\n$&');
+    out = out.replace(appTag, '<script defer src="config.js?v=' + hashOf('config.js') + '"></script>\n<script defer src="assets/app.js?v=' + hashOf('assets/app.js') + '"></script>');
   }
+  // products-data.js is deferred earlier in the document; if app.js is still a
+  // blocking script (pre-existing markup), defer it so it runs after the data.
+  out = out.replace(/<script src="assets\/app\.js\?v=([0-9a-z]+)"><\/script>/, '<script defer src="assets/app.js?v=$1"></script>');
+  out = out.replace(/<script src="config\.js\?v=([0-9a-z]+)"><\/script>/, '<script defer src="config.js?v=$1"></script>');
   // desktop.css needs its version tag added once (it shipped unversioned), then
   // it is re-hashed with the rest so a CSS fix is never masked by a cached copy.
   const dcssTag = /<link rel="stylesheet" href="assets\/desktop\.css(?!\?v=)">/;
   if (dcssTag.test(out)) out = out.replace(dcssTag, '<link rel="stylesheet" href="assets/desktop.css?v=dev">');
-  for (const file of ['config.js', 'assets/app.css', 'assets/desktop.css', 'assets/app.js']) {
+  for (const file of ['config.js', 'assets/app.css', 'assets/desktop.css', 'assets/products-data.js', 'assets/app.js']) {
     const v = hashOf(file);
     const re = new RegExp('((?:href|src)="' + file.replace(/\//g, '\\/') + '\\?v=)[0-9a-z]+(")');
     if (!re.test(out)) throw new Error('asset reference missing for ' + file + ' (re-run extraction?)');

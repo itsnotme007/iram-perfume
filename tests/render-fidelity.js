@@ -21,7 +21,7 @@ function tbodies(html) {
   const catStart = html.indexOf('<div class="section-heading">Designer');
   const catEnd = html.indexOf('<!--ARTICLES-->', catStart);
   if (catStart < 0 || catEnd < 0) { console.error('catalogue region not found'); process.exit(2); }
-  return [...html.slice(catStart, catEnd).matchAll(/<tbody>[\s\S]*?<\/tbody>/g)].map((m) => m[0]);
+  return [...html.slice(catStart, catEnd).matchAll(/<tbody[^>]*>[\s\S]*?<\/tbody>/g)].map((m) => m[0]);
 }
 const a = tbodies(oldHtml), b = tbodies(newHtml);
 // The ref may have fewer catalogue sections than the working copy (sections get
@@ -32,6 +32,18 @@ if (a.length < 2 || b.length < 2 || b.length < a.length) {
   process.exit(1);
 }
 let bad = 0;
+// Task 8: the working copy no longer ships table rows — verify every product
+// from products.json is still present (static card anchor + generated data).
+const products = JSON.parse(fs.readFileSync(path.join(ROOT, 'products.json'), 'utf8'));
+const dataFile = fs.readFileSync(path.join(ROOT, 'assets/products-data.js'), 'utf8');
+let missing = 0;
+for (const p of products) {
+  if (!newHtml.includes('href="fragrance/' + p.slug + '.html"')) { console.error('missing static anchor for ' + p.key); missing++; }
+  if (!dataFile.includes(JSON.stringify(p.key))) { console.error('missing in products-data.js: ' + p.key); missing++; }
+}
+if (!missing) console.log('all ' + products.length + ' products present (static anchors + products-data.js)');
+const emptyBodies = b.every((tb) => /<tbody[^>]*><\/tbody>/.test(tb));
+if (emptyBodies) process.exit(missing ? 1 : 0);
 for (let i = 0; i < 2; i++) {
   const stripped = b[i]
     .replace(/ data-brand="[^"]*"/g, '')
