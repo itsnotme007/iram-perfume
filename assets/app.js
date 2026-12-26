@@ -1737,7 +1737,7 @@ function renderCart(){
     }
   });
 
-  function openDrawer(){drawer.classList.add('open');drawerOverlay.classList.add('open')}
+  function openDrawer(){document.querySelectorAll('.pc-sheet.open').forEach(function(s){s.classList.remove('open')});document.querySelectorAll('.pc-overlay.open').forEach(function(o){o.classList.remove('open')});document.body.classList.remove('pc-lock');drawer.classList.add('open');drawerOverlay.classList.add('open')}
   floatBtn.addEventListener('click',openDrawer);
   document.querySelectorAll('[data-open-cart]').forEach(function(btn){btn.addEventListener('click',openDrawer)});
   if(new URLSearchParams(window.location.search).get('cart')==='open'){
