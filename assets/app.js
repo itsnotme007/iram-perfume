@@ -1817,7 +1817,7 @@ try{(function(){
     var d=fc._cartData;
     if(!d){issues++;console.warn('[Cart] frag-cell has data-pid but no _cartData:',fc.getAttribute('data-pid'));return}
     if(!d.prices||!d.prices.length){issues++;console.warn('[Cart] no prices for',d.brand,d.frag);return}
-    if(d.prices.length!==6){issues++;console.warn('[Cart] expected 6 prices, got',d.prices.length,'for',d.brand,d.frag)}
+    if(d.prices.length!==sizes.length){issues++;console.warn('[Cart] expected '+sizes.length+' prices, got',d.prices.length,'for',d.brand,d.frag)}
     var hasAvail=d.available.some(function(a){return a});
     if(!hasAvail&&!d.isSoldOut&&!d.isComingSoon){issues++;console.warn('[Cart] all sizes unavailable but not marked for',d.brand,d.frag)}
   });
