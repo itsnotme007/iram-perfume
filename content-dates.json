@@ -128,7 +128,7 @@
     "mod": "2026-12-26"
   },
   "frag:ahmed-al-maghribi-marj": {
-    "sig": "a1d018d32efc8c05167f446b",
+    "sig": "84a16dc43634059718491955",
     "mod": "2026-12-26"
   },
   "frag:ahmed-al-maghribi-rose-noir": {
@@ -544,7 +544,7 @@
     "mod": "2026-12-26"
   },
   "frag:riiffs-season-rise": {
-    "sig": "64e5b0680030b11e2da5b1ba",
+    "sig": "bc517fd148e3b9169e0d92fd",
     "mod": "2026-12-26"
   },
   "frag:riiffs-costa-de-amalfi": {
@@ -620,7 +620,7 @@
     "mod": "2026-12-22"
   },
   "home": {
-    "sig": "f6442c5b57db8cb01baece4e",
+    "sig": "5dd6aff137355a6baec6fca1",
     "mod": "2026-12-26"
   },
   "frag:albait-aldimashqi-special-ombre-leather": {
@@ -780,8 +780,8 @@
     "mod": "2026-12-12"
   },
   "bottles": {
-    "sig": "81e90d76e9016e3f1414b3c0",
-    "mod": "2026-12-25"
+    "sig": "64f278cee6edf941046de775",
+    "mod": "2026-12-26"
   },
   "brand:afnan": {
     "sig": "860de2050628e58c7fa53109",
@@ -908,8 +908,8 @@
     "mod": "2026-12-22"
   },
   "brand:riiffs": {
-    "sig": "250a6b93d0ad5271b208e545",
-    "mod": "2026-12-22"
+    "sig": "9ff1ff5ff971aaa9ed7164c2",
+    "mod": "2026-12-26"
   },
   "brand:rue-broca": {
     "sig": "3a1f73c6601f896f14fdd607",
@@ -932,8 +932,8 @@
     "mod": "2026-12-22"
   },
   "collection:decants-under-200": {
-    "sig": "a156e80c2377df6a3453baac",
-    "mod": "2026-12-25"
+    "sig": "d243333bca11aea77cb3b59a",
+    "mod": "2026-12-26"
   },
   "collection:3ml-decants": {
     "sig": "28df372c752a817e1c2c9ed3",
@@ -944,16 +944,16 @@
     "mod": "2026-12-25"
   },
   "collection:unisex": {
-    "sig": "c35a9ce7420b3d288c13aeec",
-    "mod": "2026-12-25"
+    "sig": "bd6acd16f85df219b66b78d7",
+    "mod": "2026-12-26"
   },
   "collection:women": {
-    "sig": "a33076e6f3447a2b97822f99",
-    "mod": "2026-12-25"
+    "sig": "fd484d250f5e322a7cb897bf",
+    "mod": "2026-12-26"
   },
   "collection:new-arrivals": {
-    "sig": "715d3cf3954da6637a63384f",
-    "mod": "2026-12-25"
+    "sig": "012f9ae421a404b5437667e5",
+    "mod": "2026-12-26"
   },
   "frag:assaf-wild-colt": {
     "sig": "f3ef3d15e0e7a33c8ac7f898",
@@ -988,7 +988,7 @@
     "mod": "2026-12-26"
   },
   "frag:arabiyat-prestige-kohl-luminous": {
-    "sig": "fbc8e4e6ae259c5897345785",
+    "sig": "74a912c5778db0827b8939e1",
     "mod": "2026-12-26"
   },
   "frag:arabiyat-prestige-rihla": {
@@ -996,7 +996,7 @@
     "mod": "2026-12-26"
   },
   "frag:arabiyat-prestige-nisma": {
-    "sig": "196b0b60141318a00f1ba388",
+    "sig": "ca34766023e0fc0f968dde52",
     "mod": "2026-12-26"
   },
   "frag:armaf-odyssey-homme": {
@@ -1284,7 +1284,7 @@
     "mod": "2026-12-22"
   },
   "frag:riiffs-zenith": {
-    "sig": "393d63094f3286dc79c0e3c5",
+    "sig": "042fb0e44b5eb77843d930e8",
     "mod": "2026-12-26"
   },
   "frag:lattafa-atlas": {
@@ -1328,8 +1328,8 @@
     "mod": "2026-12-26"
   },
   "collection:4ml-decants": {
-    "sig": "110cd9e9d1de6e1dfba7b9d1",
-    "mod": "2026-12-25"
+    "sig": "7bafbee5d8e02b08d268e250",
+    "mod": "2026-12-26"
   },
   "frag:ahmed-al-maghribi-ahl": {
     "sig": "08d368cc29172a2e50d47510",
@@ -1402,5 +1402,13 @@
   "brand:chanel": {
     "sig": "417bef49601876cccfacc677",
     "mod": "2026-12-25"
+  },
+  "frag:riiffs-fleurie-emerald": {
+    "sig": "a38f23992f2619f1f8ddfa41",
+    "mod": "2026-12-26"
+  },
+  "frag:riiffs-tahira": {
+    "sig": "5ad7cc0a49841683ea95e17e",
+    "mod": "2026-12-26"
   }
 }
