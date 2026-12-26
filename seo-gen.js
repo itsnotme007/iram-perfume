@@ -442,15 +442,15 @@ const PAGE_CSS = [
   'h1{font:700 clamp(28px,3.2vw,42px)/1.18 var(--font-display);color:var(--text-heading);margin:6px 0 8px}',
   '.lead{color:var(--muted);font-size:15px;margin-bottom:18px}',
   '.pills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 18px}',
-  '.pill{font-size:11px;font-weight:700;padding:3px 10px;border-radius:14px;background:#fff;border:1px solid var(--line);color:#444}',
-  '.pill.g{background:#e3f2fd;color:#1565c0;border:0}.pill.w{background:#fce4ec;color:#c62828;border:0}.pill.u{background:#f3e5f5;color:#7b1fa2;border:0}',
-  '.pill.so{background:#fdecea;color:#c62828;border:0}.pill.cs{background:#e8f5e9;color:#2e7d32;border:0}.pill.new{background:var(--accent);color:#fff;border:0}',
+  '.pill{font-size:11px;font-weight:700;padding:3px 10px;border-radius:14px;background:var(--bg-surface-alt);border:1px solid var(--line);color:var(--text-body)}',
+  '.pill.g{background:rgba(21,101,192,.12);color:#5aa3e8;border:0}.pill.w{background:rgba(198,40,40,.14);color:#f08a8a;border:0}.pill.u{background:rgba(123,31,162,.14);color:#c08ae0;border:0}',
+  '.pill.so{background:rgba(198,40,40,.14);color:#f08a8a;border:0}.pill.cs{background:rgba(46,125,50,.16);color:#7cc47c;border:0}.pill.new{background:var(--accent);color:#1a1a2e;border:0}',
   '.card{background:var(--bg-surface);border:1px solid var(--border-default);border-radius:14px;padding:20px;margin:18px 0;box-shadow:var(--shadow-sm)}',
   'table{width:100%;border-collapse:collapse;font-size:14px}',
   'th{text-align:left;font-size:12px;color:var(--muted);padding:8px 10px;border-bottom:2px solid var(--line);text-transform:uppercase;letter-spacing:.5px}',
-  'td{padding:9px 10px;border-bottom:1px solid #f3efe9}',
+  'td{padding:9px 10px;border-bottom:1px solid var(--line)}',
   'td.n{font-weight:700;color:var(--accent-link)}',
-  'td.strike{text-decoration:line-through;color:#999}',
+  'td.strike{text-decoration:line-through;color:var(--muted)}',
   'h2{font:700 22px/1.3 var(--font-display);color:var(--text-heading);margin:28px 0 10px;border-bottom:2px solid var(--accent-brand);padding-bottom:8px}',
   '.cta{background:linear-gradient(135deg,#1a1a2e,#16213e);color:#fff;border-radius:12px;padding:18px;margin:22px 0;text-align:center}',
   '.cta h3{font-size:16px;margin-bottom:6px}.cta p{font-size:13px;color:#cfd8e3;margin-bottom:12px}',
@@ -467,10 +467,10 @@ const PAGE_CSS = [
   '.btl-cart{position:relative}.btl-cart-count{position:absolute;top:0;right:0;min-width:17px;height:17px;padding:0 4px;border-radius:999px;background:#d4af37;color:#211b13;font:800 10px/17px var(--font-ui);text-align:center;display:grid;place-items:center}.btl-cart-count.visible{display:grid}',
   '.btl-cart-count:not(.visible){visibility:hidden}',
   '@media(max-width:768px){.wrap{padding:24px 14px 56px}.top{align-items:flex-start}.product-bottle{max-height:min(52vh,420px)!important;max-width:min(78vw,360px)!important}.card{padding:15px 12px;overflow-x:auto}.card table{min-width:440px}}',
-  '.rel b{color:#0f3460}.rel small{display:block;color:var(--muted);margin-top:2px}',
+  '.rel b{color:var(--accent-link)}.rel small{display:block;color:var(--muted);margin-top:2px}',
   '.product-bottle{display:block;width:auto;max-width:min(100%,440px);max-height:min(58vh,560px);object-fit:contain;margin:20px auto;padding:12px;border-radius:14px;background:var(--bg-surface);box-shadow:var(--shadow-sm)}',
   '.foot{margin-top:30px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}',
-  '.crumbs{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumbs a{color:#0f3460;text-decoration:underline;text-underline-offset:2px}.crumbs a:hover{color:#0a2448}.crumbs span[aria-hidden]{margin:0 4px}'
+  '.crumbs{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumbs a{color:var(--accent-link);text-decoration:underline;text-underline-offset:2px}.crumbs a:hover{color:var(--accent-link)}.crumbs span[aria-hidden]{margin:0 4px}'
 ].join('\n');
 let PAGE_CSS_VER = 'dev';
 // desktop.css had no cache-busting hash, so a CSS fix could sit invisible behind
