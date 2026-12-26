@@ -1879,8 +1879,10 @@ try{(function(){
     if(!attrHtml&&d.attrs){for(var i=0;i<chipDefs.length;i++){var k=chipDefs[i][0],lbl=chipDefs[i][1];if(d.attrs[k]&&d.attrs[k].length){attrHtml+='<div class="pc-attr-chip"><small>'+lbl+'</small><span>'+d.attrs[k].map(esc).join(' / ')+'</span></div>'}}}
     var img=card.querySelector('.pc-img');
     var hasSrc=img&&img.getAttribute('src');
+    var baseSrc=img&&img.getAttribute('data-img-base');
+    if(!hasSrc&&baseSrc)hasSrc=baseSrc+'.webp';
     var imgHtml='<div class="pc-hero-ph" aria-hidden="true"></div>';
-    if(hasSrc)imgHtml='<img src="'+esc(img.getAttribute('src'))+'" alt="'+esc(frag)+'" class="pc-hero-img" loading="lazy">';
+    if(hasSrc)imgHtml='<img src="'+esc(hasSrc)+'" alt="'+esc(frag)+'" class="pc-hero-img" loading="lazy">';
     // Task 6: big centred bottle on black, rounded bottom, 4 square tiles
     var fam=(String(d.attrs&&d.attrs.family?d.attrs.family.join(','):(card.getAttribute('data-family')||'')).split(',')[0]||'').trim();
     var tiles='';

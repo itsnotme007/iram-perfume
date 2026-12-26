@@ -9,14 +9,16 @@
 <meta name="theme-color" content="#1a1a2e">
 <link rel="icon" type="image/png" href="/logo.png">
 <style>
-:root{--gold:#d4af37;--ink:#1a1a2e;--muted:#7a7168;--line:#e8e2d9;--bg:#faf9f7}
+:root{--gold:var(--ds-gold,#d4af37);--ink:var(--text-heading,#1a1a2e);--muted:var(--text-muted,#7a7168);--line:var(--border-default,#e8e2d9);--bg:var(--bg-page,#faf9f7)}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,system-ui,sans-serif;text-align:center}
-.card{max-width:440px;width:100%;padding:40px 28px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 8px 32px rgba(0,0,0,.06)}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,system-ui,sans-serif;text-align:center}
+body>.card{margin:24px auto}
+body>main,body>div.wrap{flex:1}
+.card{max-width:440px;width:100%;padding:40px 28px;border:1px solid var(--line);border-radius:18px;background:var(--bg-surface,#fff);box-shadow:0 8px 32px rgba(0,0,0,.06);border-radius:var(--ds-radius-card,18px)}
 .code{font:800 64px/1 Georgia,serif;letter-spacing:4px;background:linear-gradient(135deg,var(--gold),#b88a3c);-webkit-background-clip:text;background-clip:text;color:transparent}
 h1{font:700 22px/1.3 Georgia,serif;margin:14px 0 8px}
 p{font-size:14px;line-height:1.6;color:var(--muted);margin:0 0 22px}
-a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;margin:0 6px 10px;border-radius:10px;background:var(--ink);color:#fff;text-decoration:none;font-size:13.5px;font-weight:700}
+a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;margin:0 6px 10px;border-radius:10px;background:var(--ink);color:var(--bg-page,#fff);text-decoration:none;font-size:13.5px;font-weight:700}
 a.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--gold)}
 a.btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .foot{margin-top:22px;font-size:11.5px;color:var(--muted)}
@@ -27,6 +29,8 @@ a.btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 </head>
 <body>
 <header class="desktop-store-header" aria-label="IRAM Perfume navigation"><a class="desktop-brand" href="index.html"><img src="logo-banner.png" alt="" width="42" height="42">IRAM PERFUME</a><nav class="desktop-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#catalogue">Shop</a><a href="index.html#filterBar">Brands</a><a href="index.html#bestsellers">Bestsellers</a><a href="bottles.html">Bottles</a><a href="vials.html">Vials</a><a href="contact.html">Contact</a></nav><div class="desktop-actions"><a class="desktop-cart subpage-cart" href="index.html?cart=open" aria-label="Open cart"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.44C5.09 14.32 5 14.65 5 15c0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03L20.88 5.5c.08-.14.12-.31.12-.5 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2z"/></svg><span class="desktop-cart-count" data-cart-count aria-label="0 items in cart">0</span></a><button type="button" class="desktop-theme" data-theme-toggle aria-label="Toggle dark mode"><span class="theme-ico theme-ico-moon">&#9789;</span><span class="theme-ico theme-ico-sun">&#9788;</span></button></div></header>
+<header class="mobile-store-header subpage-mobile-header" aria-label="IRAM Perfume"><button type="button" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button><a href="index.html" class="mobile-store-brand">IRAM PERFUME</a><a class="subpage-search" href="index.html?search=open" aria-label="Search fragrances">&#128269;</a><button type="button" class="mobile-theme" data-theme-toggle aria-label="Toggle dark mode"><span class="theme-ico theme-ico-moon">&#9789;</span><span class="theme-ico theme-ico-sun">&#9788;</span></button><a href="index.html?cart=open" class="mobile-cart-head" aria-label="Open cart"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.44C5.09 14.32 5 14.65 5 15c0-.35.09-.68.25-.97l.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03L20.88 5.5c.08-.14.12-.31.12-.5 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2z"/></svg><span class="mobile-cart-head-count" data-cart-count aria-label="0 items in cart">0</span></a></header>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true"><div class="mobile-menu-panel"><a href="index.html" data-mobile-menu-link>Home</a><a href="index.html?search=open" data-mobile-menu-link>Search fragrances</a><a href="bottles.html" data-mobile-menu-link>Bottles</a><a href="vials.html" data-mobile-menu-link>Vials</a><a href="contact.html" data-mobile-menu-link>Contact</a><a href="index.html?cart=open" data-mobile-menu-link>My cart</a><a href="https://chat.whatsapp.com/JSWEIoCsFd96wzlRAeaewe" target="_blank" rel="noopener">WhatsApp community</a><a href="https://instagram.com/iram.perfume" target="_blank" rel="noopener">Instagram</a><a href="tel:+919355533509">Call us</a></div></div>
 <main class="card">
   <div class="code">404</div>
   <h1>This page has drifted away</h1>
