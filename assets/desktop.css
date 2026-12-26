@@ -47,7 +47,7 @@
 }
 @media (min-width:1441px){.filter-panel-host{left:calc((100vw - 1500px)/2 + 32px)}}
 @media (max-width:768px){
-  .frag-card .pc-size-pills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;order:4;width:100%;margin:1px 0}.frag-card .pc-size-pill{display:flex;align-items:center;justify-content:center;min-height:31px;padding:3px 2px;border-radius:7px;font-size:9.5px;line-height:1}.frag-card .pc-price-line{order:5}.frag-card .pc-add{order:7}.frag-card .pc-size-pills .pc-size-pill-retail{grid-column:1/-1;border-style:dashed;color:#8b2f2f;background:rgba(233,69,96,.10)}.frag-card .pc-size-pill[aria-pressed=true]{border-color:#b98a31;background:#f7e8bd;color:#21190f}.frag-card .pc-size-pill:disabled{opacity:.42}
+  .frag-card .pc-size-pills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;order:6;width:100%;margin:1px 0}.frag-card .pc-size-pill{display:flex;align-items:center;justify-content:center;min-height:31px;padding:3px 2px;border-radius:7px;font-size:9.5px;line-height:1}.frag-card .pc-price-line{order:7}.frag-card .pc-add{order:8}.frag-card .pc-size-pills .pc-size-pill-retail{grid-column:1/-1;border-style:dashed;color:#8b2f2f;background:rgba(233,69,96,.10)}.frag-card .pc-size-pill[aria-pressed=true]{border-color:var(--ds-gold);background:var(--ds-gold);color:#14100A;font-weight:800}.frag-card .pc-size-pill:disabled{opacity:.42}
 }
 
 @media (max-width:1023px){
@@ -61,7 +61,7 @@
 
 /* --- desktop catalogue card: image-with-overlay dark luxury redesign (>=769px only; mobile stays in app.css) --- */
 @media (min-width:769px){
-  .frag-card{display:flex;flex-direction:column;min-height:0;padding:0;overflow:hidden;border:1px solid rgba(212,175,55,.14);border-radius:15px;background:linear-gradient(180deg,#191a24,#14151d);box-shadow:0 8px 24px rgba(10,10,16,.28);color:#e9e4da}
+  .frag-card{display:flex;flex-direction:column;min-height:0;padding:0;overflow:hidden;border:1px solid rgba(212,175,55,.14);border-radius:var(--ds-radius-card);background:linear-gradient(180deg,#191a24,#14151d);box-shadow:0 8px 24px rgba(10,10,16,.28);color:#e9e4da}
   .frag-card:hover{transform:translateY(-4px);border-color:rgba(212,175,55,.45);box-shadow:0 14px 36px rgba(10,10,16,.42),0 0 0 1px rgba(212,175,55,.28)}
   .frag-card .pc-media{width:100%;height:232px;min-height:0;aspect-ratio:auto;border-radius:0;background:radial-gradient(120% 90% at 50% 28%,#23252f,#191a24 72%)}
   .frag-card .pc-media:has(.pc-img.loaded){background:radial-gradient(120% 90% at 50% 28%,#23252f,#191a24 72%)}
@@ -79,7 +79,7 @@
   .frag-card .pc-size-pills{display:flex;flex-wrap:wrap;gap:5px;margin:10px 14px 0}
   .frag-card .pc-size-pill{min-height:26px;padding:3px 8px;border:1px solid rgba(255,255,255,.16);border-radius:6px;background:rgba(255,255,255,.04);color:#cfc8bb;font:700 10px/1 var(--font-ui)}
   .frag-card .pc-size-pill:hover:not(:disabled){border-color:rgba(212,175,55,.55);background:rgba(212,175,55,.08);color:#e9dfc7}
-  .frag-card .pc-size-pill[aria-pressed=true]{border-color:#d4af37;background:rgba(212,175,55,.16);color:#f0dfae}
+  .frag-card .pc-size-pill[aria-pressed=true]{border-color:var(--ds-gold);background:var(--ds-gold);color:#14100A;font-weight:800}
   .frag-card .pc-size-pill:disabled{opacity:.3}
   .frag-card .pc-size-pill:focus-visible{outline:2px solid #d4af37;outline-offset:2px}
   .frag-card .pc-price-line{display:flex;align-items:baseline;justify-content:space-between;gap:8px;width:auto;align-self:stretch;margin:10px 14px 0;padding:0}
