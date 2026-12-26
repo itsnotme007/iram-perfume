@@ -72,7 +72,7 @@
   .frag-card .pc-gender{z-index:2}
   .frag-card .pc-badge-new{top:auto;left:7px;right:auto;bottom:27px}
   .frag-card .card-top{display:flex;align-items:center;gap:8px;margin:10px 14px 0}
-  .frag-card .card-brand-logo{max-height:16px;max-width:64px;width:auto;padding:2px 5px;border-radius:5px;background:rgba(255,255,255,.92)}
+  .frag-card .card-brand-logo{width:20px;height:20px;max-width:20px;max-height:20px;object-fit:contain;padding:2px;border-radius:5px;background:rgba(255,255,255,.95);box-sizing:border-box;flex-shrink:0}
   .frag-card .card-brand-name{font:700 10px var(--font-ui);letter-spacing:.14em;text-transform:uppercase;color:#a49a84}
   .frag-card .card-frag-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;width:auto;min-height:42px;margin:7px 14px 0;font:700 16.5px/1.28 var(--font-display);color:#f4efe5;text-align:left}
   .frag-card .card-inspired{display:block;margin:4px 14px 0;font-size:11px;font-style:italic;color:#8d8678;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
