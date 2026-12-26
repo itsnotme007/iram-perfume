@@ -741,7 +741,8 @@ tr.pc-sold td{color:var(--text-muted)}
 .pc-dup-cancel{background:var(--bg-surface);color:var(--text-primary);border:1px solid var(--border-strong)}
 .pc-dup-primary:focus-visible,.pc-dup-cancel:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
 .pc-hero{display:flex;flex-direction:column;gap:10px;padding-bottom:12px}
-.pc-hero-bottle{position:relative;display:grid;place-items:center;width:100%;height:min(38vh,300px);padding:12px;border-radius:var(--ds-radius-card) var(--ds-radius-card) 0 0;background:var(--ds-black);overflow:hidden}
+.pc-hero-bottle{position:relative;display:grid;place-items:center;width:100%;height:min(40vh,320px);padding:12px 12px 22px;border-radius:0 0 var(--ds-radius-card) var(--ds-radius-card);background:radial-gradient(120% 90% at 50% 30%,#1B211F,#070A09 78%);overflow:hidden}
+.pc-hero-bottle::after{content:'';position:absolute;left:0;right:0;bottom:10px;height:3px;margin:0 auto;width:38px;border-radius:999px;background:rgba(221,178,83,.55)}
 .pc-hero-bottle .pc-hero-img{width:100%;height:100%;max-width:100%;object-fit:contain;object-position:center;border-radius:0;background:transparent;padding:12px}
 .pc-hero-title{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px}
 .pc-hero-brand{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted)}
