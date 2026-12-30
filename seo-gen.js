@@ -379,7 +379,7 @@ const PAGE_CSS = [
   '.rel-card .muted{font-size:10px;margin:4px 12px 0;color:var(--ds-muted);letter-spacing:.02em;text-transform:uppercase}',
   '.rel-card small{font-size:14px;font-weight:800;color:var(--ds-gold);margin:6px 12px 12px}',
   '.rel{background:var(--bg-surface);border:1px solid var(--border-default);border-radius:var(--ds-radius-card);padding:14px 16px;text-decoration:none;color:var(--text-primary);font-size:14px;display:block;box-shadow:var(--shadow-sm);transition:transform .18s,border-color .18s}.rel:hover{transform:translateY(-2px);border-color:var(--accent-brand)}',
-  '.frag-page-add{border:0;border-radius:var(--ds-radius-chip);padding:8px 12px;background:#2e7d32;color:#fff;font:700 12px/1.2 system-ui,sans-serif;cursor:pointer;white-space:nowrap}.frag-page-add:hover{background:#1b5e20}.frag-page-added{background:#1a1a2e!important}',
+  '.frag-page-add{border:0;border-radius:14px;padding:9px 14px;background:var(--ds-gold);color:#14100A;font:800 12px/1.2 var(--font-ui);cursor:pointer;white-space:nowrap}.frag-page-add:hover{filter:brightness(1.07)}.frag-page-added{background:transparent!important;color:var(--ds-gold)!important;box-shadow:0 0 0 1px var(--ds-gold) inset}',
   '.desktop-cart-count{display:grid;place-items:center}',
   '.btl-cart{position:relative}.btl-cart-count{position:absolute;top:0;right:0;min-width:17px;height:17px;padding:0 4px;border-radius:999px;background:#d4af37;color:#211b13;font:800 10px/17px var(--font-ui);text-align:center;display:grid;place-items:center}.btl-cart-count.visible{display:grid}',
   '.btl-cart-count:not(.visible){visibility:hidden}',
@@ -1418,11 +1418,18 @@ function renderCards(cat) {
     const price = cheapestPrice(pr);
     // Task 8d: identity attrs stay static; scent/season/.../brand/price/gender
     // are hydrated client-side from window.__PRODUCTS (assets/app.js).
+    // Products whose bottle art is not in images/bottles yet still render, but
+    // without the <img> so the runtime probe never requests a missing file.
+    const hasBottleWebp = fs.existsSync(path.join(ROOT, 'images', 'bottles', pr.slug + '.webp'));
+    const hasBottlePng = fs.existsSync(path.join(ROOT, 'images', 'bottles', pr.slug + '.png'));
+    const bottleImgHtml = (hasBottleWebp || hasBottlePng)
+      ? '<img class="pc-img" alt="' + cardEsc(pr.name) + '" loading="lazy"' + imgDims('images/bottles/' + pr.slug + (hasBottleWebp ? '.webp' : '.png')) + ' data-img-base="images/bottles/' + pr.slug + '">'
+      : '';
     const attrs = ' data-pid="' + pr.key + '" data-product="' + pr.slug + '" data-division="' + cat + '"';
     return '<div class="frag-card' + (isSO ? ' pc-sold' : '') + '"' + attrs + '>'
       + '<div class="pc-media" role="button" tabindex="0" data-open>'
       + '<span class="pc-ph" aria-hidden="true"></span>'
-      + '<img class="pc-img" alt="' + cardEsc(pr.name) + '" loading="lazy"' + imgDims('images/bottles/' + pr.slug + (fs.existsSync(path.join(ROOT, 'images', 'bottles', pr.slug + '.webp')) ? '.webp' : '.png')) + ' data-img-base="images/bottles/' + pr.slug + '">'
+      + bottleImgHtml
       + badges
       + '<button type="button" class="pc-wish" aria-label="Save ' + cardEsc(pr.name) + '" data-wish></button>'
       + (isSO || isCS ? '' : '<button type="button" class="pc-cmp" aria-label="Add ' + cardEsc(pr.name) + ' to compare" data-cmp aria-pressed="false"></button>')
