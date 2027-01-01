@@ -3,7 +3,7 @@
 // (they document bugs 1.1, 1.2, 1.5, 1.7, 1.8, 1.9, 1.3, 1.4).
 const { test, expect } = require('@playwright/test');
 
-const TOTAL = 300;
+const TOTAL = 302;
 
 function watchErrors(page) {
   const errs = [];
@@ -16,19 +16,19 @@ async function cartCount(page) {
 }
 
 // ---------------------------------------------------------------- catalogue
-test('catalogue renders 300 cards + rows with accurate counts', async ({ page }, testInfo) => {
+test('catalogue renders 302 cards + rows with accurate counts', async ({ page }, testInfo) => {
   const errs = watchErrors(page);
   await page.goto('/');
   await expect(page).toHaveTitle(/IRAM Perfume/);
   await expect(page.locator('.frag-cell')).toHaveCount(TOTAL);
   await expect(page.locator('.frag-card')).toHaveCount(TOTAL);
-  await expect(page.locator('#filterCount')).toHaveText(/300 fragrances/);
-  await expect(page.locator('#filterCountMobile')).toHaveText(/300 fragrances/);
+  await expect(page.locator('#filterCount')).toHaveText(/302 fragrances/);
+  await expect(page.locator('#filterCountMobile')).toHaveText(/302 fragrances/);
   await expect(page.locator('#filterApply')).toHaveText(/Show all fragrances/);
   // raw (pre-JS) markup must carry the CURRENT count, not a long-obsolete one
   const raw = await (await page.request.get('/')).text();
   expect(raw).not.toMatch(/147 fragrances/);
-  expect(raw).toMatch(/Show 300 fragrances/);
+  expect(raw).toMatch(/Show 302 fragrances/);
   expect(errs).toEqual([]);
 });
 
@@ -574,7 +574,7 @@ test('bestsellers rail and 4ml price list render', async ({ page }) => {
   await page.evaluate(() => document.querySelector('.mobile-hero a[href="#threeMl"]').click());
   await expect(page.locator('#threeMl')).toBeVisible();
   await expect(page.locator('#threeMlList')).toHaveClass(/three-ml-open/);
-  await expect(page.locator('#threeMlList .three-ml-row')).toHaveCount(300);
+  await expect(page.locator('#threeMlList .three-ml-row')).toHaveCount(302);
   await expect(page.locator('#threeMlMore')).toHaveAttribute('aria-expanded', 'true');
   await page.click('#threeMlMore');
   await expect(page.locator('#threeMlList')).not.toHaveClass(/three-ml-open/);
@@ -651,7 +651,7 @@ test('bottle options page: stats render, chips switch, add to cart survives home
   await page.goto('/bottles.html');
   await expect(page).toHaveTitle(/Bottle Options/);
   await expect(page.locator('#statTotal')).toHaveText(String(TOTAL));
-  await expect(page.locator('#statBrands')).toHaveText('46');
+  await expect(page.locator('#statBrands')).toHaveText('47');
   await expect(page.locator('.bottle-card')).toHaveCount(7);
   const out = page.locator('.bottle-card[data-bottle="group"] [data-price-out]');
   await expect(out).toHaveText('\u20B935');

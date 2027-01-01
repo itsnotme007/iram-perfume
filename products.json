@@ -3936,6 +3936,44 @@
     }
   },
   {
+    "key": "Armaf|Club de Nuit Timeless",
+    "brand": "Armaf",
+    "brandImg": "logos/armaf.png",
+    "name": "Club de Nuit Timeless",
+    "gender": "Unisex",
+    "status": "instock",
+    "tags": [],
+    "prices": {
+      "4": 235,
+      "10": 509,
+      "20": 965,
+      "30": 1399,
+      "7.5": 409
+    },
+    "statusPerSize": {
+      "4": "ok",
+      "10": "ok",
+      "20": "ok",
+      "30": "ok",
+      "7.5": "ok"
+    },
+    "inspired": "Original",
+    "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Armaf/Club-de-Nuit-Timeless-146694.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-timeless'>Parfumo</a>",
+    "linksRaw": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Armaf/Club-de-Nuit-Timeless-146694.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-timeless'>Parfumo</a>",
+    "cat": "Middle Eastern",
+    "scent": "fresh-spicy,warm-spicy,woody,amber,vanilla,leather,floral,lavender,sweet,tobacco,pepper,cinnamon,rose,incense,sandalwood,bergamot",
+    "season": "fall,winter",
+    "occasion": "date-night,evening,special-occasion",
+    "time": "evening,night",
+    "weather": "cold,mild",
+    "mood": "bold,elegant",
+    "family": "woody,amber,leather,spicy,vanilla,tobacco",
+    "added": "2027-01-01",
+    "slug": "armaf-club-de-nuit-timeless",
+    "url": "https://iramperfume.in/fragrance/armaf-club-de-nuit-timeless.html",
+    "availability": "https://schema.org/InStock"
+  },
+  {
     "key": "Assaf|Tobacco Jam 50",
     "brand": "Assaf",
     "brandImg": "logos/assaf.png",
@@ -6400,11 +6438,11 @@
     "status": "instock",
     "tags": [],
     "prices": {
-      "4": 179,
-      "10": 379,
-      "20": 705,
-      "30": 1009,
-      "7.5": 305
+      "4": 195,
+      "10": 409,
+      "20": 765,
+      "30": 1099,
+      "7.5": 329
     },
     "statusPerSize": {
       "4": "ok",
@@ -7385,7 +7423,7 @@
     "brandImg": "logos/mykonos.png",
     "name": "Reflection Elixir",
     "gender": "Unisex",
-    "status": "soldout",
+    "status": "instock",
     "tags": [],
     "prices": {
       "4": 205,
@@ -7395,11 +7433,11 @@
       "7.5": 355
     },
     "statusPerSize": {
-      "4": "struck",
-      "10": "struck",
-      "20": "struck",
-      "30": "struck",
-      "7.5": "struck"
+      "4": "ok",
+      "10": "ok",
+      "20": "ok",
+      "30": "ok",
+      "7.5": "ok"
     },
     "inspired": "LV Symphony",
     "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Mykonos/Reflection-Elixir-139183.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/mykonos/reflection-elixir'>Parfumo</a>",
@@ -11562,6 +11600,44 @@
     "added": "2026-12-30",
     "slug": "bujairami-too-damn-good",
     "url": "https://iramperfume.in/fragrance/bujairami-too-damn-good.html",
+    "availability": "https://schema.org/InStock"
+  },
+  {
+    "key": "Paco Rabanne|1 Million EDT",
+    "brand": "Paco Rabanne",
+    "brandImg": "",
+    "name": "1 Million EDT",
+    "gender": "Men",
+    "status": "instock",
+    "tags": [],
+    "prices": {
+      "4": 259,
+      "10": 575,
+      "20": 1099,
+      "30": 1599,
+      "7.5": 459
+    },
+    "statusPerSize": {
+      "4": "ok",
+      "10": "ok",
+      "20": "ok",
+      "30": "ok",
+      "7.5": "ok"
+    },
+    "inspired": "Original",
+    "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Paco-Rabanne/1-Million-3747.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Rabanne/1_Million_Eau_de_Toilette'>Parfumo</a>",
+    "linksRaw": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Paco-Rabanne/1-Million-3747.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/Rabanne/1_Million_Eau_de_Toilette'>Parfumo</a>",
+    "cat": "Designer",
+    "scent": "warm-spicy,cinnamon,citrus,amber,woody,leather,rose,animalic,mandarin,grapefruit,mint,spicy,patchouli",
+    "season": "fall,winter",
+    "occasion": "date-night,party,evening",
+    "time": "evening,night",
+    "weather": "cold,mild",
+    "mood": "bold,confident",
+    "family": "woody,spicy,amber,leather,citrus",
+    "added": "2027-01-01",
+    "slug": "paco-rabanne-1-million-edt",
+    "url": "https://iramperfume.in/fragrance/paco-rabanne-1-million-edt.html",
     "availability": "https://schema.org/InStock"
   }
 ]
