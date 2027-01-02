@@ -1157,3 +1157,7 @@ body.pc-lock{overflow:hidden}
 .search-bar-link{display:flex;align-items:center;cursor:pointer}
 .search-bar-link:hover{border-color:var(--ds-gold)}
 [data-theme="dark"] .search-bar-link{background:var(--bg-surface)}
+
+/* "Browse more collection" button in the cart drawer (home + sub-pages) */
+.cart-browse-btn{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin:0 0 10px;padding:11px 12px;border-radius:14px;border:1px solid rgba(221,178,83,.45);background:rgba(221,178,83,.08);color:var(--ds-gold);font:800 12px var(--font-ui);letter-spacing:.02em;text-decoration:none;text-align:center;box-sizing:border-box}
+.cart-browse-btn:hover{background:rgba(221,178,83,.16);border-color:var(--ds-gold)}

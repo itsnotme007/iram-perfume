@@ -5193,6 +5193,44 @@
     "availability": "https://schema.org/InStock"
   },
   {
+    "key": "Fragrance World|Proud of You Oud",
+    "brand": "Fragrance World",
+    "brandImg": "logos/fragrance-world.png",
+    "name": "Proud of You Oud",
+    "gender": "Men",
+    "status": "instock",
+    "tags": [],
+    "prices": {
+      "4": 99,
+      "10": 175,
+      "20": 299,
+      "30": 399,
+      "7.5": 139
+    },
+    "statusPerSize": {
+      "4": "ok",
+      "10": "ok",
+      "20": "ok",
+      "30": "ok",
+      "7.5": "ok"
+    },
+    "inspired": "Stronger With You Oud Giorgio Armani",
+    "links": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Fragrance-World/Proud-of-You-Oud-119809.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/fragrance-world/proud-of-you-oud'>Parfumo</a>",
+    "linksRaw": "<a target=\"_blank\" href='https://www.fragrantica.com/perfume/Fragrance-World/Proud-of-You-Oud-119809.html'>Fragrantica</a> <a target=\"_blank\" href='https://www.parfumo.com/Perfumes/fragrance-world/proud-of-you-oud'>Parfumo</a>",
+    "cat": "Middle Eastern",
+    "scent": "oud,lavender,aromatic,vanilla,fresh-spicy,woody,leather,soft-spicy,powdery,warm-spicy,cinnamon,sandalwood,amber,patchouli,cedar,fruity",
+    "season": "fall,winter",
+    "occasion": "evening,date-night,special-occasion",
+    "time": "evening,night",
+    "weather": "cold,mild",
+    "mood": "bold,elegant",
+    "family": "oud,woody,amber,leather,vanilla,spicy",
+    "added": "2027-01-02",
+    "slug": "fragrance-world-proud-of-you-oud",
+    "url": "https://iramperfume.in/fragrance/fragrance-world-proud-of-you-oud.html",
+    "availability": "https://schema.org/InStock"
+  },
+  {
     "key": "French Avenue|Aether Extrait",
     "brand": "French Avenue",
     "brandImg": "logos/french-avenue.png",

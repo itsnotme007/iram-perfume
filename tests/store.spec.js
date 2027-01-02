@@ -3,7 +3,7 @@
 // (they document bugs 1.1, 1.2, 1.5, 1.7, 1.8, 1.9, 1.3, 1.4).
 const { test, expect } = require('@playwright/test');
 
-const TOTAL = 303;
+const TOTAL = 304;
 
 function watchErrors(page) {
   const errs = [];
@@ -16,19 +16,19 @@ async function cartCount(page) {
 }
 
 // ---------------------------------------------------------------- catalogue
-test('catalogue renders 303 cards + rows with accurate counts', async ({ page }, testInfo) => {
+test('catalogue renders 304 cards + rows with accurate counts', async ({ page }, testInfo) => {
   const errs = watchErrors(page);
   await page.goto('/');
   await expect(page).toHaveTitle(/IRAM Perfume/);
   await expect(page.locator('.frag-cell')).toHaveCount(TOTAL);
   await expect(page.locator('.frag-card')).toHaveCount(TOTAL);
-  await expect(page.locator('#filterCount')).toHaveText(/303 fragrances/);
-  await expect(page.locator('#filterCountMobile')).toHaveText(/303 fragrances/);
+  await expect(page.locator('#filterCount')).toHaveText(/304 fragrances/);
+  await expect(page.locator('#filterCountMobile')).toHaveText(/304 fragrances/);
   await expect(page.locator('#filterApply')).toHaveText(/Show all fragrances/);
   // raw (pre-JS) markup must carry the CURRENT count, not a long-obsolete one
   const raw = await (await page.request.get('/')).text();
   expect(raw).not.toMatch(/147 fragrances/);
-  expect(raw).toMatch(/Show 303 fragrances/);
+  expect(raw).toMatch(/Show 304 fragrances/);
   expect(errs).toEqual([]);
 });
 
@@ -78,17 +78,20 @@ test('gender filter narrows results (desktop UI / mobile URL)', async ({ page },
     await page.click('#filterTrigger');
     await page.click('.filter-btn[data-gender="Men"]');
     await page.click('#filterApply');
-    const rows = page.locator('#filterResults tbody tr');
-    await expect(rows.first()).toBeVisible();
+    // filtering keeps the card grid (no separate results table)
+    await expect(page.locator('#filterResults')).toBeHidden();
     await expect(page.locator('#filterCount')).toHaveText(/\d+ fragrances? found/);
     await expect(page.locator('#filterApply')).toHaveText(/^Show \d+ fragrances?$/);
-    const n = await rows.count();
+    const r = await page.evaluate(() => {
+      const shown = [...document.querySelectorAll('.frag-card')].filter((c) => c.style.display !== 'none');
+      return { n: shown.length, allMen: shown.every((c) => c.getAttribute('data-gender') === 'Men') };
+    });
+    const n = r.n;
     expect(n).toBeGreaterThan(0);
     expect(n).toBeLessThan(TOTAL);
     const expected = await page.locator('.frag-card[data-gender="Men"]').count();
     expect(n).toBe(expected);
-    const allMen = await rows.evaluateAll((trs) => trs.every((r) => !!r.querySelector('.tag-men')));
-    expect(allMen).toBe(true);
+    expect(r.allMen).toBe(true);
   }
 });
 
@@ -123,14 +126,15 @@ test('taxonomy filter options return matches (gym + new moods)', async ({ page }
 });
 
 test('add to cart works from filtered desktop results', async ({ page }, testInfo) => {
-  test.skip(testInfo.project.name !== 'desktop', 'desktop table filter flow');
+  test.skip(testInfo.project.name !== 'desktop', 'desktop filtered grid flow');
   await page.goto('/');
   await page.click('#filterTrigger');
   await page.click('.filter-btn[data-gender="Men"]');
   await page.click('#filterApply');
-  await page.locator('#filterResults .cart-btn:not([disabled])').first().click();
-  await expect(page.locator('#sizeSelector')).toHaveClass(/open/);
-  await page.locator('#sizeSelector input[name="ssSize"]').first().check();
+  await page.evaluate(() => {
+    const card = [...document.querySelectorAll('.frag-card')].find((c) => c.style.display !== 'none' && c.querySelector('.pc-add:not([disabled])'));
+    if (card) card.querySelector('.pc-add').click();
+  });
   await expect(page.locator('#cartFloatCount')).toHaveText('1');
 });
 
@@ -574,7 +578,7 @@ test('bestsellers rail and 4ml price list render', async ({ page }) => {
   await page.evaluate(() => document.querySelector('.mobile-hero a[href="#threeMl"]').click());
   await expect(page.locator('#threeMl')).toBeVisible();
   await expect(page.locator('#threeMlList')).toHaveClass(/three-ml-open/);
-  await expect(page.locator('#threeMlList .three-ml-row')).toHaveCount(303);
+  await expect(page.locator('#threeMlList .three-ml-row')).toHaveCount(304);
   await expect(page.locator('#threeMlMore')).toHaveAttribute('aria-expanded', 'true');
   await page.click('#threeMlMore');
   await expect(page.locator('#threeMlList')).not.toHaveClass(/three-ml-open/);

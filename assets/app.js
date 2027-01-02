@@ -270,7 +270,7 @@ try{(function(){
     // into it when cleared). Filtering only ever toggles rows/cards; the view
     // mode stays whatever the user picked.
     if(showAll){
-      document.querySelectorAll('.section-heading,.three-ml-section').forEach(function(s){s.style.display=''});
+      document.querySelectorAll('.section-heading,.three-ml-section,#catalogue').forEach(function(s){s.style.display=''});
       resultsDiv.style.display='none';
       document.querySelectorAll('.frag-card').forEach(function(c){c.style.display=''});
       document.querySelectorAll('.table-wrap>.frag-table tbody tr').forEach(function(tr){tr.style.display=''});
@@ -333,7 +333,16 @@ try{(function(){
         if(lc){var ltd=document.createElement('td');ltd.className='links-cell';ltd.innerHTML=lc.innerHTML;nr.appendChild(ltd)}
         tbody.appendChild(nr);
       });
-      resultsDiv.style.display=isMobile?'none':'';
+      // Filtering keeps the current view (grid or table) — the old desktop results
+      // table is never shown; the cards/tables filter in place instead.
+      document.querySelectorAll('.frag-cards').forEach(function(grid){
+        var any=false,cards=grid.querySelectorAll('.frag-card');
+        for(var i=0;i<cards.length;i++){ if(cards[i].style.display!=='none'){ any=true; break; } }
+        var wrap=grid.closest('.table-wrap');
+        var head=wrap?wrap.previousElementSibling:null;
+        if(head&&(head.classList.contains('section-heading')||head.id==='catalogue')) head.style.display=any?'':'none';
+      });
+      resultsDiv.style.display='none';
     }
     if(window.__onFilterChange)window.__onFilterChange();
   }
@@ -619,7 +628,7 @@ try{(function(){
     });
   }
   function wireRail(track){
-    if(!track||!track.children.length)return;
+    if(!track)return;
     // Task 5: gold '01/12 →' counter that follows the scroll-snap position
     var cnt=document.querySelector('[data-rail-count="'+track.id+'"]');
     function syncCount(){
@@ -1746,6 +1755,7 @@ function renderCart(){
     window.history.replaceState(null,'',cleanUrl.pathname+cleanUrl.search+cleanUrl.hash);
   }
   closeDrawerBtn.addEventListener('click',function(){drawer.classList.remove('open');drawerOverlay.classList.remove('open')});
+  var cartBrowseBtn=document.getElementById('cartBrowseBtn');if(cartBrowseBtn)cartBrowseBtn.addEventListener('click',function(){drawer.classList.remove('open');drawerOverlay.classList.remove('open')});
   drawerOverlay.addEventListener('click',function(){drawer.classList.remove('open');drawerOverlay.classList.remove('open')});
 
   drawerBody.addEventListener('click',function(e){
